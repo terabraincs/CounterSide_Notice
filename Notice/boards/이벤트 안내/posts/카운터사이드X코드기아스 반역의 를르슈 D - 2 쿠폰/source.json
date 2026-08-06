@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2658919,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2658919",
+      "title": "카운터사이드X코드기아스 반역의 를르슈 D - 2 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 3,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/e1iIRy8.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230821180031",
+      "updatedDate": "20230821180031",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-a72eddd0-ca0c-422f-8c4a-5ab21a3fbfb3\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/e1iIRy8.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/e1iIRy8.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"e1iIRy8.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-a14b216f-8363-49d2-9509-1bff86927055\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-4806a553-e0a5-4f5c-9d89-01db335000d7\",\"nodes\":[{\"id\":\"SE-f6a86804-7fe1-48cf-b37f-50962e669b5b\",\"value\":\"안녕하세요 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4be6a5b9-073e-462c-911d-22670e78bd06\",\"nodes\":[{\"id\":\"SE-133882c5-e252-409c-b0f7-26b58214b208\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1f73c1da-2682-4f26-80ae-260ac4044885\",\"nodes\":[{\"id\":\"SE-41826b97-a392-458b-abac-7815ba687fd5\",\"value\":\"오늘의 카운트다운 쿠폰을 안내해 드리니 지금 바로 사용해 콜라보를 준비하세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c6129000-32c9-4d1f-a84a-91986140a666\",\"nodes\":[{\"id\":\"SE-a77f1f22-fca1-4ade-a1c5-8891ebbc807c\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-158379aa-0c75-4223-80aa-ccbdd290aaab\",\"nodes\":[{\"id\":\"SE-1ea709c2-1baa-400d-be0f-65f1a879b923\",\"value\":\"▼ 쿠폰 코드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1187654a-e0a0-46f1-8900-c91a73e9f13a\",\"nodes\":[{\"id\":\"SE-42f2eae8-3f94-4ba2-8fa5-e42b066abe98\",\"value\":\"▷ LELOUCHD2ORDER\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-83dbaec7-45bf-42ce-8332-cff137eecff5\",\"nodes\":[{\"id\":\"SE-f4450d76-d40d-4a38-9686-b09e7d676e52\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-92b5e1f6-e7e7-445f-b039-c827dc3fc67a\",\"nodes\":[{\"id\":\"SE-1f2fbcba-92d1-44c4-ba59-e2858960d15c\",\"value\":\"▼ 쿠폰 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f17e483a-d0e2-474a-a7c8-20312f73d01b\",\"nodes\":[{\"id\":\"SE-b84acafa-9039-4b0a-8ac5-d0622cae3ab3\",\"value\":\"▷ 세트 바이너리 15개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-476bd342-7bc3-4099-9bcc-25c12602a2c9\",\"nodes\":[{\"id\":\"SE-354ce2b7-7230-447b-8422-4b7d260f46b8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5b6e49da-23a9-4010-a2e6-37c73cc90d85\",\"nodes\":[{\"id\":\"SE-97f817b7-a6cb-47af-a89c-b3cc148841d3\",\"value\":\"▼ 유효 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e05a614f-4c77-41bc-a485-12a7b636c6c5\",\"nodes\":[{\"id\":\"SE-4f8ed53f-86b5-4363-9389-e4738ec2cf9b\",\"value\":\"▷ 2023.9.19(화) 23:59까지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2658919",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2658919"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 3,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 2832,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2658919
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2658919,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2658919",
+        "title": "카운터사이드X코드기아스 반역의 를르슈 D - 2 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 3,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/e1iIRy8.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230821180031",
+        "updatedDate": "20230821180031",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a72eddd0-ca0c-422f-8c4a-5ab21a3fbfb3\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a72eddd0-ca0c-422f-8c4a-5ab21a3fbfb3\", \"src\" : \"https://i.imgur.com/e1iIRy8.png\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/e1iIRy8.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a14b216f-8363-49d2-9509-1bff86927055\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4806a553-e0a5-4f5c-9d89-01db335000d7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f6a86804-7fe1-48cf-b37f-50962e669b5b\">안녕하세요 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4be6a5b9-073e-462c-911d-22670e78bd06\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-133882c5-e252-409c-b0f7-26b58214b208\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1f73c1da-2682-4f26-80ae-260ac4044885\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-41826b97-a392-458b-abac-7815ba687fd5\">오늘의 카운트다운 쿠폰을 안내해 드리니 지금 바로 사용해 콜라보를 준비하세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c6129000-32c9-4d1f-a84a-91986140a666\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a77f1f22-fca1-4ade-a1c5-8891ebbc807c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-158379aa-0c75-4223-80aa-ccbdd290aaab\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1ea709c2-1baa-400d-be0f-65f1a879b923\"><b>▼ 쿠폰 코드</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1187654a-e0a0-46f1-8900-c91a73e9f13a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-42f2eae8-3f94-4ba2-8fa5-e42b066abe98\">▷ LELOUCHD2ORDER</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-83dbaec7-45bf-42ce-8332-cff137eecff5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f4450d76-d40d-4a38-9686-b09e7d676e52\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-92b5e1f6-e7e7-445f-b039-c827dc3fc67a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1f2fbcba-92d1-44c4-ba59-e2858960d15c\"><b>▼ 쿠폰 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f17e483a-d0e2-474a-a7c8-20312f73d01b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b84acafa-9039-4b0a-8ac5-d0622cae3ab3\">▷ 세트 바이너리 15개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-476bd342-7bc3-4099-9bcc-25c12602a2c9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-354ce2b7-7230-447b-8422-4b7d260f46b8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5b6e49da-23a9-4010-a2e6-37c73cc90d85\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-97f817b7-a6cb-47af-a89c-b3cc148841d3\"><b>▼ 유효 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e05a614f-4c77-41bc-a485-12a7b636c6c5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4f8ed53f-86b5-4363-9389-e4738ec2cf9b\">▷ 2023.9.19(화) 23:59까지</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2658919",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2658919"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 3,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 2832,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2652563,
+      "postFeedId": 2663894,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2658919
+    }
+  }
+}

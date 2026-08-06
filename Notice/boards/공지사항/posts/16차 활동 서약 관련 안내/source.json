@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2494294,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2494294",
+      "title": "16차 활동 서약 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 3,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/tYXUCp7.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230803120026",
+      "updatedDate": "20230803120026",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-5cea99ea-c5cb-4c06-8218-66ade4497100\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/tYXUCp7.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/tYXUCp7.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"tYXUCp7.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-a91ac855-0171-4e89-98e5-a8ee953ecd49\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-48eeb2cb-6fb0-4853-963e-42796de72539\",\"nodes\":[{\"id\":\"SE-d242d2bb-bf71-4f4d-aa70-6f826f38791b\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a76cc0d5-3ae8-4d9a-8cc3-8616b68111da\",\"nodes\":[{\"id\":\"SE-5b9eb959-36d2-462f-af88-f6aaaee9c637\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ac3d4629-a674-4baf-a102-8f7b1729a90f\",\"nodes\":[{\"id\":\"SE-430caa89-63f4-4039-8b7f-94797135ebb5\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e8ccfbce-02e4-42a1-a9e4-f56c2921c1f0\",\"nodes\":[{\"id\":\"SE-4035a97a-cab6-452a-a343-3df74c32ba2c\",\"value\":\"현재 판매 중인 16차 활동 서약의 오류로 인해 단계 별 소비 이터니움과 지급되는 쿼츠 보상량이 안내해 드린 내용과 상이한 점에 대해 안내해 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fcea723b-80c0-481c-aab6-ce438b0553f1\",\"nodes\":[{\"id\":\"SE-a95c7581-dbbd-4e8f-b51e-1040fc480723\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f196194b-22dd-4648-8d5e-13285274a34c\",\"nodes\":[{\"id\":\"SE-32f9b418-64fe-4d59-adf3-c65969013ec7\",\"value\":\"활동 서약 상품은 구매 시 즉시 획득할 수 있는 상품과 게임 플레이 목표를 달성하면 지급되는 추가 보상으로 이루어져 있는데요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bf41d361-23ab-4faf-bc28-8ecaf38acc67\",\"nodes\":[{\"id\":\"SE-b558bf29-6c50-408d-bc49-c0a9a0e8c71d\",\"value\":\"현재 판매 중인 16차 활동 서약은 1 ~ 4단계 활동 목표/보상이 모두 기존 활동 서약의 4단계 활동 목표/보상인 15만 이터니움 소모로 적용되고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6b547239-eb98-474b-b180-de770c46514e\",\"nodes\":[{\"id\":\"SE-4ccb52f3-d5c4-4c0c-bd06-ec914e4e2af9\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a6422c32-2fe9-4a94-a28e-3dd71c80a200\",\"nodes\":[{\"id\":\"SE-f0a6154d-3324-4cba-bbe4-3d65a5f02f2c\",\"value\":\"이로 인해 15만 이터니움을 소모하면 1 ~ 4 단계 활동 목표 보상을 일괄적으로 받게 되며, 활동에 따른 추가 보상 또한 기존보다 900 쿼츠가 더 지급되고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8ce57d4f-ab6c-4574-b266-1390d1266e17\",\"nodes\":[{\"id\":\"SE-436ee6d9-d577-4693-9d2f-01180a182c47\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3dfaa94f-6fe2-4af3-9c1a-4dcb1fafa7c9\",\"nodes\":[{\"id\":\"SE-804e0ad2-57be-4e2f-b850-d438458b393f\",\"value\":\"[기존 활동 서약 보상]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4326bf31-a2b0-4811-87f3-4f909988004f\",\"nodes\":[{\"id\":\"SE-e8a44110-f5f3-4fac-8125-08b525738079\",\"value\":\"- 총 4,650 쿼츠 + SSR 등급 가구 또는 트로피\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-36b9e05f-9adf-4656-870a-a9e12a1d2d0e\",\"nodes\":[{\"id\":\"SE-5657136f-868f-49fd-ab12-952f04cc77fa\",\"value\":\"▷ 즉시 지급 → 1,950 쿼츠\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-68a39bb1-55d1-4ce9-8972-e9c7246d01f6\",\"nodes\":[{\"id\":\"SE-c3baf192-3d43-4d8c-b05e-048ce08ba75d\",\"value\":\"▷ 즉시 지급 → SSR 등급 가구 또는 트로피\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f418811f-f1f8-48ef-aabe-94c7ea479aaa\",\"nodes\":[{\"id\":\"SE-0cdf6f7f-ea27-490d-b843-f0e64f154f3b\",\"value\":\"▷ 10,000 이터니움 소모 → 450 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4f72de81-fb7f-4e31-830a-702341fa6b01\",\"nodes\":[{\"id\":\"SE-de0f37aa-4bdf-406e-b2ed-6356f250ac3c\",\"value\":\"▷ 50,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bf7ffd0a-9445-4dbb-be91-adb3ede2044a\",\"nodes\":[{\"id\":\"SE-2ec60a84-8bb2-4918-8714-54c802513cf8\",\"value\":\"▷ 100,000 이터니움 소모 → 450 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2c91c603-1ef2-49d0-8d2a-3f90f3fef83f\",\"nodes\":[{\"id\":\"SE-938c525d-f8dd-43e9-b909-b214f711318c\",\"value\":\"▷ 150,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f3480690-4f88-4ace-9399-830d2330140c\",\"nodes\":[{\"id\":\"SE-88771b82-0565-4c6a-9be0-4075c7a3f06e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7a1e4ed0-665e-4c46-a042-d81d859e4f0f\",\"nodes\":[{\"id\":\"SE-a3b41737-1f01-430d-90aa-0f2648fa6a42\",\"value\":\"[16차 활동 서약 보상]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c2bde959-ee5e-48c0-9add-ead18151cee7\",\"nodes\":[{\"id\":\"SE-38ae970e-420f-4c5d-b5c0-8a227f1ed66b\",\"value\":\"- 총 5,550 쿼츠 + SSR 등급 트로피\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0f10664d-4c01-44e1-bd46-c5a32b39fd4a\",\"nodes\":[{\"id\":\"SE-2e8e3068-f426-43e5-962f-4afdfab75844\",\"value\":\"▷ 즉시 지급 → 1,950 쿼츠\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1dde920d-e7a1-4f02-805f-c519f8143dad\",\"nodes\":[{\"id\":\"SE-3b7cb7f7-5fe1-4880-914d-2cca60a70a7f\",\"value\":\"▷ 즉시 지급 → [SSR 등급 트로피] 레비아 - 짜잔~ 누구게요?\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7d95c8ab-3a41-49cd-b1a1-e3357a353812\",\"nodes\":[{\"id\":\"SE-a0667106-aab5-46be-bafe-2c3f62bd459f\",\"value\":\"▷ 150,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-46b76b6d-6bb3-4de9-8904-bde8139e9a2c\",\"nodes\":[{\"id\":\"SE-c30dc4c0-b72f-438e-b6af-e6e241e91b36\",\"value\":\"▷ 150,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-706ddf74-9f53-45f9-8d5b-4339a2274e9a\",\"nodes\":[{\"id\":\"SE-367cdbf5-c527-46d8-91c8-8b558ed5a461\",\"value\":\"▷ 150,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9e64449e-e967-4604-bc14-f8187fcd6a95\",\"nodes\":[{\"id\":\"SE-e199ce1f-a05f-4679-b726-80675d916f5c\",\"value\":\"▷ 150,000 이터니움 소모 → 900 쿼츠 지급\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-41d30344-6527-4215-a4fd-b01323cafa05\",\"nodes\":[{\"id\":\"SE-96955163-06bd-45dd-afe4-9419a185329b\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bb028e32-db9e-4908-8dbc-e53ac636deae\",\"nodes\":[{\"id\":\"SE-d1ddd365-3d5d-434f-b44f-f29f84bcf721\",\"value\":\"다만 이번 16차 활동 서약의 최종 보상 수령까지의 이터니움 소비량은 동일하기에 별도의 데이터 수정과 회수 조치는 진행하지 않을 방침이며, 추후 판매되는 17차 활동 서약부터 기존과 동일한 이터니움 소비 단계와 쿼츠 보상으로 설정될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b568974d-c5c0-463e-8e75-0f64e5d55ef1\",\"nodes\":[{\"id\":\"SE-a51fca5d-d0cb-4f38-9011-227ca0a44724\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-268be966-f6a4-466f-9384-1d8142e4efa0\",\"nodes\":[{\"id\":\"SE-a43c0977-9574-4ead-aaf6-5d63a1247ad1\",\"value\":\"판매되는 상품의 데이터가 정상적으로 적용되지 않아 사장님께 심려를 끼친 점 고개 숙여 사과드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b22c8475-481e-45ec-a60a-230981cf41b8\",\"nodes\":[{\"id\":\"SE-2e671eb6-26ff-400a-8bad-eed90a9d5972\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-667ff77e-cee7-44ee-9ade-2edea1f2f181\",\"nodes\":[{\"id\":\"SE-9df720a3-3cd1-4198-82e7-c4ecdd3484ce\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2494294",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2494294"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 3,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 657,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2494294
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2494294,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2494294",
+        "title": "16차 활동 서약 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 3,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/tYXUCp7.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230803120026",
+        "updatedDate": "20230803120026",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5cea99ea-c5cb-4c06-8218-66ade4497100\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-5cea99ea-c5cb-4c06-8218-66ade4497100\", \"src\" : \"https://i.imgur.com/tYXUCp7.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/tYXUCp7.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a91ac855-0171-4e89-98e5-a8ee953ecd49\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-48eeb2cb-6fb0-4853-963e-42796de72539\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d242d2bb-bf71-4f4d-aa70-6f826f38791b\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a76cc0d5-3ae8-4d9a-8cc3-8616b68111da\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5b9eb959-36d2-462f-af88-f6aaaee9c637\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ac3d4629-a674-4baf-a102-8f7b1729a90f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-430caa89-63f4-4039-8b7f-94797135ebb5\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e8ccfbce-02e4-42a1-a9e4-f56c2921c1f0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4035a97a-cab6-452a-a343-3df74c32ba2c\">현재 판매 중인 16차 활동 서약의 오류로 인해 단계 별 소비 이터니움과 지급되는 쿼츠 보상량이 안내해 드린 내용과 상이한 점에 대해 안내해 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fcea723b-80c0-481c-aab6-ce438b0553f1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a95c7581-dbbd-4e8f-b51e-1040fc480723\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f196194b-22dd-4648-8d5e-13285274a34c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-32f9b418-64fe-4d59-adf3-c65969013ec7\">활동 서약 상품은 구매 시 즉시 획득할 수 있는 상품과 게임 플레이 목표를 달성하면 지급되는 추가 보상으로 이루어져 있는데요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bf41d361-23ab-4faf-bc28-8ecaf38acc67\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b558bf29-6c50-408d-bc49-c0a9a0e8c71d\">현재 판매 중인 16차 활동 서약은 1 ~ 4단계 활동 목표/보상이 모두 기존 활동 서약의 4단계 활동 목표/보상인 15만 이터니움 소모로 적용되고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6b547239-eb98-474b-b180-de770c46514e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4ccb52f3-d5c4-4c0c-bd06-ec914e4e2af9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a6422c32-2fe9-4a94-a28e-3dd71c80a200\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f0a6154d-3324-4cba-bbe4-3d65a5f02f2c\">이로 인해 15만 이터니움을 소모하면 1 ~ 4 단계 활동 목표 보상을 일괄적으로 받게 되며, 활동에 따른 추가 보상 또한 기존보다 900 쿼츠가 더 지급되고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8ce57d4f-ab6c-4574-b266-1390d1266e17\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-436ee6d9-d577-4693-9d2f-01180a182c47\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3dfaa94f-6fe2-4af3-9c1a-4dcb1fafa7c9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-804e0ad2-57be-4e2f-b850-d438458b393f\"><b>[기존 활동 서약 보상]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4326bf31-a2b0-4811-87f3-4f909988004f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e8a44110-f5f3-4fac-8125-08b525738079\">- 총 4,650 쿼츠 + SSR 등급 가구 또는 트로피</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-36b9e05f-9adf-4656-870a-a9e12a1d2d0e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5657136f-868f-49fd-ab12-952f04cc77fa\">▷ 즉시 지급 → 1,950 쿼츠</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-68a39bb1-55d1-4ce9-8972-e9c7246d01f6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c3baf192-3d43-4d8c-b05e-048ce08ba75d\">▷ 즉시 지급 → SSR 등급 가구 또는 트로피</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f418811f-f1f8-48ef-aabe-94c7ea479aaa\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0cdf6f7f-ea27-490d-b843-f0e64f154f3b\">▷ 10,000 이터니움 소모 → 450 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4f72de81-fb7f-4e31-830a-702341fa6b01\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-de0f37aa-4bdf-406e-b2ed-6356f250ac3c\">▷ 50,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bf7ffd0a-9445-4dbb-be91-adb3ede2044a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2ec60a84-8bb2-4918-8714-54c802513cf8\">▷ 100,000 이터니움 소모 → 450 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2c91c603-1ef2-49d0-8d2a-3f90f3fef83f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-938c525d-f8dd-43e9-b909-b214f711318c\">▷ 150,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f3480690-4f88-4ace-9399-830d2330140c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-88771b82-0565-4c6a-9be0-4075c7a3f06e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7a1e4ed0-665e-4c46-a042-d81d859e4f0f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a3b41737-1f01-430d-90aa-0f2648fa6a42\"><b>[16차 활동 서약 보상]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c2bde959-ee5e-48c0-9add-ead18151cee7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-38ae970e-420f-4c5d-b5c0-8a227f1ed66b\">- 총 5,550 쿼츠 + SSR 등급 트로피</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0f10664d-4c01-44e1-bd46-c5a32b39fd4a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2e8e3068-f426-43e5-962f-4afdfab75844\">▷ 즉시 지급 → 1,950 쿼츠</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1dde920d-e7a1-4f02-805f-c519f8143dad\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3b7cb7f7-5fe1-4880-914d-2cca60a70a7f\">▷ 즉시 지급 → [SSR 등급 트로피] 레비아 - 짜잔~ 누구게요?</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7d95c8ab-3a41-49cd-b1a1-e3357a353812\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a0667106-aab5-46be-bafe-2c3f62bd459f\">▷ 150,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-46b76b6d-6bb3-4de9-8904-bde8139e9a2c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c30dc4c0-b72f-438e-b6af-e6e241e91b36\">▷ 150,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-706ddf74-9f53-45f9-8d5b-4339a2274e9a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-367cdbf5-c527-46d8-91c8-8b558ed5a461\">▷ 150,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9e64449e-e967-4604-bc14-f8187fcd6a95\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e199ce1f-a05f-4679-b726-80675d916f5c\">▷ 150,000 이터니움 소모 → 900 쿼츠 지급</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-41d30344-6527-4215-a4fd-b01323cafa05\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-96955163-06bd-45dd-afe4-9419a185329b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bb028e32-db9e-4908-8dbc-e53ac636deae\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d1ddd365-3d5d-434f-b44f-f29f84bcf721\">다만 이번 16차 활동 서약의 최종 보상 수령까지의 이터니움 소비량은 동일하기에 별도의 데이터 수정과 회수 조치는 진행하지 않을 방침이며, 추후 판매되는 17차 활동 서약부터 기존과 동일한 이터니움 소비 단계와 쿼츠 보상으로 설정될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b568974d-c5c0-463e-8e75-0f64e5d55ef1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a51fca5d-d0cb-4f38-9011-227ca0a44724\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-268be966-f6a4-466f-9384-1d8142e4efa0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a43c0977-9574-4ead-aaf6-5d63a1247ad1\">판매되는 상품의 데이터가 정상적으로 적용되지 않아 사장님께 심려를 끼친 점 고개 숙여 사과드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b22c8475-481e-45ec-a60a-230981cf41b8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2e671eb6-26ff-400a-8bad-eed90a9d5972\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-667ff77e-cee7-44ee-9ade-2edea1f2f181\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9df720a3-3cd1-4198-82e7-c4ecdd3484ce\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2494294",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2494294"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 3,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 657,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2442782,
+      "postFeedId": 2504093,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2494294
+    }
+  }
+}

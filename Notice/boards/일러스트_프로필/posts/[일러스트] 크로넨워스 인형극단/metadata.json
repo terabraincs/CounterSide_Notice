@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1674891,
+  "folder": "[일러스트] 크로넨워스 인형극단",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 크로넨워스 인형극단/index.html",
+  "title": "[일러스트] 크로넨워스 인형극단",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T11:48:42",
+  "updated_at": "2023-03-10T11:48:42",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1674891",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjE2/MDAxNjc4MzYxNDc3MjYy.GvFLgftT4Osazb4CZK5LSjCN0DhW4bHIZhsBS1r0XV0g.uXTewbleh-79SZa35ynl1qygyfdexq-EBThOREa1Wagg.PNG/%ED%81%AC%EB%A1%9C%EB%84%A8%EC%9B%8C%EC%8A%A4%EC%9D%B8%ED%98%95%EA%B7%B9%EB%8B%A8%ED%95%98%EB%9E%8D.png",
+      "asset_path": "assets/30-illustration-profile/64/640862b35c3e5cf606ce427d7c89229f9d5bb59987451b12fd2c6909fb101f77.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/64/640862b35c3e5cf606ce427d7c89229f9d5bb59987451b12fd2c6909fb101f77.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/64/640862b35c3e5cf606ce427d7c89229f9d5bb59987451b12fd2c6909fb101f77.png",
+      "bytes": 1850575,
+      "sha256": "640862b35c3e5cf606ce427d7c89229f9d5bb59987451b12fd2c6909fb101f77",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTQ1/MDAxNjc4MzYxNDgwMzMx.Tqzq29dBh4jukfSZmh-zvYyeChyomHT7W6CPvekGWfMg.Cy7bIizas431QOFUm_iNx1tAEnFuvJTQnq3PrwQ5TRgg.PNG/%ED%81%AC%EB%A1%9C%EB%84%A8%EC%9B%8C%EC%8A%A4%EC%9D%B8%ED%98%95%EA%B7%B9%EB%8B%A8%EC%84%B8%EB%9D%BC%ED%8E%A0.png",
+      "asset_path": "assets/30-illustration-profile/f1/f17d1b1bdc249e85ae3ffc6ab54b267e97435a7903c53b9f5f950ae6ffef760f.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f1/f17d1b1bdc249e85ae3ffc6ab54b267e97435a7903c53b9f5f950ae6ffef760f.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f1/f17d1b1bdc249e85ae3ffc6ab54b267e97435a7903c53b9f5f950ae6ffef760f.png",
+      "bytes": 1658680,
+      "sha256": "f17d1b1bdc249e85ae3ffc6ab54b267e97435a7903c53b9f5f950ae6ffef760f",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "e2e413c1335619e0ead9163192089816ccd5d2ab6359f62a49f187ec5306dde6",
+  "localized_body_sha256": "3195e3e83496e799857285b2f63e5f8b1ae6cad2baa9102e59e0269981a21183"
+}

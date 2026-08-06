@@ -1,0 +1,134 @@
+{
+  "schema_version": 3,
+  "groups": [
+    {
+      "group_name": "공지사항",
+      "boards": [
+        {
+          "group_name": "공지사항",
+          "board_id": 11,
+          "board_name": "공지사항",
+          "folder": "공지사항",
+          "local_url": "boards/공지사항/index.html",
+          "api_total_count": 173,
+          "requested_count": 173,
+          "archived_count": 173
+        },
+        {
+          "group_name": "공지사항",
+          "board_id": 12,
+          "board_name": "업데이트&점검",
+          "folder": "업데이트&점검",
+          "local_url": "boards/업데이트&점검/index.html",
+          "api_total_count": 440,
+          "requested_count": 440,
+          "archived_count": 440
+        },
+        {
+          "group_name": "공지사항",
+          "board_id": 13,
+          "board_name": "GM노트",
+          "folder": "GM노트",
+          "local_url": "boards/GM노트/index.html",
+          "api_total_count": 204,
+          "requested_count": 204,
+          "archived_count": 204
+        },
+        {
+          "group_name": "공지사항",
+          "board_id": 14,
+          "board_name": "사내 정책",
+          "folder": "사내 정책",
+          "local_url": "boards/사내 정책/index.html",
+          "api_total_count": 1,
+          "requested_count": 1,
+          "archived_count": 1
+        },
+        {
+          "group_name": "공지사항",
+          "board_id": 15,
+          "board_name": "고객센터",
+          "folder": "고객센터",
+          "local_url": "boards/고객센터/index.html",
+          "api_total_count": 1,
+          "requested_count": 1,
+          "archived_count": 1
+        }
+      ]
+    },
+    {
+      "group_name": "이벤트",
+      "boards": [
+        {
+          "group_name": "이벤트",
+          "board_id": 16,
+          "board_name": "이벤트 안내",
+          "folder": "이벤트 안내",
+          "local_url": "boards/이벤트 안내/index.html",
+          "api_total_count": 519,
+          "requested_count": 519,
+          "archived_count": 519
+        },
+        {
+          "group_name": "이벤트",
+          "board_id": 17,
+          "board_name": "이벤트 결과",
+          "folder": "이벤트 결과",
+          "local_url": "boards/이벤트 결과/index.html",
+          "api_total_count": 52,
+          "requested_count": 52,
+          "archived_count": 52
+        }
+      ]
+    },
+    {
+      "group_name": "공식 미디어",
+      "boards": [
+        {
+          "group_name": "공식 미디어",
+          "board_id": 23,
+          "board_name": "가이드 웹툰",
+          "folder": "가이드 웹툰",
+          "local_url": "boards/가이드 웹툰/index.html",
+          "api_total_count": 16,
+          "requested_count": 16,
+          "archived_count": 16,
+          "source_type": "external-comics-repository"
+        },
+        {
+          "group_name": "공식 미디어",
+          "board_id": 24,
+          "board_name": "공식 웹툰",
+          "folder": "공식 웹툰",
+          "local_url": "boards/공식 웹툰/index.html",
+          "api_total_count": 234,
+          "requested_count": 234,
+          "archived_count": 234,
+          "source_type": "external-comics-repository"
+        },
+        {
+          "group_name": "공식 미디어",
+          "board_id": 26,
+          "board_name": "공식 미디어 믹스",
+          "folder": "공식 미디어 믹스",
+          "local_url": "boards/공식 미디어 믹스/index.html",
+          "api_total_count": 74,
+          "requested_count": 74,
+          "archived_count": 74,
+          "source_type": "external-media-repository"
+        },
+        {
+          "group_name": "공식 미디어",
+          "board_id": 30,
+          "board_name": "일러스트/프로필",
+          "folder": "일러스트_프로필",
+          "local_url": "boards/일러스트_프로필/index.html",
+          "api_total_count": 132,
+          "requested_count": 132,
+          "archived_count": 132,
+          "source_type": "external-media-repository"
+        }
+      ]
+    }
+  ]
+}

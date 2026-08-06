@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1625306,
+  "folder": "[웹툰] 네모가 - 숙취해소",
+  "asset_folder": "[웹툰] 네모가 - 숙취해소",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 숙취해소/index.html",
+  "title": "[웹툰] 네모가 - 숙취해소",
+  "author": "GM 이수연",
+  "created_at": "2023-02-26T16:00:31+09:00",
+  "updated_at": "2023-02-26T16:00:31+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1625306",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMjVfNzcg/MDAxNjc3MzM0MDU2MTk4.T0YUHmwSqjX3qqjMZ2IJHQY6WFtMRuuuQesd5YozTv0g.zbpfZsgK2uyq56N8I13tRAJXCKgptSSmxlFcX5k3Bfgg.JPEG/18%ED%99%94_%EC%99%84%EC%84%B1_%EC%9B%90%EA%B3%A0.jpg?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 숙취해소/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%88%99%EC%B7%A8%ED%95%B4%EC%86%8C/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%88%99%EC%B7%A8%ED%95%B4%EC%86%8C/1.jpg",
+      "bytes": 1925280
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMjVfMTUg/MDAxNjc3MzM0MDYyMjM2.EVovp4MFbfFiN1le6aOIHOVz7vVLEuB-XuAijVzOFcIg.mG6NHMAPRdygh1s8ZWf8i8-6MktJlLAmFM8O1yIZLMcg.PNG/18%ED%99%94_%EC%A7%9C%ED%88%AC%EB%A6%AC_%EC%BB%B7.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 숙취해소/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%88%99%EC%B7%A8%ED%95%B4%EC%86%8C/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%88%99%EC%B7%A8%ED%95%B4%EC%86%8C/2.png",
+      "bytes": 824407
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "00712143d2d03f27dbd8d10822a1482c918b01b9231f8cb98da5ef7e8127a81e"
+}

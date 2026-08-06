@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3588218,
+  "folder": "[일러스트] 메모리얼 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 메모리얼 스킨/index.html",
+  "title": "[일러스트] 메모리얼 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-02-14T16:00:34",
+  "updated_at": "2024-02-14T16:00:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3588218",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/0OPRQaY.jpeg",
+      "asset_path": "assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+      "bytes": 105956,
+      "sha256": "dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/37URNxk.jpeg",
+      "asset_path": "assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+      "bytes": 115268,
+      "sha256": "98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "bfd182d97918f3d727b170df7b34881b21f40454e31524e11993266e91aa207c",
+  "localized_body_sha256": "53188bfa0031379977b954bfbb3e52b18040fe682b6628d0169d352b779d19db"
+}

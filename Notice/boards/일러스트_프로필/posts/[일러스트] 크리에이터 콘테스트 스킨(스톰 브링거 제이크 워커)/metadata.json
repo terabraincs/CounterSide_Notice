@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3863496,
+  "folder": "[일러스트] 크리에이터 콘테스트 스킨(스톰 브링거 제이크 워커)",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 크리에이터 콘테스트 스킨(스톰 브링거 제이크 워커)/index.html",
+  "title": "[일러스트] 크리에이터 콘테스트 스킨(스톰 브링거 제이크 워커)",
+  "author": "GM 이수연",
+  "created_at": "2024-04-03T17:00:38",
+  "updated_at": "2024-04-03T17:00:38",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3863496",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDA0MDJfMjQx/MDAxNzEyMDQ4Mzc4Mjc2.A4jSVvtF1X8GPdygYhopZ7LQ7CNCJkx0fp3olCy6X6Ig.jAVWQaRWvcfnbviOnLz4_mYKZgeHUL6L8aUQ9wb0Ohkg.PNG/%EA%B3%B5%EB%AA%A8%EC%A0%84_%EC%A0%9C%EC%9D%B4%ED%81%AC_%EB%B6%84%EC%A0%88_(1).png",
+      "asset_path": "assets/30-illustration-profile/c5/c59f6f80d8e05841ab4640269078e18408d368090726972e264b4a5764c981c7.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c5/c59f6f80d8e05841ab4640269078e18408d368090726972e264b4a5764c981c7.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c5/c59f6f80d8e05841ab4640269078e18408d368090726972e264b4a5764c981c7.png",
+      "bytes": 819939,
+      "sha256": "c59f6f80d8e05841ab4640269078e18408d368090726972e264b4a5764c981c7",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a103124a2ef25e0a1d4b4bd5602db4b6bc147c1e6ed2991820e94659a43aa39e",
+  "localized_body_sha256": "c769fc43cba987fb4e22179ff983ffce98e658fc97745afcd2193cf45bb8bf3b"
+}

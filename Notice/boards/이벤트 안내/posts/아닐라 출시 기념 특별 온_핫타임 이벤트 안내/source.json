@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4633867,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4633867",
+      "title": "아닐라 출시 기념 특별 온/핫타임 이벤트 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 10,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/tBNtfcE.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240820170044",
+      "updatedDate": "20240820170044",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J5Q8QAKMKDMVY307T0DN3AEX\",\"components\":[{\"id\":\"SE-3cdde0e8-9dcd-49fd-8f93-66d918f08f0d\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/tBNtfcE.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/tBNtfcE.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"tBNtfcE.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-732ab23c-af66-4b07-bd29-b407800e4319\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-fbaa5caf-b10b-431a-be94-3bdac1af82f0\",\"nodes\":[{\"id\":\"SE-e03f9598-d76e-4143-aa95-3f89da41c22c\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c8bb82ca-cb36-47e8-b9c4-1a3827fa8bcd\",\"nodes\":[{\"id\":\"SE-d584fb5c-4b1f-4abc-814c-52f9d92cec41\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c288137e-e822-4393-9cc7-a17b1284d093\",\"nodes\":[{\"id\":\"SE-48507a10-9216-46e6-8d7d-5bf0940e11c6\",\"value\":\"아닐라 출시를 기념하여 진행되는 특별한 온/핫타임 이벤트를 안내해 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cf8d155a-bc2c-4e49-8c0d-41978e972135\",\"nodes\":[{\"id\":\"SE-e7a1bfe6-1a10-4e03-9dba-9ea7885132fc\",\"value\":\"자세한 사항을 아래의 내용을 참고해 주세요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1cfff88c-2c64-43ff-bb7f-a50bfebf21f3\",\"nodes\":[{\"id\":\"SE-70cceb1f-9167-42d5-96ea-80eae3f88bd1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c4b75b9b-aa9d-4868-a166-9462f0b0f174\",\"nodes\":[{\"id\":\"SE-414c4555-f916-447b-bec2-f77fd1f7f767\",\"value\":\"◆ 온타임 이벤트 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ee5cfa02-9c2f-4f6e-9e13-e9468d1691e1\",\"nodes\":[{\"id\":\"SE-3391bda2-2942-481f-b7b6-169f0d0f33d5\",\"value\":\"▷ 2024.8.22(목) ~ 2024.8.27(화)\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7a7d8072-39fe-46ff-8e48-c8f19a26a083\",\"nodes\":[{\"id\":\"SE-513828a7-db54-44df-a656-ec33120c2d1a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3c0f0239-c4f0-4e4c-9627-fa674d8e7211\",\"nodes\":[{\"id\":\"SE-97bcd9de-c450-4215-a4e4-56f09f5ec39a\",\"value\":\"◆ 온타임 이벤트 선물\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d655253b-c0a5-4f19-bd0c-41c790c686c8\",\"nodes\":[{\"id\":\"SE-014904b7-4c2e-48c4-8f77-d9c0a30ff1c7\",\"value\":\"▷ 300,000 크레딧\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d260703b-9480-41f1-8e89-25a2274dd2eb\",\"nodes\":[{\"id\":\"SE-63efd2bb-365c-41c7-9a70-34ec1e69add3\",\"value\":\"▷ 2,000 정보\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9396747c-3848-443d-9c87-164af6d40a1e\",\"nodes\":[{\"id\":\"SE-7dbc381a-744d-4237-8ad5-19d471edc545\",\"value\":\"▷ 모의작전 연수 허가증 선택권 2개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-51955f6f-8804-4f03-9b16-911c5d250855\",\"nodes\":[{\"id\":\"SE-0b773ffe-99e5-446e-be82-416009875144\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e33efa6c-4f4b-4c8d-8267-d7de9d57b7e2\",\"nodes\":[{\"id\":\"SE-f57cad92-f0e2-4cb9-8e04-c2d06b6d9cba\",\"value\":\"◆ 온타임 이벤트 참여 방법\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-df4741b7-236a-429b-8c00-6b6cd491c514\",\"nodes\":[{\"id\":\"SE-cf27bda5-5dcc-41f1-8094-402fd5cb311a\",\"value\":\"- 매일 접속 시 우편함으로 이벤트 선물이 지급됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8b0ce651-6091-46c0-8c4b-236fda53c27b\",\"nodes\":[{\"id\":\"SE-3a2eb74a-87f3-4f53-8876-8b32e3947cd3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9ea7cead-e5c3-4359-95a2-4e2b6fb9450c\",\"nodes\":[{\"id\":\"SE-86489b1c-7f8e-43b5-b854-7bc90f7d9184\",\"value\":\"◆ 핫타임 이벤트 효과​\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2491ca9f-7266-4bbc-b3e9-02d2b046ebb2\",\"nodes\":[{\"id\":\"SE-00b1c31c-a93d-46fa-88d0-560d11eeefa7\",\"value\":\"1)  2024.8.21(수) 00:00 ~ 2024.8.27(화) 23:59\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d6461337-88ff-4e3c-a101-808c553ea1e0\",\"nodes\":[{\"id\":\"SE-fc10c7f1-0c42-4a79-bb10-7bf08ed454e2\",\"value\":\"▷ 장비 제작 크레딧 감소 -20%\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1bf1943a-c18d-4958-a566-0d68065f92c0\",\"nodes\":[{\"id\":\"SE-14376055-c760-4ffd-9c2e-adec1ba00366\",\"value\":\"▷ 장비 튜닝/정밀화 크레딧 감소 -20%\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-08e06c0e-ec4c-43f5-a88a-e244067d8d00\",\"nodes\":[{\"id\":\"SE-74f89e5c-57cc-4b6d-a52e-134cd41ff003\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8fe0382f-8708-40ab-9ae2-8f7f5174d70c\",\"nodes\":[{\"id\":\"SE-6848f864-82bd-4e64-a338-b0ec8e1e4c4e\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9eedb691-a171-438e-b25a-694515c291ff\",\"nodes\":[{\"id\":\"SE-563825ab-19fc-4af4-91dd-3c34b73c360c\",\"value\":\"- 온타임 이벤트 선물은 매일 1회만 받을 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-939c5c7d-96f3-4593-8f2e-03ac34a0bf8b\",\"nodes\":[{\"id\":\"SE-7f190d17-ab10-4452-af89-65a1a62edf10\",\"value\":\"- 온타임 이벤트 선물은 유효기간 종료 시 삭제되니 기간 내에 수령하시길 권해드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-123d6da6-8b0e-4e10-9d4c-356bb460324c\",\"nodes\":[{\"id\":\"SE-ce9e8334-0394-4d48-a5d7-b9d20b98b44c\",\"value\":\"- 적용 중인 핫타임 효과는 로비 화면의 닉네임 우측 핫타임 버프 이미지를 클릭하시면 확인하실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":3063,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4633867",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4633867"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 10,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 648,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4633867
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4633867,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4633867",
+        "title": "아닐라 출시 기념 특별 온/핫타임 이벤트 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 10,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/tBNtfcE.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240820170044",
+        "updatedDate": "20240820170044",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-3cdde0e8-9dcd-49fd-8f93-66d918f08f0d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-3cdde0e8-9dcd-49fd-8f93-66d918f08f0d\", \"src\" : \"https://i.imgur.com/tBNtfcE.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/tBNtfcE.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-732ab23c-af66-4b07-bd29-b407800e4319\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fbaa5caf-b10b-431a-be94-3bdac1af82f0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e03f9598-d76e-4143-aa95-3f89da41c22c\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c8bb82ca-cb36-47e8-b9c4-1a3827fa8bcd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d584fb5c-4b1f-4abc-814c-52f9d92cec41\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c288137e-e822-4393-9cc7-a17b1284d093\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-48507a10-9216-46e6-8d7d-5bf0940e11c6\">아닐라 출시를 기념하여 진행되는 특별한 온/핫타임 이벤트를 안내해 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cf8d155a-bc2c-4e49-8c0d-41978e972135\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e7a1bfe6-1a10-4e03-9dba-9ea7885132fc\">자세한 사항을 아래의 내용을 참고해 주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1cfff88c-2c64-43ff-bb7f-a50bfebf21f3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-70cceb1f-9167-42d5-96ea-80eae3f88bd1\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c4b75b9b-aa9d-4868-a166-9462f0b0f174\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-414c4555-f916-447b-bec2-f77fd1f7f767\"><b>◆ 온타임 이벤트 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ee5cfa02-9c2f-4f6e-9e13-e9468d1691e1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3391bda2-2942-481f-b7b6-169f0d0f33d5\">▷ 2024.8.22(목) ~ 2024.8.27(화)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7a7d8072-39fe-46ff-8e48-c8f19a26a083\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-513828a7-db54-44df-a656-ec33120c2d1a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3c0f0239-c4f0-4e4c-9627-fa674d8e7211\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-97bcd9de-c450-4215-a4e4-56f09f5ec39a\"><b>◆ 온타임 이벤트 선물</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d655253b-c0a5-4f19-bd0c-41c790c686c8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-014904b7-4c2e-48c4-8f77-d9c0a30ff1c7\">▷ 300,000 크레딧</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d260703b-9480-41f1-8e89-25a2274dd2eb\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-63efd2bb-365c-41c7-9a70-34ec1e69add3\">▷ 2,000 정보</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9396747c-3848-443d-9c87-164af6d40a1e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7dbc381a-744d-4237-8ad5-19d471edc545\">▷ 모의작전 연수 허가증 선택권 2개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-51955f6f-8804-4f03-9b16-911c5d250855\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0b773ffe-99e5-446e-be82-416009875144\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e33efa6c-4f4b-4c8d-8267-d7de9d57b7e2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f57cad92-f0e2-4cb9-8e04-c2d06b6d9cba\"><b>◆ 온타임 이벤트 참여 방법</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-df4741b7-236a-429b-8c00-6b6cd491c514\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-cf27bda5-5dcc-41f1-8094-402fd5cb311a\">- 매일 접속 시 우편함으로 이벤트 선물이 지급됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8b0ce651-6091-46c0-8c4b-236fda53c27b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3a2eb74a-87f3-4f53-8876-8b32e3947cd3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9ea7cead-e5c3-4359-95a2-4e2b6fb9450c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-86489b1c-7f8e-43b5-b854-7bc90f7d9184\"><b>◆ 핫타임 이벤트 효과​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2491ca9f-7266-4bbc-b3e9-02d2b046ebb2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-00b1c31c-a93d-46fa-88d0-560d11eeefa7\">1)  2024.8.21(수) 00:00 ~ 2024.8.27(화) 23:59</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d6461337-88ff-4e3c-a101-808c553ea1e0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fc10c7f1-0c42-4a79-bb10-7bf08ed454e2\">▷ 장비 제작 크레딧 감소 -20%</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1bf1943a-c18d-4958-a566-0d68065f92c0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-14376055-c760-4ffd-9c2e-adec1ba00366\">▷ 장비 튜닝/정밀화 크레딧 감소 -20%</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-08e06c0e-ec4c-43f5-a88a-e244067d8d00\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-74f89e5c-57cc-4b6d-a52e-134cd41ff003\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8fe0382f-8708-40ab-9ae2-8f7f5174d70c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6848f864-82bd-4e64-a338-b0ec8e1e4c4e\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9eedb691-a171-438e-b25a-694515c291ff\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-563825ab-19fc-4af4-91dd-3c34b73c360c\">- 온타임 이벤트 선물은 매일 1회만 받을 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-939c5c7d-96f3-4593-8f2e-03ac34a0bf8b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7f190d17-ab10-4452-af89-65a1a62edf10\">- 온타임 이벤트 선물은 유효기간 종료 시 삭제되니 기간 내에 수령하시길 권해드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-123d6da6-8b0e-4e10-9d4c-356bb460324c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ce9e8334-0394-4d48-a5d7-b9d20b98b44c\">- 적용 중인 핫타임 효과는 로비 화면의 닉네임 우측 핫타임 버프 이미지를 클릭하시면 확인하실 수 있습니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4633867",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4633867"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 10,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 648,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4622747,
+      "postFeedId": 4653490,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4633867
+    }
+  }
+}

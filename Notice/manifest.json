@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "crawler_version": "2.1.0",
+  "started_at": "2026-08-01T11:08:04+09:00",
+  "completed_at": "2026-08-01T11:15:19+09:00",
+  "lounge_id": "COUNTERSIDE",
+  "board_count": 7,
+  "api_total_count": 1390,
+  "requested_count": 1390,
+  "archived_count": 1390,
+  "complete": true,
+  "media_complete": true,
+  "boards": [
+    {
+      "group_name": "공지사항",
+      "board_id": 11,
+      "board_name": "공지사항",
+      "folder": "공지사항",
+      "local_url": "boards/공지사항/index.html",
+      "api_total_count": 173,
+      "requested_count": 173,
+      "archived_count": 173
+    },
+    {
+      "group_name": "공지사항",
+      "board_id": 12,
+      "board_name": "업데이트&점검",
+      "folder": "업데이트&점검",
+      "local_url": "boards/업데이트&점검/index.html",
+      "api_total_count": 440,
+      "requested_count": 440,
+      "archived_count": 440
+    },
+    {
+      "group_name": "공지사항",
+      "board_id": 13,
+      "board_name": "GM노트",
+      "folder": "GM노트",
+      "local_url": "boards/GM노트/index.html",
+      "api_total_count": 204,
+      "requested_count": 204,
+      "archived_count": 204
+    },
+    {
+      "group_name": "공지사항",
+      "board_id": 14,
+      "board_name": "사내 정책",
+      "folder": "사내 정책",
+      "local_url": "boards/사내 정책/index.html",
+      "api_total_count": 1,
+      "requested_count": 1,
+      "archived_count": 1
+    },
+    {
+      "group_name": "공지사항",
+      "board_id": 15,
+      "board_name": "고객센터",
+      "folder": "고객센터",
+      "local_url": "boards/고객센터/index.html",
+      "api_total_count": 1,
+      "requested_count": 1,
+      "archived_count": 1
+    },
+    {
+      "group_name": "이벤트",
+      "board_id": 16,
+      "board_name": "이벤트 안내",
+      "folder": "이벤트 안내",
+      "local_url": "boards/이벤트 안내/index.html",
+      "api_total_count": 519,
+      "requested_count": 519,
+      "archived_count": 519
+    },
+    {
+      "group_name": "이벤트",
+      "board_id": 17,
+      "board_name": "이벤트 결과",
+      "folder": "이벤트 결과",
+      "local_url": "boards/이벤트 결과/index.html",
+      "api_total_count": 52,
+      "requested_count": 52,
+      "archived_count": 52
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "image_storage": {
+    "mode": "external-board-sharded",
+    "base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main",
+    "directory": "assets",
+    "reference_count": 7019,
+    "unique_image_count": 4640,
+    "unique_bytes": 2604147680
+  },
+  "external_media": {
+    "group_name": "공식 미디어",
+    "board_count": 2,
+    "archived_count": 250,
+    "asset_base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main"
+  },
+  "external_media_assets": {
+    "group_name": "공식 미디어",
+    "board_count": 2,
+    "archived_count": 206,
+    "asset_base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main"
+  }
+}

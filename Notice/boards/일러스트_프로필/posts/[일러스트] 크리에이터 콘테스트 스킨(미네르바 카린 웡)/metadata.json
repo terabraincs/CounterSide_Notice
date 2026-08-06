@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 4201299,
+  "folder": "[일러스트] 크리에이터 콘테스트 스킨(미네르바 카린 웡)",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 크리에이터 콘테스트 스킨(미네르바 카린 웡)/index.html",
+  "title": "[일러스트] 크리에이터 콘테스트 스킨(미네르바 카린 웡)",
+  "author": "GM 이수연",
+  "created_at": "2024-06-07T16:00:40",
+  "updated_at": "2024-06-07T16:00:40",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4201299",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/PUiBtNf.jpeg",
+      "asset_path": "assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+      "bytes": 126178,
+      "sha256": "fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "793d21789f7104987b182c1c05583286f925fc7222d553e32db63382af0c61dd",
+  "localized_body_sha256": "f03a41b82d37744c69a0a10b1b143be4e6ce0b519d9be1f6899ce6d2af9ddc90"
+}

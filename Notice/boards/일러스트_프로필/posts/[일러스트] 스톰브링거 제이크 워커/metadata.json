@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675317,
+  "folder": "[일러스트] 스톰브링거 제이크 워커",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 스톰브링거 제이크 워커/index.html",
+  "title": "[일러스트] 스톰브링거 제이크 워커",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:03:57",
+  "updated_at": "2023-03-10T14:03:57",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675317",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfNDAg/MDAxNjc4MzY5MjM1MDI0.8ku2WNmsKuH1U-YMSftmCf88WMNl_GkD8q5nMiky92og.M_VnFfrzgfSYKHHNBR3pGlG7VoQpBoapFemdco2FgI0g.PNG/%EC%8A%A4%ED%86%B0_%EB%B8%8C%EB%A7%81%EA%B1%B0_%EC%A0%9C%EC%9D%B4%ED%81%AC_%EC%9B%8C%EC%BB%A4.png",
+      "asset_path": "assets/30-illustration-profile/63/63752aa7032421495c6e9d80204ed8da1ddbbd0583afc648549417d9972b6bc3.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/63/63752aa7032421495c6e9d80204ed8da1ddbbd0583afc648549417d9972b6bc3.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/63/63752aa7032421495c6e9d80204ed8da1ddbbd0583afc648549417d9972b6bc3.png",
+      "bytes": 1525927,
+      "sha256": "63752aa7032421495c6e9d80204ed8da1ddbbd0583afc648549417d9972b6bc3",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a746f4788b6e1d48da5995352306f33d7f7e1f42bc0af95dda23096b9bd28d70",
+  "localized_body_sha256": "cfc292fce8bf8c9afd7f669b893daa7225144b36f7115645e5fa21a5e56454fb"
+}

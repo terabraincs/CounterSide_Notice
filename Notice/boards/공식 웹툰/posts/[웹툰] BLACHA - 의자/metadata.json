@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1929263,
+  "folder": "[웹툰] BLACHA - 의자",
+  "asset_folder": "[웹툰] BLACHA - 의자",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 의자/index.html",
+  "title": "[웹툰] BLACHA - 의자",
+  "author": "GM 이수연",
+  "created_at": "2023-05-07T16:00:37+09:00",
+  "updated_at": "2023-05-30T17:14:32+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1929263",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MzBfMjk1/MDAxNjg1NDM0NDI3NDQx.pQdgLcWjOeg6w9bB99OK7yOEpPx2GRYRfM5AxFdvx50g.CNA4erG9-i-o57cySm1K9eWY-1sgsnusKI7jzM_AiUwg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_002%ED%99%94_%EB%B3%B4%EC%A0%95.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 의자/1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%9D%98%EC%9E%90/1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%9D%98%EC%9E%90/1.png",
+      "bytes": 1974226
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MDRfNjUg/MDAxNjgzMjA5ODcyNzAy.z1Jh5OotbyH9R8tgHcX4UN7xKiBipvHbo8iJcjrIdkcg.amaSbuJmmlULYBUMF7cAsLZlwvB9AR06UjvNLbqdLukg.PNG/002_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 의자/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%9D%98%EC%9E%90/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%9D%98%EC%9E%90/2.png",
+      "bytes": 838437
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "8b885e617c957ac6d4c7328cf5112947e8554b1d41c98d90fef1c146ad57c78c"
+}

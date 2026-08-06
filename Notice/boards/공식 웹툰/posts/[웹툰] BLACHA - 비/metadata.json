@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 7839373,
+  "folder": "[웹툰] BLACHA - 비",
+  "asset_folder": "[웹툰] BLACHA - 비",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 비/index.html",
+  "title": "[웹툰] BLACHA - 비",
+  "author": "GM 이수연",
+  "created_at": "2026-06-24T10:00:35+09:00",
+  "updated_at": "2026-06-24T10:00:35+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7839373",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNjA2MjNfMiAg/MDAxNzgyMjA3ODA4NTc4.3xVh_avxYfskP7QeN6sqBoV-ujwYvEE0qwBEzdfmuukg.e9hQbMkUSwPAEZUX4FmQfOaVbHRxfqhiqG2g3rjDRmYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 비/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/1.jpg",
+      "bytes": 207876
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNjA2MjNfMjgy/MDAxNzgyMjA3NzY3MTI3.5aiXFnQ-eAc9X-ABb85-fcB8jR980YSUGhwOFp5ifc8g.k4H6XGnbwP-hzglfF7MXLBJC9O-cXrdJ3qq9Vnrv7REg.JPEG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_031%ED%99%94.jpg?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 비/2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/2.jpg",
+      "bytes": 1512842
+    },
+    {
+      "number": 3,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNjA2MjNfMTAg/MDAxNzgyMjA3NzY3MTMx.N4gd2gHwPkbMCClbA83ng60bs4bP4jb1ePm7BSwd_LEg.74XjQ8gSTXdF61G_yXKzCJxPxMDDk922jeT-zD1LOtMg.JPEG/031_%EC%A7%9C%EB%9D%BC%EC%8B%9C.jpg?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 비/3.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/3.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%B9%84/3.jpg",
+      "bytes": 721628
+    }
+  ],
+  "image_count": 3,
+  "localized_body_sha256": "79fcd313782d3a95164de85cf7a597e0543f0ebb87ef853dc3aa03f5a9311f0c"
+}

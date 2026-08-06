@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4227372,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4227372",
+      "title": "6/12(수) 오픈마켓 결제 프로세스 악용 대상자 단속 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 1,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/kHR40hb.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240612150036",
+      "updatedDate": "20240612150036",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J05EN1F4E4Z12F0F9JX5DABS\",\"components\":[{\"id\":\"SE-d1adcf8f-1fa0-4a0b-bb63-a43e11d2ea26\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-50b1a0c5-9c6d-4151-86e7-5521be7db683\",\"nodes\":[{\"id\":\"SE-113a37ce-4098-4838-9269-c06da53ad0fa\",\"src\":\"https://i.imgur.com/kHR40hb.png\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/kHR40hb.png\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":472,\"fileName\":\"kHR40hb.png\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-d339f496-4a04-4abe-a620-8e16e6df32ff\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2bba2cf7-fdbd-40e7-aa3a-0ca3409f364d\",\"nodes\":[{\"id\":\"SE-d7783d98-1119-4fa2-aaaf-795da68bd6a8\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f8c8355d-958e-4b8a-824b-426b1f5109bd\",\"nodes\":[{\"id\":\"SE-8a71e79a-a39f-44d8-9582-e747505047c5\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f8a9e4e8-83e0-44e6-bd6f-f784ece31a40\",\"nodes\":[{\"id\":\"SE-41a091b8-9030-4e14-ad4b-c98de19762ea\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8217fbed-7ec0-457c-8c0a-9f9780b0b402\",\"nodes\":[{\"id\":\"SE-df9443ec-806b-4846-857f-4f6bd6b35b87\",\"value\":\"오픈마켓 스토어 및 서비스 관련 프로세스 악용 대상자 단속 결과를 안내해 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-062b7eae-38f9-4bf3-9907-b149956e6f86\",\"nodes\":[{\"id\":\"SE-3814a2a8-dfb1-4aec-b726-fe4a8050a13a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-509c3027-f78f-47b7-bc0b-8642c83364a4\",\"nodes\":[{\"id\":\"SE-01882f4c-818a-4c34-9c73-2ab6af18b153\",\"value\":\"카운터사이드 또는 마켓에서 제공하는 프로세스를 악용하는 경우 이용 제한 조치를 진행하고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f79b46f3-104b-4cfd-adcf-0a6a3fecb0c9\",\"nodes\":[{\"id\":\"SE-72526806-8966-4077-93ea-aeabe338e241\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1be56d9a-e309-4495-8157-e414f27669ad\",\"nodes\":[{\"id\":\"SE-5d9eba40-6f3a-4c0e-847c-565ef331d29a\",\"value\":\"구매한 상품의 청약 철회를 원하는 경우 고객센터로 문의해 주시길 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a292aae1-84e3-4f63-8902-4df917c180e3\",\"nodes\":[{\"id\":\"SE-af8f4503-0f84-47f1-b810-55ae914229be\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d08a55f-3ba5-4dee-8704-d4d79bb136e9\",\"nodes\":[{\"id\":\"SE-ea950b0a-3f72-447a-98d5-1e9f877ddae2\",\"value\":\"◈ 운영정책 위반 대상자 제재 안내\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1cf882c9-1ff2-4171-95b8-e85eec3d8ed8\",\"nodes\":[{\"id\":\"SE-e207ce90-6d45-4510-a0e0-ab6d39104c8d\",\"value\":\"- 제재 내용: 오픈마켓 스토어 및 서비스 관련 프로세스 악용\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-435dcc56-8224-4f1d-9077-b5f14d6e09df\",\"nodes\":[{\"id\":\"SE-a3d554ca-24c4-4cce-a509-d3dcbadbeb8a\",\"value\":\"- 제재 일시: 2024년 6월 12일(수)\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9cdd30b6-f265-42e7-be77-25511130cae6\",\"nodes\":[{\"id\":\"SE-751fcf1c-575a-4a01-a887-9cadfb110ba5\",\"value\":\"- 이용 제한 기간: 부당이득 회수시까지 영구제한\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fbed98cd-cdab-4eb8-a035-33c686a402d6\",\"nodes\":[{\"id\":\"SE-3020a9cc-e163-472e-b579-bf83001fea0f\",\"value\":\"- 제재대상자: 총 1명\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b5328510-a9ff-4155-8146-e1ee8ed59828\",\"nodes\":[{\"id\":\"SE-5bb1d041-ec1b-4bb4-b23a-79e479a73cba\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-414ecf91-bc78-4f29-b992-9c28133e1f86\",\"nodes\":[{\"id\":\"SE-90f2d5ed-9221-486d-8d35-b3d519115207\",\"value\":\"※ 이용제한 조치 정책에 따라 조치된 사항에 대해 이의제기가 필요하신 경우, 1:1 문의를 접수해 주시길 부탁드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b0c6154f-e464-4789-8f95-c2db79c5d0b0\",\"nodes\":[{\"id\":\"SE-68c21e36-7930-4e30-b6c1-40cf2a5c4d4f\",\"value\":\"​※ 이용제한 조치에 관한 자세한 사항은\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-7a0f0aa4-8e1c-4a91-bf6b-2bf44e05a008\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-7712fe40-a6cf-4431-9ea5-d1dbcb73e7bc\",\"value\":\"[운영정책]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://counterside.com/terms/item/ct/kr/chk/operati\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-e0357124-87f8-4be6-8e2f-ac3959477801\",\"value\":\"을 참고해 주시길 부탁드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-94852a3f-5942-4834-97a1-e02a57046566\",\"nodes\":[{\"id\":\"SE-a6baf277-113a-42dc-a16a-9e042328664e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2fd27c44-de12-4afe-8b38-65b3749c5265\",\"nodes\":[{\"id\":\"SE-8c72dbe4-c6f1-4669-bef5-36d9882165a2\",\"value\":\"앞으로도 공정하고 쾌적한 환경을 제공해 드릴 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b7ffbe64-8496-47a0-8e40-43d6034f8c9a\",\"nodes\":[{\"id\":\"SE-fb3f578a-570e-4e29-912e-8e09393963fb\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4e21bde6-0310-4b06-ac8b-a7f201bda933\",\"nodes\":[{\"id\":\"SE-0031b0c9-c114-489d-af62-a54cf7a1a437\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":1579,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4227372",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4227372"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 1,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 171,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4227372
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4227372,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4227372",
+        "title": "6/12(수) 오픈마켓 결제 프로세스 악용 대상자 단속 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 1,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/kHR40hb.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240612150036",
+        "updatedDate": "20240612150036",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d1adcf8f-1fa0-4a0b-bb63-a43e11d2ea26\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-50b1a0c5-9c6d-4151-86e7-5521be7db683\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-113a37ce-4098-4838-9269-c06da53ad0fa\", \"src\" : \"https://i.imgur.com/kHR40hb.png\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/kHR40hb.png\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-system  se-style-unset \" id=\"SE-d339f496-4a04-4abe-a620-8e16e6df32ff\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2bba2cf7-fdbd-40e7-aa3a-0ca3409f364d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d7783d98-1119-4fa2-aaaf-795da68bd6a8\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f8c8355d-958e-4b8a-824b-426b1f5109bd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8a71e79a-a39f-44d8-9582-e747505047c5\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f8a9e4e8-83e0-44e6-bd6f-f784ece31a40\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-41a091b8-9030-4e14-ad4b-c98de19762ea\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8217fbed-7ec0-457c-8c0a-9f9780b0b402\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-df9443ec-806b-4846-857f-4f6bd6b35b87\">오픈마켓 스토어 및 서비스 관련 프로세스 악용 대상자 단속 결과를 안내해 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-062b7eae-38f9-4bf3-9907-b149956e6f86\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3814a2a8-dfb1-4aec-b726-fe4a8050a13a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-509c3027-f78f-47b7-bc0b-8642c83364a4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-01882f4c-818a-4c34-9c73-2ab6af18b153\">카운터사이드 또는 마켓에서 제공하는 프로세스를 악용하는 경우 이용 제한 조치를 진행하고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f79b46f3-104b-4cfd-adcf-0a6a3fecb0c9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-72526806-8966-4077-93ea-aeabe338e241\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1be56d9a-e309-4495-8157-e414f27669ad\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5d9eba40-6f3a-4c0e-847c-565ef331d29a\">구매한 상품의 청약 철회를 원하는 경우 고객센터로 문의해 주시길 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a292aae1-84e3-4f63-8902-4df917c180e3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-af8f4503-0f84-47f1-b810-55ae914229be\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d08a55f-3ba5-4dee-8704-d4d79bb136e9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ea950b0a-3f72-447a-98d5-1e9f877ddae2\"><b>◈ 운영정책 위반 대상자 제재 안내</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1cf882c9-1ff2-4171-95b8-e85eec3d8ed8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e207ce90-6d45-4510-a0e0-ab6d39104c8d\">- 제재 내용: 오픈마켓 스토어 및 서비스 관련 프로세스 악용</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-435dcc56-8224-4f1d-9077-b5f14d6e09df\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a3d554ca-24c4-4cce-a509-d3dcbadbeb8a\">- 제재 일시: 2024년 6월 12일(수)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9cdd30b6-f265-42e7-be77-25511130cae6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-751fcf1c-575a-4a01-a887-9cadfb110ba5\">- 이용 제한 기간: 부당이득 회수시까지 영구제한</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fbed98cd-cdab-4eb8-a035-33c686a402d6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3020a9cc-e163-472e-b579-bf83001fea0f\">- 제재대상자: 총 1명</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b5328510-a9ff-4155-8146-e1ee8ed59828\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5bb1d041-ec1b-4bb4-b23a-79e479a73cba\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-414ecf91-bc78-4f29-b992-9c28133e1f86\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-90f2d5ed-9221-486d-8d35-b3d519115207\">※ 이용제한 조치 정책에 따라 조치된 사항에 대해 이의제기가 필요하신 경우, 1:1 문의를 접수해 주시길 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b0c6154f-e464-4789-8f95-c2db79c5d0b0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-68c21e36-7930-4e30-b6c1-40cf2a5c4d4f\">​※ 이용제한 조치에 관한 자세한 사항은</span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7a0f0aa4-8e1c-4a91-bf6b-2bf44e05a008\"><b> </b></span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7712fe40-a6cf-4431-9ea5-d1dbcb73e7bc\"><a href=\"https://counterside.com/terms/item/ct/kr/chk/operati\" class=\"se-link\" target=\"_blank\"><b>[운영정책]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e0357124-87f8-4be6-8e2f-ac3959477801\">을 참고해 주시길 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-94852a3f-5942-4834-97a1-e02a57046566\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a6baf277-113a-42dc-a16a-9e042328664e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2fd27c44-de12-4afe-8b38-65b3749c5265\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8c72dbe4-c6f1-4669-bef5-36d9882165a2\">앞으로도 공정하고 쾌적한 환경을 제공해 드릴 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b7ffbe64-8496-47a0-8e40-43d6034f8c9a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-fb3f578a-570e-4e29-912e-8e09393963fb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4e21bde6-0310-4b06-ac8b-a7f201bda933\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0031b0c9-c114-489d-af62-a54cf7a1a437\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4227372",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4227372"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 1,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 171,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4190399,
+      "postFeedId": 4302809,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4227372
+    }
+  }
+}

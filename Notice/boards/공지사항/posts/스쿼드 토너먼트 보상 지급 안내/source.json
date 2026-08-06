@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4714088,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4714088",
+      "title": "스쿼드 토너먼트 보상 지급 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 1,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/gfaJpdE.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240904192956",
+      "updatedDate": "20240904192956",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J6Y99M2XZZWXXJYZZH2GSCEP\",\"components\":[{\"id\":\"SE-fc8fbd6a-e159-48cd-98dc-a6f9cd3f86f1\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/gfaJpdE.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/gfaJpdE.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"gfaJpdE.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-1b10b114-2fc1-4005-a65a-d342ec108926\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-5cb388c5-9f68-4d7f-a9b8-29ef14b9b065\",\"nodes\":[{\"id\":\"SE-8bacceaf-5699-49a3-bf8c-4881a447306b\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-05b6c1b4-9324-4724-8a14-1681f8f8b3c4\",\"nodes\":[{\"id\":\"SE-fdbf1f9f-9c71-4f04-9b6b-4d97e866603b\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2210429d-477e-4661-a59d-4dfb2f2eaff9\",\"nodes\":[{\"id\":\"SE-b2617184-afea-47b3-8b4b-4c6736945597\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ae99db2d-84f0-4a39-a51e-0e03fa51b372\",\"nodes\":[{\"id\":\"SE-60fe8e72-88a7-46cb-b74c-9a964320c8cd\",\"value\":\"9/4(수) 업데이트 이후 스쿼드 토너먼트 순위 및 예측 보상을 획득할 수 없는 오류가 발생하고 있는 것으로 확인하였습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d9a80749-ba99-426a-85e9-5079328e5c40\",\"nodes\":[{\"id\":\"SE-946ef21f-f84b-412b-aefb-62beb8421aab\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f13d1e85-f75d-4f67-b3b4-47b9cea053cd\",\"nodes\":[{\"id\":\"SE-1d09b765-2574-42bd-9057-457b2147c53c\",\"value\":\"먼저, 보상 획득 오류로 사장님께 불편을 드려 대단히 죄송합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a9a7d1f5-8846-45ba-98ec-1f396b3e186f\",\"nodes\":[{\"id\":\"SE-8c7bedf5-11dd-48f3-8554-f9432d8b1c8e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-74dba7de-9bce-478e-947f-1a4045eabe01\",\"nodes\":[{\"id\":\"SE-72be8547-298c-4bfd-a0c5-46420025174c\",\"value\":\"해당 오류의 수정을 위해서는 앱 업데이트가 필요한 것으로 확인하였습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8288ad36-1899-474a-bc44-730d9964da89\",\"nodes\":[{\"id\":\"SE-6e913b0c-64df-4520-ac99-53e86bc6d791\",\"value\":\"다만, 앱 업데이트를 진행하는 경우 플랫폼 스토어 검수 등 준비 시간이 필요하여 부득이하게 이번 스쿼드 토너먼트의 보상은 우편으로 지급해 드릴 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-89f80d37-3e62-4875-9285-89e3d698e66a\",\"nodes\":[{\"id\":\"SE-523f8535-dc11-40d7-81d9-bb05e8cb7902\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f9c145d1-51a1-4977-9aa2-49aead491122\",\"nodes\":[{\"id\":\"SE-a7c9c3f5-3a3f-4f7a-9a20-d5a516ff37c9\",\"value\":\"자세한 내용은 아래 안내해 드리는 사항을 참고해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6b368087-bd2d-491a-a927-89000c34a709\",\"nodes\":[{\"id\":\"SE-c8ce3d16-3bcc-40ec-a9fe-71374193049a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-56e317e1-a9fc-4459-be2a-a68978378b38\",\"nodes\":[{\"id\":\"SE-be3e002d-b739-4420-a881-9d85f82149bd\",\"value\":\"▣ 지급 일시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d2d73169-5f0e-4760-bdce-0cb9bcdb335b\",\"nodes\":[{\"id\":\"SE-8357d16b-04f1-4867-98e6-074cfa08c97f\",\"value\":\"- 2024.9.11(수) 정기 점검 시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b497d561-2ef7-4307-be75-9a633e37f168\",\"nodes\":[{\"id\":\"SE-1468605f-40fe-40fb-a88e-8c9454c045cd\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-eb735d5d-db53-44fc-9274-c25b05a561b4\",\"nodes\":[{\"id\":\"SE-f6a3ed15-2655-4da1-b936-c9277f986119\",\"value\":\"▣ 지급 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d65f141e-db04-44c5-9643-57ae2c05582a\",\"nodes\":[{\"id\":\"SE-9657377c-2195-441d-b1ea-de91cd596ec1\",\"value\":\"- 스쿼드 토너먼트 순위 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1fed2ebb-59d7-48e4-86a5-c1f98bd9773c\",\"nodes\":[{\"id\":\"SE-2c75534a-1fd3-49c4-b6c3-d6c01e9cd061\",\"value\":\"- 스쿼드 토너먼트 예측 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-50af7d14-3778-4325-9e28-87445410050f\",\"nodes\":[{\"id\":\"SE-ec4dacdc-836b-4a86-aa69-ce001274b9e3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1c86f18d-10d9-4e58-9630-1ee76bbd5a83\",\"nodes\":[{\"id\":\"SE-1f906bae-f1d8-4c8f-b5d5-4ee1a16dc95b\",\"value\":\"※ 스쿼드 토너먼트 보상 우편은 2024.10.11(금) 14:00까지 접속 시 획득하실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-056a7d18-e8d4-4ca2-a7d4-3c372e0fefac\",\"nodes\":[{\"id\":\"SE-2e27680c-73eb-4455-9593-4c50c670570b\",\"value\":\"※ 스쿼드 토너먼트 보상 우편은 수신 이후 30일의 유효기간이 발생합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-db3de1e1-2b40-45f1-9bc1-a5a4771fdafc\",\"nodes\":[{\"id\":\"SE-70e25d8d-fc34-4536-be1e-8f5571cd668f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a192ee73-8cd4-4102-a590-2f7608a4ce0b\",\"nodes\":[{\"id\":\"SE-7cb720bf-1243-4dbd-bc6c-e4979239a49d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":39,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 1,
+      "commentCount": 1,
+      "replyCount": 0,
+      "exposeCount": 1
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4714088",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4714088"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 1,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 341,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4714088
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4714088,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4714088",
+        "title": "스쿼드 토너먼트 보상 지급 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 1,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/gfaJpdE.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240904192956",
+        "updatedDate": "20240904192956",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-fc8fbd6a-e159-48cd-98dc-a6f9cd3f86f1\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-fc8fbd6a-e159-48cd-98dc-a6f9cd3f86f1\", \"src\" : \"https://i.imgur.com/gfaJpdE.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/gfaJpdE.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1b10b114-2fc1-4005-a65a-d342ec108926\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5cb388c5-9f68-4d7f-a9b8-29ef14b9b065\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8bacceaf-5699-49a3-bf8c-4881a447306b\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-05b6c1b4-9324-4724-8a14-1681f8f8b3c4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fdbf1f9f-9c71-4f04-9b6b-4d97e866603b\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2210429d-477e-4661-a59d-4dfb2f2eaff9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b2617184-afea-47b3-8b4b-4c6736945597\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ae99db2d-84f0-4a39-a51e-0e03fa51b372\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-60fe8e72-88a7-46cb-b74c-9a964320c8cd\">9/4(수) 업데이트 이후 스쿼드 토너먼트 순위 및 예측 보상을 획득할 수 없는 오류가 발생하고 있는 것으로 확인하였습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d9a80749-ba99-426a-85e9-5079328e5c40\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-946ef21f-f84b-412b-aefb-62beb8421aab\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f13d1e85-f75d-4f67-b3b4-47b9cea053cd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1d09b765-2574-42bd-9057-457b2147c53c\">먼저, 보상 획득 오류로 사장님께 불편을 드려 대단히 죄송합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a9a7d1f5-8846-45ba-98ec-1f396b3e186f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8c7bedf5-11dd-48f3-8554-f9432d8b1c8e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-74dba7de-9bce-478e-947f-1a4045eabe01\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-72be8547-298c-4bfd-a0c5-46420025174c\">해당 오류의 수정을 위해서는 앱 업데이트가 필요한 것으로 확인하였습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8288ad36-1899-474a-bc44-730d9964da89\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6e913b0c-64df-4520-ac99-53e86bc6d791\">다만, 앱 업데이트를 진행하는 경우 플랫폼 스토어 검수 등 준비 시간이 필요하여 부득이하게 이번 스쿼드 토너먼트의 보상은 우편으로 지급해 드릴 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-89f80d37-3e62-4875-9285-89e3d698e66a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-523f8535-dc11-40d7-81d9-bb05e8cb7902\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f9c145d1-51a1-4977-9aa2-49aead491122\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a7c9c3f5-3a3f-4f7a-9a20-d5a516ff37c9\">자세한 내용은 아래 안내해 드리는 사항을 참고해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6b368087-bd2d-491a-a927-89000c34a709\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c8ce3d16-3bcc-40ec-a9fe-71374193049a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-56e317e1-a9fc-4459-be2a-a68978378b38\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-be3e002d-b739-4420-a881-9d85f82149bd\"><b>▣ 지급 일시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d2d73169-5f0e-4760-bdce-0cb9bcdb335b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8357d16b-04f1-4867-98e6-074cfa08c97f\">- 2024.9.11(수) 정기 점검 시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b497d561-2ef7-4307-be75-9a633e37f168\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1468605f-40fe-40fb-a88e-8c9454c045cd\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-eb735d5d-db53-44fc-9274-c25b05a561b4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f6a3ed15-2655-4da1-b936-c9277f986119\"><b>▣ 지급 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d65f141e-db04-44c5-9643-57ae2c05582a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9657377c-2195-441d-b1ea-de91cd596ec1\">- 스쿼드 토너먼트 순위 보상</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1fed2ebb-59d7-48e4-86a5-c1f98bd9773c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2c75534a-1fd3-49c4-b6c3-d6c01e9cd061\">- 스쿼드 토너먼트 예측 보상</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-50af7d14-3778-4325-9e28-87445410050f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ec4dacdc-836b-4a86-aa69-ce001274b9e3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1c86f18d-10d9-4e58-9630-1ee76bbd5a83\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1f906bae-f1d8-4c8f-b5d5-4ee1a16dc95b\">※ 스쿼드 토너먼트 보상 우편은 2024.10.11(금) 14:00까지 접속 시 획득하실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-056a7d18-e8d4-4ca2-a7d4-3c372e0fefac\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2e27680c-73eb-4455-9593-4c50c670570b\">※ 스쿼드 토너먼트 보상 우편은 수신 이후 30일의 유효기간이 발생합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-db3de1e1-2b40-45f1-9bc1-a5a4771fdafc\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-70e25d8d-fc34-4536-be1e-8f5571cd668f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a192ee73-8cd4-4102-a590-2f7608a4ce0b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7cb720bf-1243-4dbd-bc6c-e4979239a49d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 1,
+        "commentCount": 1,
+        "replyCount": 0,
+        "exposeCount": 1
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4714088",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4714088"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 1,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 341,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4713055,
+      "postFeedId": 4814234,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4714088
+    }
+  }
+}

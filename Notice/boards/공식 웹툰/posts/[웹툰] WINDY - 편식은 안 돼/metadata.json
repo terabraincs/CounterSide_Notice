@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1974871,
+  "folder": "[웹툰] WINDY - 편식은 안 돼",
+  "asset_folder": "[웹툰] WINDY - 편식은 안 돼",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 편식은 안 돼/index.html",
+  "title": "[웹툰] WINDY - 편식은 안 돼",
+  "author": "GM 이수연",
+  "created_at": "2023-05-14T16:00:36+09:00",
+  "updated_at": "2023-05-14T16:00:36+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1974871",
+  "content_text": "* 다음주부터 공식 웹툰 공개 시간이 수요일 15시로 변경됩니다.",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTJfMjMy/MDAxNjgzODc3NzExNjk5.OJK9iwiTiCv1byVB17HPeL5rzb1lxJlY3KnhCzis3dog.KCCf2iQ-Ni_KQ-iend0N-VjJPkEVwKpR8TvPt6viqP4g.PNG/22%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] WINDY - 편식은 안 돼/1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%ED%8E%B8%EC%8B%9D%EC%9D%80%20%EC%95%88%20%EB%8F%BC/1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%ED%8E%B8%EC%8B%9D%EC%9D%80%20%EC%95%88%20%EB%8F%BC/1.png",
+      "bytes": 6646432
+    }
+  ],
+  "image_count": 1,
+  "localized_body_sha256": "f118b3ffd180ddd2b7bfc09eb46de46da589b61f4fd740c7fa043cf808dbe442"
+}

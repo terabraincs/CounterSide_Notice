@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3173399,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3173399",
+      "title": "일부 부적절한 표현이 포함된 PV영상 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 21,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/ZYY3Ngk.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20231126115223",
+      "updatedDate": "20231126115240",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-64b7a4af-7f29-4430-9c49-4216abf8fedf\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/ZYY3Ngk.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/ZYY3Ngk.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"ZYY3Ngk.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-b5dd0ea6-5398-44ba-9327-e2297457986b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-81afee74-58bc-4cee-816e-5e6fe2848136\",\"nodes\":[{\"id\":\"SE-57530cc0-6980-445c-8cc1-f64d3d4a6d79\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c3954d81-e9a3-4d28-af52-46c8657d714a\",\"nodes\":[{\"id\":\"SE-34c47124-e6e8-4635-8259-80b4f00c5f56\",\"value\":\"카운터사이드 라이브PD 김현수입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bf06a8b3-9fe2-4a54-b31f-d8040a7cf3fd\",\"nodes\":[{\"id\":\"SE-c04f4bdb-0a50-4ec6-a6c5-1f491df674db\",\"value\":\"\",\"style\":{\"fontColor\":\"#1d1c1d\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0d970d4e-09e8-4526-8677-bb72a195a2e5\",\"nodes\":[{\"id\":\"SE-562c1d08-406b-4132-9bf5-d6a58d5e01af\",\"value\":\"현재 카운터사이드의 애니메이션 PV에 표현된 일부 부적절한 표현에 대해 내부 조사 중에 있습니다.\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-33fb0294-046c-41f7-9bb6-d199028148eb\",\"nodes\":[{\"id\":\"SE-54bf149a-4550-4a01-ad42-ef4f30d1ce91\",\"value\":\"해당 영상은 비공개 조치 되었으며, 이후 진행 사항에 대해서는 별도의 공지를 통해 안내 드릴 수 있도록 하겠습니다.\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e17c7ebf-d2ff-4199-a484-dbd7c6b51ce5\",\"nodes\":[{\"id\":\"SE-5c556c46-ebcf-4e53-aa84-2510c57d2bef\",\"value\":\"\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3f21a8a0-72f3-4f43-a7a9-4ec8eb315019\",\"nodes\":[{\"id\":\"SE-b690a3ff-7e56-4ee9-8d5b-de5814dbffe8\",\"value\":\"이후 제작될 영상과 리소스에 대해서는 보다 면밀한 검토를 진행할 수 있도록 하겠습니다.\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8c261ecb-d26c-4fc3-a16d-482b140a98ca\",\"nodes\":[{\"id\":\"SE-45ed4b96-f363-4e1c-b01c-f10b3593a435\",\"value\":\"사장님들께 심려를 끼쳐 드려 대단히 죄송합니다.\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3fc4cad2-8ac0-4487-8cf9-716f93bee65c\",\"nodes\":[{\"id\":\"SE-84727573-24ad-4f55-b20f-539b224da595\",\"value\":\"\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-edd31d84-ad58-425a-a678-1f82be1152a9\",\"nodes\":[{\"id\":\"SE-d9f961fb-1d02-4309-88df-5f77f3ffdd2a\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-043e9199-95cd-4279-af14-2c4d2868a649\",\"nodes\":[{\"id\":\"SE-f0afc2a6-818a-4f47-8bdb-1f0e11701bc4\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 23,
+      "commentCount": 14,
+      "replyCount": 9,
+      "exposeCount": 23
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3173399",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3173399"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 21,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 7012,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3173399
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3173399,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3173399",
+        "title": "일부 부적절한 표현이 포함된 PV영상 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 21,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/ZYY3Ngk.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20231126115223",
+        "updatedDate": "20231126115240",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-64b7a4af-7f29-4430-9c49-4216abf8fedf\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-64b7a4af-7f29-4430-9c49-4216abf8fedf\", \"src\" : \"https://i.imgur.com/ZYY3Ngk.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/ZYY3Ngk.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-b5dd0ea6-5398-44ba-9327-e2297457986b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-81afee74-58bc-4cee-816e-5e6fe2848136\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-57530cc0-6980-445c-8cc1-f64d3d4a6d79\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c3954d81-e9a3-4d28-af52-46c8657d714a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-34c47124-e6e8-4635-8259-80b4f00c5f56\">카운터사이드 라이브PD 김현수입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bf06a8b3-9fe2-4a54-b31f-d8040a7cf3fd\"><span style=\"color:#1d1c1d;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-c04f4bdb-0a50-4ec6-a6c5-1f491df674db\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0d970d4e-09e8-4526-8677-bb72a195a2e5\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-562c1d08-406b-4132-9bf5-d6a58d5e01af\">현재 카운터사이드의 애니메이션 PV에 표현된 일부 부적절한 표현에 대해 내부 조사 중에 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-33fb0294-046c-41f7-9bb6-d199028148eb\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-54bf149a-4550-4a01-ad42-ef4f30d1ce91\">해당 영상은 비공개 조치 되었으며, 이후 진행 사항에 대해서는 별도의 공지를 통해 안내 드릴 수 있도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e17c7ebf-d2ff-4199-a484-dbd7c6b51ce5\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5c556c46-ebcf-4e53-aa84-2510c57d2bef\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3f21a8a0-72f3-4f43-a7a9-4ec8eb315019\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b690a3ff-7e56-4ee9-8d5b-de5814dbffe8\">이후 제작될 영상과 리소스에 대해서는 보다 면밀한 검토를 진행할 수 있도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8c261ecb-d26c-4fc3-a16d-482b140a98ca\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-45ed4b96-f363-4e1c-b01c-f10b3593a435\">사장님들께 심려를 끼쳐 드려 대단히 죄송합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3fc4cad2-8ac0-4487-8cf9-716f93bee65c\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-84727573-24ad-4f55-b20f-539b224da595\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-edd31d84-ad58-425a-a678-1f82be1152a9\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d9f961fb-1d02-4309-88df-5f77f3ffdd2a\">감사합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-043e9199-95cd-4279-af14-2c4d2868a649\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f0afc2a6-818a-4f47-8bdb-1f0e11701bc4\"> </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 23,
+        "commentCount": 14,
+        "replyCount": 9,
+        "exposeCount": 23
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3173399",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3173399"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 21,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 7012,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3168279,
+      "postFeedId": 3193462,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3173399
+    }
+  }
+}

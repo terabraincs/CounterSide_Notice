@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1674979,
+  "folder": "[일러스트] 스캐빈저",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 스캐빈저/index.html",
+  "title": "[일러스트] 스캐빈저",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T12:10:46",
+  "updated_at": "2023-03-10T12:10:46",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1674979",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjU5/MDAxNjc4MzY2Nzc5MDg4.hfdISQzbbBdiPNul7WKFc9F08PEfRDJmyAePaYgk4qQg.CmRV9hR-zfm3ad8Dre5DkyXHGwOhXgABUsyb19eZtPsg.PNG/%EC%98%A4%EB%B2%84%ED%94%8C%EB%A1%9C.png",
+      "asset_path": "assets/30-illustration-profile/3d/3dce6610eead85a01b264eb1b478632b6df397800831405c1b0981809545d508.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3d/3dce6610eead85a01b264eb1b478632b6df397800831405c1b0981809545d508.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3d/3dce6610eead85a01b264eb1b478632b6df397800831405c1b0981809545d508.png",
+      "bytes": 1463343,
+      "sha256": "3dce6610eead85a01b264eb1b478632b6df397800831405c1b0981809545d508",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTk2/MDAxNjc4MzY2Nzg3OTc4.oQAptyzz-cjEbQdra_IKTihGx2Ifm1kn8M57KHXZidMg.UPzaRRvthMMYPYebyy0AZW6pEFmMweNi8DWZCacAxEQg.PNG/%EA%B8%80%EB%A6%AC%EC%B9%98.png",
+      "asset_path": "assets/30-illustration-profile/2a/2a197b32d988acd725d4c23f82ac532989bb59910ebd0395c66a5e37d0165e7f.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2a/2a197b32d988acd725d4c23f82ac532989bb59910ebd0395c66a5e37d0165e7f.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2a/2a197b32d988acd725d4c23f82ac532989bb59910ebd0395c66a5e37d0165e7f.png",
+      "bytes": 1355711,
+      "sha256": "2a197b32d988acd725d4c23f82ac532989bb59910ebd0395c66a5e37d0165e7f",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 3,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTUx/MDAxNjc4MzY2ODAzNDU3.SfgyyLtB-aNWRsuWXILNsfN4KZ3T4S8Wo0SaOqlPwPsg.YYSMnZMmVqs7Ge8XF5D6i_4O0Wd-yTR4ZwB9sAUsTrkg.PNG/%EA%B8%B0%EA%B3%84%EC%88%98%EC%A7%91%EA%B0%80.png",
+      "asset_path": "assets/30-illustration-profile/fa/fa84e229518fe18dcdd85d543f640de83fcf1f3e624b367bc75b9518aeb980f0.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fa/fa84e229518fe18dcdd85d543f640de83fcf1f3e624b367bc75b9518aeb980f0.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fa/fa84e229518fe18dcdd85d543f640de83fcf1f3e624b367bc75b9518aeb980f0.png",
+      "bytes": 1710272,
+      "sha256": "fa84e229518fe18dcdd85d543f640de83fcf1f3e624b367bc75b9518aeb980f0",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 3,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "da035faf861e0f7f0e9483c71c79c2f65b19b56e335afb0862c35b936ca7da4d",
+  "localized_body_sha256": "8c7d01581a64304bf162bc831e63c05afed1b38bf961972b0663ad9010f680bd"
+}

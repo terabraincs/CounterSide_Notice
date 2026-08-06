@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 1546124,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-1546124",
+      "title": "[2/9] 서버 임시 점검 안내 (완료)",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 1,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230209044028",
+      "updatedDate": "20230209060957",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-b5d959aa-a69a-432c-993f-f01a8961b274\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":91999,\"width\":800,\"widthPercentage\":0,\"height\":450,\"originalWidth\":800,\"originalHeight\":450,\"fileName\":\"800X450.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-680023f9-cc8a-40b3-a9fc-f08e286c8faf\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-07272a9e-41fa-4a46-b194-39b889317a90\",\"nodes\":[{\"id\":\"SE-d7ed0222-d147-4dfa-8b7e-b397e170caf0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-cbc34d48-65e3-4e0c-b840-60fe5703ba4c\",\"nodes\":[{\"id\":\"SE-57e93a8d-5ae3-4ecf-b9c1-26c78a1a26e5\",\"value\":\"2023년 2월 9일 목요일, 서비스 안정화를 위한 임시 점검이 진행될 예정입니다. \",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-5f99061d-53c5-4199-8dfd-9bbb31e16ab8\",\"nodes\":[{\"id\":\"SE-4d4420b5-49e3-4b6b-b2b9-7ed8ebf57ca7\",\"value\":\"점검이 진행되는 중에는 \",\"@ctype\":\"textNode\"},{\"id\":\"SE-5f3ffcf3-9eb8-4a63-97d0-c0d5f6b4720a\",\"value\":\"게임 접속 서비스 등이 중단\",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-11140554-5dd9-4b3c-bbfc-b9c7dfb9a207\",\"value\":\"됩니다.\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c7f90bde-39de-4e2d-b559-6c9b7de8a201\",\"nodes\":[{\"id\":\"SE-41bafe5f-ad63-4243-a66b-8dae271d44df\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-75986d52-cf05-4438-a9ee-d87210c78cdc\",\"nodes\":[{\"id\":\"SE-2fcb2ba1-040c-47b4-8a41-f7e782296a9e\",\"value\":\"자세한 내용은 아래를 참고하시어 게임 이용에 불편이 없으시기 바랍니다.\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-ec403384-97b9-4063-a2f0-bc94bc4af0c6\",\"nodes\":[{\"id\":\"SE-a4997b80-df35-41a2-b2a6-88aaf8cc71bb\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-f535342b-7620-4e93-8a11-1dd4415556d4\",\"nodes\":[{\"id\":\"SE-961fa86f-0b8e-4ca0-8143-06d0d8be53e0\",\"value\":\"점검 안내\",\"style\":{\"fontSizeCode\":\"fs19\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-81cc1754-7b7e-4226-82e0-418ca82ecb14\",\"nodes\":[{\"id\":\"SE-1edf4396-eb30-4e71-b19b-5ed3ec158f59\",\"value\":\"- 점검 대상 : \",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-b127644e-62ba-4240-8176-563db354f0b1\",\"value\":\"게임 서버\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-5784a650-c969-45e3-bfe0-f7e34c9bfd46\",\"nodes\":[{\"id\":\"SE-b2a20884-c733-446c-9522-858d647682af\",\"value\":\"- 점검 일시\",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-7ff2d8bf-a3f9-4615-9774-99f6abd1b646\",\"value\":\" \",\"@ctype\":\"textNode\"},{\"id\":\"SE-77f01610-8b3e-49a7-8382-ffdfe52ccbd5\",\"value\":\":\",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-0c7429a2-b236-4a95-a182-e689e980e3a8\",\"value\":\" 2023년 2월 9일(목) 05:00 - \",\"@ctype\":\"textNode\"},{\"id\":\"SE-badf6c5c-d060-4a44-9042-c076f4ff43bf\",\"value\":\"06:00\",\"style\":{\"strikeThrough\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-f84e03aa-544c-4c13-96b5-5196cd23d3fe\",\"value\":\" 05:50 (UTC+9)\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-1e32f026-f9ed-4d3d-9853-df3d8b302e0b\",\"nodes\":[{\"id\":\"SE-da448ac0-e743-4d42-891b-da374c682cf9\",\"value\":\"  * 점검 시간은 진행에 따라 조기 종료될 수 있습니다. \",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-1b33510e-dd17-4373-a60f-ee7ecc0a9a6d\",\"nodes\":[{\"id\":\"SE-01a6b3d7-fb80-413b-866e-cc08cc2813f4\",\"value\":\"\",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-4f8b3654-cfed-4613-b75f-0efa5fc93118\",\"nodes\":[{\"id\":\"SE-3cc0d156-5f19-49e0-8683-e2360ab5b0a1\",\"value\":\"점검 사유\",\"style\":{\"fontSizeCode\":\"fs19\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-cf614632-1fac-4a02-8bf7-8d215d1c48ca\",\"nodes\":[{\"id\":\"SE-4c50fc90-6e2d-43d9-a182-3e1d3a4cd2bc\",\"value\":\"1. 서버 불안정 현상\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-f0f4ef44-e9a5-4a5a-b2ba-f533960ff861\",\"nodes\":[{\"id\":\"SE-c9f2f721-eeec-4be7-ad18-13fe089e97a3\",\"value\":\"2. 전술 업데이트 된 다중 유닛이 개체수에 따라 출격에 소비된 코스트 이상으로 환급되는 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c7e1c85d-87cc-485f-a905-64e4a481e628\",\"nodes\":[{\"id\":\"SE-f5890846-677d-43f4-b270-c02e2ebabe8a\",\"value\":\"3. 디멘션 트리밍 컨텐츠에서 소대 슬롯 선택 시 소대 확장 안내가 표시되며, 확장 시도 시 쿼츠가 소모되는 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-aa0b642a-94c5-4cc1-9fc5-a6e18e8fcf8a\",\"nodes\":[{\"id\":\"SE-8b254c4e-9ed4-4c87-9009-8bac76b6bb45\",\"value\":\"4. [아나스타샤의 물자 정비], [김하나의 우수 인재 평가] 챌린지의 요일 제한이 적용되지 않은 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c30c35f5-d6a2-480c-bb30-4d032f7613ca\",\"nodes\":[{\"id\":\"SE-f9715fd7-198b-4b44-8094-ef74e7bbbf56\",\"value\":\"5. [카운터즈 사가] 노말 3-1 스테이지에 입장 제한이 설정된 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-66d20b17-bd50-4544-bfcc-28defb5812ec\",\"nodes\":[{\"id\":\"SE-a3a079f4-85c6-49f9-8d6a-a10aadfa126f\",\"value\":\"6. [카운터즈 사가] 어려움 1-1 스테이지에 입장 제한이 설정되지 않은 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-18692ccc-9e57-4047-9e0b-747c326c4854\",\"nodes\":[{\"id\":\"SE-61b99772-6751-47e1-9ab9-634011656a01\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-82e25904-c1be-4036-bb1c-e183e798d8c4\",\"nodes\":[{\"id\":\"SE-f55cead9-dcd2-43b8-9d72-94ad55faa4b0\",\"value\":\"수정내역 \",\"style\":{\"fontSizeCode\":\"fs19\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-8b16a761-8797-4a6d-8a7f-d324fc58b61c\",\"nodes\":[{\"id\":\"SE-6445be5d-7ac1-47d5-8532-60f4c350f2d9\",\"value\":\"1. 서버 불안정 현상\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-dd6490c0-d9a3-423d-974e-8a79eea37822\",\"nodes\":[{\"id\":\"SE-9eb22a8b-7936-4cd5-b5f0-64dde12e34e1\",\"value\":\"2. 전술 업데이트 된 다중 유닛이 개체수에 따라 출격에 소비된 코스트 이상으로 환급되는 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-e162cd66-0213-454d-ac0c-7367647d28bc\",\"nodes\":[{\"id\":\"SE-45991a14-3f1e-4a88-b173-c5635dac91a4\",\"value\":\"연습모드는 향후 앱 업데이트 시 수정 내용이 적용됩니다. \",\"@ctype\":\"textNode\"}],\"style\":{\"dropCap\":false,\"list\":{\"type\":\"bullet\",\"level\":0,\"@ctype\":\"paragraphListStyle\"},\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-05d5fd52-b32d-48ad-a15f-735fb2240b79\",\"nodes\":[{\"id\":\"SE-5f445471-72e7-443c-8127-45c0dde0a0e6\",\"value\":\"3. 디멘션 트리밍 컨텐츠에서 소대 슬롯 선택 시 소대 확장 안내가 표시되며, 확장 시도 시 쿼츠가 소모되는 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-e24c5ac1-b2a8-4e22-aab7-5b2923e76b1f\",\"nodes\":[{\"id\":\"SE-644af23e-c70a-436d-b82d-ee304ce2b951\",\"value\":\"4. [아나스타샤의 물자 정비], [김하나의 우수 인재 평가] 챌린지의 요일 제한이 적용되지 않은 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-b07a0926-ff33-4ca5-b580-ce6c1ee3bef1\",\"nodes\":[{\"id\":\"SE-843d0259-7305-404b-aa68-adfdde191542\",\"value\":\"5. [카운터즈 사가] 노말 3-1 스테이지에 입장 제한이 설정된 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c7655cdb-2ba3-45b6-ade3-38d478ac45bc\",\"nodes\":[{\"id\":\"SE-24356455-91f0-4ee4-9360-583334fa2e89\",\"value\":\"6. [카운터즈 사가] 어려움 1-1 스테이지에 입장 제한이 설정되지 않은 오류\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-513e2931-23a5-41bb-a656-e06e74d12d6c\",\"nodes\":[{\"id\":\"SE-be627558-71b7-4990-9772-02d4955a3800\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-761dcd3a-9502-4945-9c53-a5124308ef2b\",\"nodes\":[{\"id\":\"SE-24f90a70-f2d9-4efb-a7ab-b26882e7bfa0\",\"value\":\"점검 영향\",\"style\":{\"fontSizeCode\":\"fs19\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-e31e2c85-872f-437c-a17d-401ccc9f7dfd\",\"nodes\":[{\"id\":\"SE-0874d9de-5140-472d-8732-0f80287887ca\",\"value\":\"- \",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-50ef6510-db88-4586-9b7a-1d2fe6fadeaf\",\"value\":\"전체 서버 게임 접속 불가\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-acc0c8cb-c4dc-44a6-bc87-426ca5adc70d\",\"nodes\":[{\"id\":\"SE-a4a46354-0b20-479f-94f3-3f4272784e83\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-305bb0d1-43dd-4dac-9f0d-58e5822ff4cf\",\"nodes\":[{\"id\":\"SE-5fd881b1-7d2b-489a-8833-59dec6c17857\",\"value\":\"※ 주의 사항\",\"style\":{\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-51d815af-a69b-40b4-8a2a-143173247479\",\"nodes\":[{\"id\":\"SE-26a936e3-e127-4d71-b2ce-5cb0b4a6fd91\",\"value\":\" - 점검이 시작되면 순차적으로 접속이 종료되며, 대기열에 진입해 있는 경우에도 접속이 자동 종료됩니다.\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-f6d72d36-c46f-4cb4-8603-b547a617fc1a\",\"nodes\":[{\"id\":\"SE-da844670-6c81-4f62-9595-2192458860eb\",\"value\":\" - 점검 시간은 경우에 따라 변경, 연장 혹은 조기 종료될 수 있으며 이는 공지를 통해 안내해 드리겠습니다.\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "610d26db609b5b9e90d85bee58948a47",
+      "nickname": "GM 시그마",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyNDA0MDlfMjA0/MDAxNzEyNjMwMTg4OTEw.ijacLdMOFWX_QMr5Ex_h7qo-aM_sLI-tTp_KEpmVB4Ug.3Njg8RxkMqWkmY_JaQG2HyuGrAB30WJP6vqrHbT1kVcg.PNG/SigmaProf.png",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 5
+    },
+    "comment": {
+      "totalCount": 6,
+      "commentCount": 6,
+      "replyCount": 0,
+      "exposeCount": 6
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1546124",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1546124"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 12,
+      "boardName": "업데이트&점검",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 1,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 2602,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 1546124
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 1546124,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-1546124",
+        "title": "[2/9] 서버 임시 점검 안내 (완료)",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 1,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230209044028",
+        "updatedDate": "20230209060957",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-b5d959aa-a69a-432c-993f-f01a8961b274\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:800px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-b5d959aa-a69a-432c-993f-f01a8961b274\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg?type=w1678\", \"originalWidth\" : \"800\", \"originalHeight\" : \"450\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-680023f9-cc8a-40b3-a9fc-f08e286c8faf\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-07272a9e-41fa-4a46-b194-39b889317a90\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d7ed0222-d147-4dfa-8b7e-b397e170caf0\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-cbc34d48-65e3-4e0c-b840-60fe5703ba4c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-57e93a8d-5ae3-4ecf-b9c1-26c78a1a26e5\">2023년 2월 9일 목요일, 서비스 안정화를 위한 임시 점검이 진행될 예정입니다. </span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5f99061d-53c5-4199-8dfd-9bbb31e16ab8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4d4420b5-49e3-4b6b-b2b9-7ed8ebf57ca7\">점검이 진행되는 중에는 </span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5f3ffcf3-9eb8-4a63-97d0-c0d5f6b4720a\"><b>게임 접속 서비스 등이 중단</b></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-11140554-5dd9-4b3c-bbfc-b9c7dfb9a207\">됩니다.</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c7f90bde-39de-4e2d-b559-6c9b7de8a201\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-41bafe5f-ad63-4243-a66b-8dae271d44df\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-75986d52-cf05-4438-a9ee-d87210c78cdc\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2fcb2ba1-040c-47b4-8a41-f7e782296a9e\">자세한 내용은 아래를 참고하시어 게임 이용에 불편이 없으시기 바랍니다.</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ec403384-97b9-4063-a2f0-bc94bc4af0c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a4997b80-df35-41a2-b2a6-88aaf8cc71bb\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f535342b-7620-4e93-8a11-1dd4415556d4\"><span style=\"\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-961fa86f-0b8e-4ca0-8143-06d0d8be53e0\"><b>점검 안내</b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-81cc1754-7b7e-4226-82e0-418ca82ecb14\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1edf4396-eb30-4e71-b19b-5ed3ec158f59\"><b>- 점검 대상 : </b></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b127644e-62ba-4240-8176-563db354f0b1\">게임 서버</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5784a650-c969-45e3-bfe0-f7e34c9bfd46\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b2a20884-c733-446c-9522-858d647682af\"><b>- 점검 일시</b></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7ff2d8bf-a3f9-4615-9774-99f6abd1b646\"> </span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-77f01610-8b3e-49a7-8382-ffdfe52ccbd5\"><b>:</b></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0c7429a2-b236-4a95-a182-e689e980e3a8\"> 2023년 2월 9일(목) 05:00 - </span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-badf6c5c-d060-4a44-9042-c076f4ff43bf\"><strike>06:00</strike></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f84e03aa-544c-4c13-96b5-5196cd23d3fe\"> 05:50 (UTC+9)</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-1e32f026-f9ed-4d3d-9853-df3d8b302e0b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-da448ac0-e743-4d42-891b-da374c682cf9\"><b>  * 점검 시간은 진행에 따라 조기 종료될 수 있습니다. </b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-1b33510e-dd17-4373-a60f-ee7ecc0a9a6d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-01a6b3d7-fb80-413b-866e-cc08cc2813f4\"><b>​</b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4f8b3654-cfed-4613-b75f-0efa5fc93118\"><span style=\"\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-3cc0d156-5f19-49e0-8683-e2360ab5b0a1\"><b>점검 사유</b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-cf614632-1fac-4a02-8bf7-8d215d1c48ca\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4c50fc90-6e2d-43d9-a182-3e1d3a4cd2bc\">1. 서버 불안정 현상</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f0f4ef44-e9a5-4a5a-b2ba-f533960ff861\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c9f2f721-eeec-4be7-ad18-13fe089e97a3\">2. 전술 업데이트 된 다중 유닛이 개체수에 따라 출격에 소비된 코스트 이상으로 환급되는 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c7e1c85d-87cc-485f-a905-64e4a481e628\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f5890846-677d-43f4-b270-c02e2ebabe8a\">3. 디멘션 트리밍 컨텐츠에서 소대 슬롯 선택 시 소대 확장 안내가 표시되며, 확장 시도 시 쿼츠가 소모되는 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-aa0b642a-94c5-4cc1-9fc5-a6e18e8fcf8a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8b254c4e-9ed4-4c87-9009-8bac76b6bb45\">4. [아나스타샤의 물자 정비], [김하나의 우수 인재 평가] 챌린지의 요일 제한이 적용되지 않은 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c30c35f5-d6a2-480c-bb30-4d032f7613ca\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f9715fd7-198b-4b44-8094-ef74e7bbbf56\">5. [카운터즈 사가] 노말 3-1 스테이지에 입장 제한이 설정된 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-66d20b17-bd50-4544-bfcc-28defb5812ec\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a3a079f4-85c6-49f9-8d6a-a10aadfa126f\">6. [카운터즈 사가] 어려움 1-1 스테이지에 입장 제한이 설정되지 않은 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-18692ccc-9e57-4047-9e0b-747c326c4854\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-61b99772-6751-47e1-9ab9-634011656a01\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-82e25904-c1be-4036-bb1c-e183e798d8c4\"><span style=\"\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-f55cead9-dcd2-43b8-9d72-94ad55faa4b0\"><b>수정내역 </b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-8b16a761-8797-4a6d-8a7f-d324fc58b61c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6445be5d-7ac1-47d5-8532-60f4c350f2d9\">1. 서버 불안정 현상</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-dd6490c0-d9a3-423d-974e-8a79eea37822\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9eb22a8b-7936-4cd5-b5f0-64dde12e34e1\">2. 전술 업데이트 된 다중 유닛이 개체수에 따라 출격에 소비된 코스트 이상으로 환급되는 오류</span></p><ul class=\"se-text-list se-text-list-type-bullet-disc\"><li class=\"se-text-list-item\" ><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e162cd66-0213-454d-ac0c-7367647d28bc\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-45991a14-3f1e-4a88-b173-c5635dac91a4\">연습모드는 향후 앱 업데이트 시 수정 내용이 적용됩니다. </span></p></li></ul><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-05d5fd52-b32d-48ad-a15f-735fb2240b79\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5f445471-72e7-443c-8127-45c0dde0a0e6\">3. 디멘션 트리밍 컨텐츠에서 소대 슬롯 선택 시 소대 확장 안내가 표시되며, 확장 시도 시 쿼츠가 소모되는 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e24c5ac1-b2a8-4e22-aab7-5b2923e76b1f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-644af23e-c70a-436d-b82d-ee304ce2b951\">4. [아나스타샤의 물자 정비], [김하나의 우수 인재 평가] 챌린지의 요일 제한이 적용되지 않은 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-b07a0926-ff33-4ca5-b580-ce6c1ee3bef1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-843d0259-7305-404b-aa68-adfdde191542\">5. [카운터즈 사가] 노말 3-1 스테이지에 입장 제한이 설정된 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c7655cdb-2ba3-45b6-ade3-38d478ac45bc\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-24356455-91f0-4ee4-9360-583334fa2e89\">6. [카운터즈 사가] 어려움 1-1 스테이지에 입장 제한이 설정되지 않은 오류</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-513e2931-23a5-41bb-a656-e06e74d12d6c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-be627558-71b7-4990-9772-02d4955a3800\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-761dcd3a-9502-4945-9c53-a5124308ef2b\"><span style=\"\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-24f90a70-f2d9-4efb-a7ab-b26882e7bfa0\"><b>점검 영향</b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e31e2c85-872f-437c-a17d-401ccc9f7dfd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0874d9de-5140-472d-8732-0f80287887ca\"><b>- </b></span><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-50ef6510-db88-4586-9b7a-1d2fe6fadeaf\">전체 서버 게임 접속 불가</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-acc0c8cb-c4dc-44a6-bc87-426ca5adc70d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a4a46354-0b20-479f-94f3-3f4272784e83\">​</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-305bb0d1-43dd-4dac-9f0d-58e5822ff4cf\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5fd881b1-7d2b-489a-8833-59dec6c17857\"><b>※ 주의 사항</b></span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-51d815af-a69b-40b4-8a2a-143173247479\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-26a936e3-e127-4d71-b2ce-5cb0b4a6fd91\"> - 점검이 시작되면 순차적으로 접속이 종료되며, 대기열에 진입해 있는 경우에도 접속이 자동 종료됩니다.</span></p><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f6d72d36-c46f-4cb4-8603-b547a617fc1a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-da844670-6c81-4f62-9595-2192458860eb\"> - 점검 시간은 경우에 따라 변경, 연장 혹은 조기 종료될 수 있으며 이는 공지를 통해 안내해 드리겠습니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "610d26db609b5b9e90d85bee58948a47",
+        "nickname": "GM 시그마",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyNDA0MDlfMjA0/MDAxNzEyNjMwMTg4OTEw.ijacLdMOFWX_QMr5Ex_h7qo-aM_sLI-tTp_KEpmVB4Ug.3Njg8RxkMqWkmY_JaQG2HyuGrAB30WJP6vqrHbT1kVcg.PNG/SigmaProf.png",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 5
+      },
+      "comment": {
+        "totalCount": 6,
+        "commentCount": 6,
+        "replyCount": 0,
+        "exposeCount": 6
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1546124",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1546124"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 12,
+        "boardName": "업데이트&점검",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 1,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 2602,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 1540106,
+      "postFeedId": 1549134,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 1546124
+    }
+  }
+}

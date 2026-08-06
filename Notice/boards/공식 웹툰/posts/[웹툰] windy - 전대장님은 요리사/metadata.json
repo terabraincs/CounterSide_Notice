@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3480613,
+  "folder": "[웹툰] windy - 전대장님은 요리사",
+  "asset_folder": "[웹툰] windy - 전대장님은 요리사",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 전대장님은 요리사/index.html",
+  "title": "[웹툰] windy - 전대장님은 요리사",
+  "author": "GM 이수연",
+  "created_at": "2024-01-24T14:00:35+09:00",
+  "updated_at": "2024-01-24T14:00:35+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3480613",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 전대장님은 요리사/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/1.jpg",
+      "bytes": 206990
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/jz8lZcA.jpg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 전대장님은 요리사/2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/2.jpg",
+      "bytes": 643824
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "d0f70bd289edd11e32f288331c640b26c4ecec8425789537fe288c0db8f0a3d2"
+}

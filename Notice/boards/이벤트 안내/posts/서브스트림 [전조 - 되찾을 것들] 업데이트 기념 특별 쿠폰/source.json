@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 7348330,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-7348330",
+      "title": "서브스트림 [전조 - 되찾을 것들] 업데이트 기념 특별 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20260225123027",
+      "updatedDate": "20260225123027",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01KJ98Z04R7F5W1XKF7G7SYP3S\",\"components\":[{\"id\":\"SE-27d629d0-e877-4000-aa18-bf3aac9f8f72\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":656037,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"전조6-되찾은_것들_20260225_960X540.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f8c6bcb4-f8d3-4dc4-93ba-0815f623c560\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-f38f967d-7b9d-413b-a36b-db20953c3833\",\"nodes\":[{\"id\":\"SE-5d658dab-6099-485d-a8ba-fc6a6c1d63a6\",\"value\":\"안녕하세요 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0d94e176-db66-4120-a960-8dcc463879ff\",\"nodes\":[{\"id\":\"SE-5238d5c2-c369-4a72-85df-79f3c303a33a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-44762944-030a-4e9f-977a-f832d02acd77\",\"nodes\":[{\"id\":\"SE-b736cf64-8d0e-4e35-b601-0405797954d4\",\"value\":\"서브스트림 [전조 - 되찾을 것들] 업데이트를 기념하여 특별한 선물을 드립니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f05b9942-e361-4810-8de8-84617a8e122d\",\"nodes\":[{\"id\":\"SE-9a9624fb-e8ba-4031-a493-1f656de6c209\",\"value\":\"지금 아래 쿠폰을 입력해 보세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2ccf5d21-785e-4cf0-ab3c-4616b0e1d110\",\"nodes\":[{\"id\":\"SE-39ac2480-964e-405b-a400-1e67e1790e3f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-37554d75-42ed-4ed9-a489-b999663691bc\",\"nodes\":[{\"id\":\"SE-ca7894bf-de93-4a9a-be84-dc40e6c71c69\",\"value\":\"▼ 쿠폰 코드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-010d8b4c-ac72-4f07-9779-9ef92f179963\",\"nodes\":[{\"id\":\"SE-264a8652-d625-4da1-881e-1394980b6505\",\"value\":\"▷ 6THOM3N2690\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aec5cedb-cda2-4c49-95a5-8f6e2365c046\",\"nodes\":[{\"id\":\"SE-9180cdac-04ce-4a65-af22-70f036156847\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-38a08309-26f3-4f5f-a14c-237d91485b55\",\"nodes\":[{\"id\":\"SE-3f69f964-bb5c-4809-851f-e1f799fccd8a\",\"value\":\"▼ 쿠폰 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e7f375ae-f5cd-46ee-bf5c-e9db54df3d64\",\"nodes\":[{\"id\":\"SE-3d443e40-1caf-49ff-aeb8-c932037c0b9f\",\"value\":\"▷ 20,000 이터니움\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ab722803-b106-4581-ac35-c27e0e2a9cd9\",\"nodes\":[{\"id\":\"SE-2a03e0d7-7d07-409d-acdc-99b0fbf9ff1b\",\"value\":\"▷ 500 쿼츠\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1018a8f4-0f63-4c4b-aab7-3ad754f9a123\",\"nodes\":[{\"id\":\"SE-efbd56cf-c103-4ab4-9e37-10f5795c3c4f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b5f32b1d-d507-477a-b00b-b94c69c8c7f6\",\"nodes\":[{\"id\":\"SE-ceefa900-de38-4779-9321-f8813b0cb560\",\"value\":\"▼ 유효 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cd6dc946-e3b0-4ac3-84c7-05ca361f3d7a\",\"nodes\":[{\"id\":\"SE-b0a91875-80a9-46b2-bbfb-6fc107fc5973\",\"value\":\"▷ 2026.3.10(화) 23:59까지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":3820,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7348330",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7348330"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 972,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 7348330
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 7348330,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-7348330",
+        "title": "서브스트림 [전조 - 되찾을 것들] 업데이트 기념 특별 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20260225123027",
+        "updatedDate": "20260225123027",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-27d629d0-e877-4000-aa18-bf3aac9f8f72\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-27d629d0-e877-4000-aa18-bf3aac9f8f72\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"656037\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNjAyMjVfMTQx/MDAxNzcxOTg1NDY5ODY1.JPxHvBoqCOyNsTDluBUA0oN46VJmtxqSCnXzK-mPUBYg.y2OS-hJqy6yinY7_qk3SzwazSWenMuhTj0uoxipQ2jIg.PNG/%EC%A0%84%EC%A1%B06-%EB%90%98%EC%B0%BE%EC%9D%80_%EA%B2%83%EB%93%A4_20260225_960X540.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-27d629d0-e877-4000-aa18-bf3aac9f8f72\", \"data\": {\"ctype\": \"image\", \"fileSize\": \"656037\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f8c6bcb4-f8d3-4dc4-93ba-0815f623c560\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f38f967d-7b9d-413b-a36b-db20953c3833\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5d658dab-6099-485d-a8ba-fc6a6c1d63a6\">안녕하세요 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0d94e176-db66-4120-a960-8dcc463879ff\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5238d5c2-c369-4a72-85df-79f3c303a33a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-44762944-030a-4e9f-977a-f832d02acd77\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b736cf64-8d0e-4e35-b601-0405797954d4\">서브스트림 [전조 - 되찾을 것들] 업데이트를 기념하여 특별한 선물을 드립니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f05b9942-e361-4810-8de8-84617a8e122d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9a9624fb-e8ba-4031-a493-1f656de6c209\">지금 아래 쿠폰을 입력해 보세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2ccf5d21-785e-4cf0-ab3c-4616b0e1d110\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-39ac2480-964e-405b-a400-1e67e1790e3f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-37554d75-42ed-4ed9-a489-b999663691bc\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ca7894bf-de93-4a9a-be84-dc40e6c71c69\"><b>▼ 쿠폰 코드</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-010d8b4c-ac72-4f07-9779-9ef92f179963\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-264a8652-d625-4da1-881e-1394980b6505\">▷ 6THOM3N2690</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aec5cedb-cda2-4c49-95a5-8f6e2365c046\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9180cdac-04ce-4a65-af22-70f036156847\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-38a08309-26f3-4f5f-a14c-237d91485b55\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3f69f964-bb5c-4809-851f-e1f799fccd8a\"><b>▼ 쿠폰 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e7f375ae-f5cd-46ee-bf5c-e9db54df3d64\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3d443e40-1caf-49ff-aeb8-c932037c0b9f\">▷ 20,000 이터니움</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ab722803-b106-4581-ac35-c27e0e2a9cd9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2a03e0d7-7d07-409d-acdc-99b0fbf9ff1b\">▷ 500 쿼츠</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1018a8f4-0f63-4c4b-aab7-3ad754f9a123\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-efbd56cf-c103-4ab4-9e37-10f5795c3c4f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b5f32b1d-d507-477a-b00b-b94c69c8c7f6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ceefa900-de38-4779-9321-f8813b0cb560\"><b>▼ 유효 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cd6dc946-e3b0-4ac3-84c7-05ca361f3d7a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b0a91875-80a9-46b2-bbfb-6fc107fc5973\">▷ 2026.3.10(화) 23:59까지</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-f8c6bcb4-f8d3-4dc4-93ba-0815f623c560\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7348330",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7348330"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 972,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 7344466,
+      "postFeedId": 7364901,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 7348330
+    }
+  }
+}

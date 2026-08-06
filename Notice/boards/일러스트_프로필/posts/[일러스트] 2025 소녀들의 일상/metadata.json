@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 5832360,
+  "folder": "[일러스트] 2025 소녀들의 일상",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2025 소녀들의 일상/index.html",
+  "title": "[일러스트] 2025 소녀들의 일상",
+  "author": "GM 이수연",
+  "created_at": "2025-04-01T16:47:34",
+  "updated_at": "2025-04-01T16:47:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5832360",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfNjAg/MDAxNzQzNDkzNTk0OTI2.qO65KpPMRquUZsH-nZQHpRfAK4Skfp1cOqPPQLFdiIwg.-lqXJfVSF5pPuDTc51lhD_tWyfvQKPGQUDrEA28fPh8g.JPEG/re_%EB%A7%8C%EC%9A%B0%EC%A0%88_%EB%A6%AC%EC%98%A8_(1).jpg",
+      "asset_path": "assets/30-illustration-profile/f7/f79eaf580e10323a663b9825a9d959c80170fb25ac06b3991332009615ea6ed1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f7/f79eaf580e10323a663b9825a9d959c80170fb25ac06b3991332009615ea6ed1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f7/f79eaf580e10323a663b9825a9d959c80170fb25ac06b3991332009615ea6ed1.jpg",
+      "bytes": 378022,
+      "sha256": "f79eaf580e10323a663b9825a9d959c80170fb25ac06b3991332009615ea6ed1",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfMTM2/MDAxNzQzNDkzNTk0OTA1.a9Hzj_XLcxGTUVjOsVp2Bl0nneOPmlTv62LLNQe35_Eg.p-G5qVZiwafoB0aMgCIKRnMFFVv_vaS1DDZc1NkTep0g.JPEG/re_%EB%A7%8C%EC%9A%B0%EC%A0%88_%ED%97%88%EC%88%98%EC%95%84_(1).jpg",
+      "asset_path": "assets/30-illustration-profile/65/65b320f182bd869eaf5b9ba6601f6bceed89ffff2689a8363227b662d4d32e95.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/65/65b320f182bd869eaf5b9ba6601f6bceed89ffff2689a8363227b662d4d32e95.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/65/65b320f182bd869eaf5b9ba6601f6bceed89ffff2689a8363227b662d4d32e95.jpg",
+      "bytes": 316267,
+      "sha256": "65b320f182bd869eaf5b9ba6601f6bceed89ffff2689a8363227b662d4d32e95",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d1ffe077238a302b3868151b778e68773535cd4d0fa3bf75b7166fdf43823001",
+  "localized_body_sha256": "701f35bb45d3c5be6bcee3c8e97ba8662ed1da14893465c189256078f9ae92cc"
+}

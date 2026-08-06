@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4604024,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4604024",
+      "title": "카운터사이드 오리진 1.5주년 기념 특별 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/9uTTJgo.jpeg",
+      "attachCount": 2,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240814160041",
+      "updatedDate": "20240814160041",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J57S7CRNG5Y6N4F0K42SDDB5\",\"components\":[{\"id\":\"SE-dc15cae4-08db-4dbd-b6ca-ff203b85c2c7\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/9uTTJgo.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/9uTTJgo.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"9uTTJgo.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-6b9fdf2a-9f1d-4d07-93dd-4fa9019e5a47\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-092efbaf-8e7d-4f4c-9dc5-5cf76d629f66\",\"nodes\":[{\"id\":\"SE-8400f711-0b5e-405d-8f0e-2dd41a2b8615\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-17c7a393-0a0a-4b51-bbf8-51fd9160ed33\",\"nodes\":[{\"id\":\"SE-f4d83a1b-e86c-4970-9766-686a1690e4d4\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d60fb3dd-e97e-4ec2-b30e-a925207846ea\",\"nodes\":[{\"id\":\"SE-4df3d08f-8738-4afc-a932-a183ee5b2b70\",\"value\":\"카운터사이드 오리진 1.5주년 기념 특별 쿠폰을 안내해 드립니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1205fad6-758b-4694-b0bf-f5f04f2d26e4\",\"nodes\":[{\"id\":\"SE-b398bfa5-72a5-4350-a41c-6835a73b3580\",\"value\":\"지금 아래 쿠폰을 입력해 보세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ee985162-9c11-4513-9fae-73af60fc47fb\",\"nodes\":[{\"id\":\"SE-ecda61bb-fddc-4a68-9968-a1a7abb1d4a9\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-72e22756-44c8-4108-8a2a-8126f315be50\",\"nodes\":[{\"id\":\"SE-1e507480-c285-4ad2-adfb-704c4328fd44\",\"value\":\"▼ 쿠폰 코드 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c63c09be-4748-4603-8bf1-1f7fd53753f2\",\"nodes\":[{\"id\":\"SE-398bd614-0c2a-4666-a04b-a16c4b66dc64\",\"value\":\"▷ CS1.5ANNIVERSARY\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6a107e84-421a-4031-bf0d-1ecca42558f0\",\"nodes\":[{\"id\":\"SE-59abe13a-ecc0-47b1-a55c-e30f75ccc1c1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-93601cf9-1bcc-4ae5-b51b-cac47d8df696\",\"nodes\":[{\"id\":\"SE-8b3d7f8f-0206-4aac-ad37-2f9b13b777cd\",\"value\":\"▼ 쿠폰 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-20d81d7c-5870-45b7-8d18-437d23bae454\",\"nodes\":[{\"id\":\"SE-6d38247e-791b-4a54-a577-ddb378d7c7a7\",\"value\":\"▷ [애니버서리] 언커먼 스킨 선택권\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8689b7c8-8f7f-42c8-a229-06bb3eb8c3da\",\"nodes\":[{\"id\":\"SE-1d5680dd-6cf0-49e6-ad10-498512e10653\",\"value\":\"▷ [애니버서리] 브리트라 렐릭 장비 잠재 선택권\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-97470b42-81a5-4235-9eca-0bcc98d89c21\",\"nodes\":[{\"id\":\"SE-cf5cac5a-7ede-4819-877e-3670e8f8c908\",\"value\":\"▷ [애니버서리] 인히비터 렐릭 장비 잠재 선택권\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f58a7005-3800-41ef-91e5-6e2bb241d783\",\"nodes\":[{\"id\":\"SE-d0ce6b52-c2d7-42b8-b798-6367973c43f0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1e60baac-5e5d-446a-9291-959c760367c3\",\"nodes\":[{\"id\":\"SE-84f0fe9b-8841-495e-86c5-fbc01f9607a4\",\"value\":\"▼ 유효 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-86497464-f4f5-4d06-ae99-75f26226c09d\",\"nodes\":[{\"id\":\"SE-0030fcd2-e575-4201-884f-6f0e9781a031\",\"value\":\"▷ 2024.9.14(토) 23:59까지.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cdecf556-53dd-493a-9e9b-0068c40c0780\",\"nodes\":[{\"id\":\"SE-7c204dbc-d06f-4fa2-9f4a-aefb5276da6e\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-85db5447-17a6-4231-887c-4a565c9d48ba\",\"nodes\":[{\"id\":\"SE-3548dfef-d015-4b6e-a132-fb0c12bce85b\",\"value\":\"※ [애니버서리] 언커먼 스킨 선택권\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-eed3405c-aa07-4df7-9645-eb249b3b5e22\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/rNuvvFb.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/rNuvvFb.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":238,\"widthPercentage\":0,\"height\":601,\"originalWidth\":238,\"originalHeight\":601,\"fileName\":\"rNuvvFb.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-ed1a7bf7-c12f-49e9-a7cf-1a9b519a3674\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-c5161754-23b5-4a82-b8d8-74f221debba5\",\"nodes\":[{\"id\":\"SE-e3cad71c-3695-4b9e-9b4e-5f686444403d\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":193,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4604024",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4604024"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 3556,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4604024
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4604024,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4604024",
+        "title": "카운터사이드 오리진 1.5주년 기념 특별 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/9uTTJgo.jpeg",
+        "attachCount": 2,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240814160041",
+        "updatedDate": "20240814160041",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc15cae4-08db-4dbd-b6ca-ff203b85c2c7\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-dc15cae4-08db-4dbd-b6ca-ff203b85c2c7\", \"src\" : \"https://i.imgur.com/9uTTJgo.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/9uTTJgo.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6b9fdf2a-9f1d-4d07-93dd-4fa9019e5a47\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-092efbaf-8e7d-4f4c-9dc5-5cf76d629f66\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8400f711-0b5e-405d-8f0e-2dd41a2b8615\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-17c7a393-0a0a-4b51-bbf8-51fd9160ed33\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f4d83a1b-e86c-4970-9766-686a1690e4d4\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d60fb3dd-e97e-4ec2-b30e-a925207846ea\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4df3d08f-8738-4afc-a932-a183ee5b2b70\">카운터사이드 오리진 1.5주년 기념 특별 쿠폰을 안내해 드립니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1205fad6-758b-4694-b0bf-f5f04f2d26e4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b398bfa5-72a5-4350-a41c-6835a73b3580\">지금 아래 쿠폰을 입력해 보세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ee985162-9c11-4513-9fae-73af60fc47fb\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ecda61bb-fddc-4a68-9968-a1a7abb1d4a9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-72e22756-44c8-4108-8a2a-8126f315be50\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1e507480-c285-4ad2-adfb-704c4328fd44\"><b>▼ 쿠폰 코드 </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c63c09be-4748-4603-8bf1-1f7fd53753f2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-398bd614-0c2a-4666-a04b-a16c4b66dc64\">▷ CS1.5ANNIVERSARY</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6a107e84-421a-4031-bf0d-1ecca42558f0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-59abe13a-ecc0-47b1-a55c-e30f75ccc1c1\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-93601cf9-1bcc-4ae5-b51b-cac47d8df696\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8b3d7f8f-0206-4aac-ad37-2f9b13b777cd\"><b>▼ 쿠폰 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-20d81d7c-5870-45b7-8d18-437d23bae454\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6d38247e-791b-4a54-a577-ddb378d7c7a7\">▷ [애니버서리] 언커먼 스킨 선택권</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8689b7c8-8f7f-42c8-a229-06bb3eb8c3da\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1d5680dd-6cf0-49e6-ad10-498512e10653\">▷ [애니버서리] 브리트라 렐릭 장비 잠재 선택권</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-97470b42-81a5-4235-9eca-0bcc98d89c21\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-cf5cac5a-7ede-4819-877e-3670e8f8c908\">▷ [애니버서리] 인히비터 렐릭 장비 잠재 선택권</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f58a7005-3800-41ef-91e5-6e2bb241d783\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d0ce6b52-c2d7-42b8-b798-6367973c43f0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1e60baac-5e5d-446a-9291-959c760367c3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-84f0fe9b-8841-495e-86c5-fbc01f9607a4\"><b>▼ 유효 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-86497464-f4f5-4d06-ae99-75f26226c09d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0030fcd2-e575-4201-884f-6f0e9781a031\">▷ 2024.9.14(토) 23:59까지.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cdecf556-53dd-493a-9e9b-0068c40c0780\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7c204dbc-d06f-4fa2-9f4a-aefb5276da6e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-85db5447-17a6-4231-887c-4a565c9d48ba\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3548dfef-d015-4b6e-a132-fb0c12bce85b\"><b>※ [애니버서리] 언커먼 스킨 선택권</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-eed3405c-aa07-4df7-9645-eb249b3b5e22\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:238px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-eed3405c-aa07-4df7-9645-eb249b3b5e22\", \"src\" : \"https://i.imgur.com/rNuvvFb.jpeg\", \"originalWidth\" : \"238\", \"originalHeight\" : \"601\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/rNuvvFb.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ed1a7bf7-c12f-49e9-a7cf-1a9b519a3674\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c5161754-23b5-4a82-b8d8-74f221debba5\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-e3cad71c-3695-4b9e-9b4e-5f686444403d\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4604024",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4604024"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 3556,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4604022,
+      "postFeedId": 4604672,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4604024
+    }
+  }
+}

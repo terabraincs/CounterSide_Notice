@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 4189468,
+  "folder": "[프로필] 유노의 천칭 잭 오",
+  "local_url": "boards/일러스트_프로필/posts/[프로필] 유노의 천칭 잭 오/index.html",
+  "title": "[프로필] 유노의 천칭 잭 오",
+  "author": "GM 이수연",
+  "created_at": "2024-06-05T15:30:37",
+  "updated_at": "2024-06-05T15:30:37",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4189468",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/fK1g178.jpeg",
+      "asset_path": "assets/30-illustration-profile/bd/bd6c10b24c8d43f2e1f4bb8f80ef777340c1b0b31392485c7ee360ef5bdc4475.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/bd/bd6c10b24c8d43f2e1f4bb8f80ef777340c1b0b31392485c7ee360ef5bdc4475.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/bd/bd6c10b24c8d43f2e1f4bb8f80ef777340c1b0b31392485c7ee360ef5bdc4475.jpg",
+      "bytes": 203384,
+      "sha256": "bd6c10b24c8d43f2e1f4bb8f80ef777340c1b0b31392485c7ee360ef5bdc4475",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/lJlkxlH.jpeg",
+      "asset_path": "assets/12-update-maintenance/c8/c88266094f0798ebd577cf5356bb0f1e82f91347853462eaf9b35d6c2bfa2da4.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/c8/c88266094f0798ebd577cf5356bb0f1e82f91347853462eaf9b35d6c2bfa2da4.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/c8/c88266094f0798ebd577cf5356bb0f1e82f91347853462eaf9b35d6c2bfa2da4.jpg",
+      "bytes": 500411,
+      "sha256": "c88266094f0798ebd577cf5356bb0f1e82f91347853462eaf9b35d6c2bfa2da4",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "b956500542ac4524508b711ffd31cc4eee6935571da7b3946a4e53d70f7e6ad8",
+  "localized_body_sha256": "7fdec9afabcd126d26248313bf5cad68f59c9f604bca4579b758b39b9da43eac"
+}

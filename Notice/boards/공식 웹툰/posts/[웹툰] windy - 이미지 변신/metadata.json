@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2964761,
+  "folder": "[웹툰] windy - 이미지 변신",
+  "asset_folder": "[웹툰] windy - 이미지 변신",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 이미지 변신/index.html",
+  "title": "[웹툰] windy - 이미지 변신",
+  "author": "GM 이수연",
+  "created_at": "2023-10-25T14:23:33+09:00",
+  "updated_at": "2023-10-25T14:23:33+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2964761",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/t2sRHkD.png",
+      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 이미지 변신/1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EB%B3%80%EC%8B%A0/1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EB%B3%80%EC%8B%A0/1.png",
+      "bytes": 5033859
+    }
+  ],
+  "image_count": 1,
+  "localized_body_sha256": "00f0dc9c0b85fefa4f8f3084f69347820864984b8fa2abbb0d886d78653231ef"
+}

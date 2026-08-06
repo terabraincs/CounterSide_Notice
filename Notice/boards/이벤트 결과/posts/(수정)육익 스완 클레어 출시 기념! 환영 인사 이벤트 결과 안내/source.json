@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4537563,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4537563",
+      "title": "(수정)육익 스완 클레어 출시 기념! 환영 인사 이벤트 결과 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 6,
+      "nerf": 1,
+      "repImageUrl": "https://i.imgur.com/qcx2wtl.png",
+      "attachCount": 2,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240731150041",
+      "updatedDate": "20240731160923",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J43CA51XHJ94VCEK613XEX9X\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":224,\"sk\":0}}]},\"components\":[{\"id\":\"SE-90badf4b-d8e6-4529-9915-7cb2828967c1\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/qcx2wtl.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/qcx2wtl.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"qcx2wtl.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-e7ee46fa-d9af-473a-8e63-ed5541db33cb\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-99bcbc37-dae5-4a38-8b7d-4c7a4fb9d67e\",\"nodes\":[{\"id\":\"SE-02e5d8fd-77c5-4cb3-9f8a-6edc7893e99b\",\"value\":\"※ 7/31(수) 16시경 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d39b6ca-7154-4f31-b43e-d7b33c7ecfef\",\"nodes\":[{\"id\":\"SE-d3b29911-c90d-415e-a91b-83660c65ec30\",\"value\":\"- 당첨자 발표에 혼동을 드려 죄송합니다. 당첨되신 사장님 명단이 지난 이벤트 당첨자 이미지로 잘못 등록된 점이 확인되어, 수정하였습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-db4133f4-a60a-4563-91db-c41d783b79b0\",\"nodes\":[{\"id\":\"SE-cc23d1f9-67e3-4745-b573-ebe0e1a577a8\",\"value\":\"당첨 보상은 수정된 명단의 사장님들께 정상적으로 지급되었으니 참고 부탁드립니다\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-09f0b0c9-7f5c-4b24-b065-6774eaa3cc83\",\"nodes\":[{\"id\":\"SE-c70cf409-f9b7-44c2-95ac-a5e779b7d78b\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-acd3c084-7a00-46e7-9107-a92c42718706\",\"nodes\":[{\"id\":\"SE-aeb675ce-acf8-4716-9ce4-a1aa10d08f23\",\"value\":\"안녕하세요 사장님!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fa65dbd7-7003-4a7a-86ea-6fa15b82bcab\",\"nodes\":[{\"id\":\"SE-7e54c44c-9ae1-4660-8352-e1ea50555887\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b74554f7-9dbb-448c-ad4c-6b6e8a648014\",\"nodes\":[{\"id\":\"SE-74dcb495-1ed9-4942-b855-56811e1e7170\",\"value\":\"[육익 스완 클레어 출시 기념! 환영 인사 이벤트]에 참여해주신 사장님들께 감사드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fff41ae9-d626-465b-9413-75a1711f160a\",\"nodes\":[{\"id\":\"SE-7a0c55f3-c9d3-4322-a745-f2c7a8bc345f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ed2bc802-86a1-4ece-9f18-0255a6fc8580\",\"nodes\":[{\"id\":\"SE-ec644d03-1601-42a4-a30b-1df627811a64\",\"value\":\"이벤트에 당첨되신 사장님은 아래 안내해 드리며, 당첨 보상은 7/31(수) 점검 시 지급될 예정이니 참고해 주세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-74f02fdd-fbba-4d5d-8b64-800fa36a97b4\",\"nodes\":[{\"id\":\"SE-6ac31a5e-904d-435e-a671-05b4a65d07ef\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d367f045-ed53-4ba9-8afe-423fbb10c317\",\"nodes\":[{\"id\":\"SE-f5c811a1-62b7-414b-ab8c-db76c195065f\",\"value\":\"▣ 육익 스완 클레어 출시 기념! 환영 인사 이벤트 결과\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs19\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-52bbe1e1-2bf3-431f-b4f8-2baafc6f05bb\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/DZR4srb.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/DZR4srb.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":133,\"originalWidth\":976,\"originalHeight\":155,\"fileName\":\"DZR4srb.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-46d7660b-d959-4918-a8d0-adec1253a503\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-1a07e157-ae97-45ae-aabd-f8a3c1ece8a5\",\"nodes\":[{\"id\":\"SE-b43c9c4a-6265-4ccf-a4ce-8579df2c66d6\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0a86ca1b-7d64-4227-a315-4612ee4183f5\",\"nodes\":[{\"id\":\"SE-4b6aaf5f-9976-4ed0-9d56-d4a9721eebcb\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-533f1d35-f46e-45e1-9d04-5e13c7dad704\",\"nodes\":[{\"id\":\"SE-192850b7-12f0-4128-b290-2ebb5ee6beb4\",\"value\":\"※ 이벤트 보상은 7/31 (수) 점검 시 지급됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1ec43561-637e-4ebc-ab01-408ad52c3438\",\"nodes\":[{\"id\":\"SE-7450391f-2d9b-4088-89a0-5aa05fb8774a\",\"value\":\"※ 이벤트 보상은 8/7 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-68aac7e8-adc9-41be-9667-c1808203cce3\",\"nodes\":[{\"id\":\"SE-3a1d8001-e720-4be8-8c00-dc838a6dc873\",\"value\":\"※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-53152d33-cef3-466c-8ccb-b89f7e5d436d\",\"nodes\":[{\"id\":\"SE-b9d6101c-aa65-4793-91f9-138b53f96b0a\",\"value\":\"※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cb3c278c-a033-4fd9-a270-280867c64aa5\",\"nodes\":[{\"id\":\"SE-752ca4fb-29dd-4d5f-8a47-11d0ce2894d9\",\"value\":\"※ 본 이벤트에 명시되지 않은 사항에 대해서는 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-318e64bd-6a5a-44c9-9d55-174a93c52e7f\",\"value\":\"[카운터사이드 이벤트 정책]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.counterside.com/terms/item/ct/kr/chk/event\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-a944e34a-a164-4a9d-9196-26c1193d6123\",\"value\":\"에 따릅니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d27376e5-b338-49d4-bd7f-930d228c3b61\",\"nodes\":[{\"id\":\"SE-855a272e-f406-4087-86e6-d2e328e762e2\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-920f8cb0-b1e8-48c8-be0a-5413d9d751ba\",\"nodes\":[{\"id\":\"SE-6b252046-0126-4a61-934e-cf055d471514\",\"value\":\"앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-99b09cfc-19f6-409d-b4b0-75f7cf005eb1\",\"nodes\":[{\"id\":\"SE-f58b3a5d-f2d6-48a8-b5bc-2697ccdefc7e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5fbbeb9b-c130-447f-a27d-e85c349b1992\",\"nodes\":[{\"id\":\"SE-72b3f4e2-8c92-463e-951b-fa90d62c839c\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4537563",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4537563"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 17,
+      "boardName": "이벤트 결과",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 6,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 505,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4537563
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4537563,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4537563",
+        "title": "(수정)육익 스완 클레어 출시 기념! 환영 인사 이벤트 결과 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 6,
+        "nerf": 1,
+        "repImageUrl": "https://i.imgur.com/qcx2wtl.png",
+        "attachCount": 2,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240731150041",
+        "updatedDate": "20240731160923",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-90badf4b-d8e6-4529-9915-7cb2828967c1\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-90badf4b-d8e6-4529-9915-7cb2828967c1\", \"src\" : \"https://i.imgur.com/qcx2wtl.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/qcx2wtl.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e7ee46fa-d9af-473a-8e63-ed5541db33cb\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-99bcbc37-dae5-4a38-8b7d-4c7a4fb9d67e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-02e5d8fd-77c5-4cb3-9f8a-6edc7893e99b\"><b>※ 7/31(수) 16시경 수정</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d39b6ca-7154-4f31-b43e-d7b33c7ecfef\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-d3b29911-c90d-415e-a91b-83660c65ec30\">- 당첨자 발표에 혼동을 드려 죄송합니다. 당첨되신 사장님 명단이 지난 이벤트 당첨자 이미지로 잘못 등록된 점이 확인되어, 수정하였습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-db4133f4-a60a-4563-91db-c41d783b79b0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-cc23d1f9-67e3-4745-b573-ebe0e1a577a8\">당첨 보상은 수정된 명단의 사장님들께 정상적으로 지급되었으니 참고 부탁드립니다</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-09f0b0c9-7f5c-4b24-b065-6774eaa3cc83\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c70cf409-f9b7-44c2-95ac-a5e779b7d78b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-acd3c084-7a00-46e7-9107-a92c42718706\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-aeb675ce-acf8-4716-9ce4-a1aa10d08f23\">안녕하세요 사장님!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fa65dbd7-7003-4a7a-86ea-6fa15b82bcab\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7e54c44c-9ae1-4660-8352-e1ea50555887\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b74554f7-9dbb-448c-ad4c-6b6e8a648014\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-74dcb495-1ed9-4942-b855-56811e1e7170\">[육익 스완 클레어 출시 기념! 환영 인사 이벤트]에 참여해주신 사장님들께 감사드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fff41ae9-d626-465b-9413-75a1711f160a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7a0c55f3-c9d3-4322-a745-f2c7a8bc345f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ed2bc802-86a1-4ece-9f18-0255a6fc8580\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ec644d03-1601-42a4-a30b-1df627811a64\">이벤트에 당첨되신 사장님은 아래 안내해 드리며, 당첨 보상은 7/31(수) 점검 시 지급될 예정이니 참고해 주세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-74f02fdd-fbba-4d5d-8b64-800fa36a97b4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6ac31a5e-904d-435e-a671-05b4a65d07ef\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d367f045-ed53-4ba9-8afe-423fbb10c317\"><span style=\"color:#000000;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-f5c811a1-62b7-414b-ab8c-db76c195065f\"><b>▣ 육익 스완 클레어 출시 기념! 환영 인사 이벤트 결과</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-52bbe1e1-2bf3-431f-b4f8-2baafc6f05bb\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-52bbe1e1-2bf3-431f-b4f8-2baafc6f05bb\", \"src\" : \"https://i.imgur.com/DZR4srb.jpeg\", \"originalWidth\" : \"976\", \"originalHeight\" : \"155\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/DZR4srb.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-46d7660b-d959-4918-a8d0-adec1253a503\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1a07e157-ae97-45ae-aabd-f8a3c1ece8a5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b43c9c4a-6265-4ccf-a4ce-8579df2c66d6\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0a86ca1b-7d64-4227-a315-4612ee4183f5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4b6aaf5f-9976-4ed0-9d56-d4a9721eebcb\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-533f1d35-f46e-45e1-9d04-5e13c7dad704\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-192850b7-12f0-4128-b290-2ebb5ee6beb4\">※ 이벤트 보상은 7/31 (수) 점검 시 지급됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1ec43561-637e-4ebc-ab01-408ad52c3438\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7450391f-2d9b-4088-89a0-5aa05fb8774a\">※ 이벤트 보상은 8/7 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-68aac7e8-adc9-41be-9667-c1808203cce3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3a1d8001-e720-4be8-8c00-dc838a6dc873\">※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-53152d33-cef3-466c-8ccb-b89f7e5d436d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b9d6101c-aa65-4793-91f9-138b53f96b0a\">※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cb3c278c-a033-4fd9-a270-280867c64aa5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-752ca4fb-29dd-4d5f-8a47-11d0ce2894d9\">※ 본 이벤트에 명시되지 않은 사항에 대해서는 </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-318e64bd-6a5a-44c9-9d55-174a93c52e7f\"><a href=\"https://www.counterside.com/terms/item/ct/kr/chk/event\" class=\"se-link\" target=\"_blank\"><b>[카운터사이드 이벤트 정책]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a944e34a-a164-4a9d-9196-26c1193d6123\">에 따릅니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d27376e5-b338-49d4-bd7f-930d228c3b61\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-855a272e-f406-4087-86e6-d2e328e762e2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-920f8cb0-b1e8-48c8-be0a-5413d9d751ba\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6b252046-0126-4a61-934e-cf055d471514\">앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-99b09cfc-19f6-409d-b4b0-75f7cf005eb1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f58b3a5d-f2d6-48a8-b5bc-2697ccdefc7e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5fbbeb9b-c130-447f-a27d-e85c349b1992\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-72b3f4e2-8c92-463e-951b-fa90d62c839c\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4537563",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4537563"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 17,
+        "boardName": "이벤트 결과",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 6,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 505,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4462539,
+      "postFeedId": 4678569,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4537563
+    }
+  }
+}

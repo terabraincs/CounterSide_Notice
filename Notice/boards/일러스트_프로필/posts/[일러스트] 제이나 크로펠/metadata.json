@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675313,
+  "folder": "[일러스트] 제이나 크로펠",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 제이나 크로펠/index.html",
+  "title": "[일러스트] 제이나 크로펠",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:03:07",
+  "updated_at": "2023-03-10T14:03:07",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675313",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjYw/MDAxNjc4MzY5MTk3NTM5.oVYsbPR7PhJwFANBlBlGMV9FNC2A7BeMwGo7RFeq6NAg.g6DXzxed2KlNfddUu4CTa3J5BfSYL1scYcTowVylV6Ag.PNG/%EC%A0%9C%EC%9D%B4%EB%82%98_%ED%81%AC%EB%A1%9C%ED%8E%A0.png",
+      "asset_path": "assets/30-illustration-profile/2c/2c09cb6ac14a91cf4f4d854882238b3163ae7070db8c3332be9dafc3a184a070.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2c/2c09cb6ac14a91cf4f4d854882238b3163ae7070db8c3332be9dafc3a184a070.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2c/2c09cb6ac14a91cf4f4d854882238b3163ae7070db8c3332be9dafc3a184a070.png",
+      "bytes": 1600366,
+      "sha256": "2c09cb6ac14a91cf4f4d854882238b3163ae7070db8c3332be9dafc3a184a070",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "df41e9e9c731a5f59bea6357dd8a3cafb384366a5f760ac530e3d8cd91d96251",
+  "localized_body_sha256": "3c1923cc3609aef00e7699159a897b9a4edbcf304ad8cedc199c8230439d02b0"
+}

@@ -1,0 +1,39 @@
+{
+  "metadata_post": {
+    "feed_id": 5468962,
+    "lounge_id": "COUNTERSIDE",
+    "lounge_name": "카운터사이드",
+    "board_id": 24,
+    "board_name": "공식 웹툰",
+    "title": "[웹툰] BLACHA - 함정",
+    "author": "GM 이수연",
+    "author_level": 15,
+    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
+    "created_at": "2025-01-15T10:00:50+09:00",
+    "updated_at": "2025-01-15T10:00:50+09:00",
+    "view_count": 2263,
+    "comment_count": 4,
+    "buff_count": 25,
+    "nerf_count": 0,
+    "is_pinned": false,
+    "is_hidden_by_cleanbot": false,
+    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png",
+    "content_type": "json",
+    "content_text": "",
+    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JHJ5HWGVABPXV2ZYSG05HWFM\",\"components\":[{\"id\":\"SE-4df24f2e-c684-443b-bafb-ccad22e15a46\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/DeNjLjn.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/DeNjLjn.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"DeNjLjn.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-69f17478-fb69-44f6-9a95-5423effff749\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":2678049,\"width\":840,\"widthPercentage\":0,\"height\":1316,\"originalWidth\":1200,\"originalHeight\":1880,\"fileName\":\"카운터_사이드_4컷_017화.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"capture\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-7cbcd5e1-2206-4207-9c2f-2a66deb74a62\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":681564,\"width\":840,\"widthPercentage\":0,\"height\":672,\"originalWidth\":1200,\"originalHeight\":960,\"fileName\":\"017_짜라시.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"capture\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f7d668c2-d6d3-4843-8fee-f841e34bf6a7\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-e339a25d-7803-4011-97bb-efd794d26e46\",\"nodes\":[{\"id\":\"SE-912dea5a-b2b1-4c48-b7b6-a919b042efcd\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":97,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "images": [
+      {
+        "url": "https://i.imgur.com/DeNjLjn.jpeg"
+      },
+      {
+        "url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678"
+      },
+      {
+        "url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678"
+      }
+    ],
+    "links": [],
+    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5468962",
+    "title_folder": "[웹툰] BLACHA - 함정"
+  }
+}

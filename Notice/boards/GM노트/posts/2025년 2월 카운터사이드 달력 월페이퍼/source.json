@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 5558583,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-5558583",
+      "title": "2025년 2월 카운터사이드 달력 월페이퍼",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 7,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/fR8Cfn2.jpeg",
+      "attachCount": 3,
+      "attachIconType": "PHOTO",
+      "createdDate": "20250131170109",
+      "updatedDate": "20250131170109",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JJXJ5SX9REJA3JFW31FQFF8A\",\"components\":[{\"id\":\"SE-3a9e0fd7-2c6e-4cef-b617-980d8f568712\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-d8198c69-34ba-4a62-be63-660a9b12b498\",\"nodes\":[{\"id\":\"SE-3ed0731f-0e78-4f2f-bec1-5ea8f2e35bb4\",\"src\":\"https://i.imgur.com/xo9IXiA.png\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/xo9IXiA.png\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":472,\"fileName\":\"xo9IXiA.png\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-f6454eb6-7492-483b-ac1d-2f1aee5de2a4\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e29f5432-972a-45ab-be54-59c2774a3968\",\"nodes\":[{\"id\":\"SE-86a3065a-d6fc-4df3-b2ed-0c47414dbf9c\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-24b21ba8-2b81-4b12-9d35-8c3568eafc7a\",\"nodes\":[{\"id\":\"SE-acc6d60d-2e76-4077-8d77-35d8ea90477a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-817f23da-ba02-40dd-9531-e893aa3b2513\",\"nodes\":[{\"id\":\"SE-e7afb242-8eae-42b8-b238-976b3115cbb4\",\"value\":\"2025년 2월의 카운터사이드 달력을 공개합니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c16fda20-3c9e-41bb-8168-14d2217801b3\",\"nodes\":[{\"id\":\"SE-e9188728-c785-47e3-a2f5-aed93e13ddd6\",\"value\":\"카운터사이드 달력을 통해 사장님의 일정을 관리해 보세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-413ad16e-60e9-47bb-916c-58003b71809e\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-111f5e1f-8214-48e5-ae1c-bfe2c9d7a386\",\"nodes\":[{\"id\":\"SE-b6749889-a49d-4891-85c9-e94fbb2077af\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4be045b5-ce2f-4859-a9e9-e3fbc88e9749\",\"nodes\":[{\"id\":\"SE-b5328f73-96a0-448f-a6e2-39ca10620e6a\",\"value\":\"▷ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-866672f0-15c5-42cd-afe7-a21e62b3bc69\",\"value\":\"[2025년 2월 달력]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://drive.google.com/drive/folders/162hVXjkEzs9yf1quPcQxpriYJWBC5qpf?usp=sharing\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-55fe33e0-3738-439f-973d-eb8dc7591f94\",\"value\":\" 다운로드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bff5bc7c-260b-4cc0-b78b-38d9616f26d6\",\"nodes\":[{\"id\":\"SE-f4e4da0c-6ffd-42fe-b130-7971a050e697\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5f603f4c-4480-40d9-b5e1-bcedf5b97b67\",\"nodes\":[{\"id\":\"SE-11ca8b43-1340-4a21-b1af-882e084fb459\",\"value\":\"[가로]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-61669154-bc72-4e8e-9f25-794f5ec9555b\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/fR8Cfn2.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/fR8Cfn2.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":1920,\"originalHeight\":1080,\"fileName\":\"fR8Cfn2.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-d46ead7e-e812-4f40-a25a-b374d0a6edbc\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-7c08cc32-3209-4ce5-bc69-e33b1fe9dd5c\",\"nodes\":[{\"id\":\"SE-c7d15cbe-d2ef-4618-aeb5-9d94f4a704da\",\"value\":\"[세로]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-6fe63ded-9d7d-4ac7-9d46-caafcc6aa01c\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/LJCxTdl.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/LJCxTdl.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":1527,\"originalWidth\":1100,\"originalHeight\":2000,\"fileName\":\"LJCxTdl.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-89ab696e-4057-49a8-ae9d-6fb73661e9c3\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-ffea71c6-4aee-4d4e-88a8-152e7b6ce9de\",\"nodes\":[{\"id\":\"SE-e65bc222-e779-436e-a982-92959f24c317\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":15,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 2,
+      "commentCount": 2,
+      "replyCount": 0,
+      "exposeCount": 2
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5558583",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5558583"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 7,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 693,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 5558583
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 5558583,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-5558583",
+        "title": "2025년 2월 카운터사이드 달력 월페이퍼",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 7,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/fR8Cfn2.jpeg",
+        "attachCount": 3,
+        "attachIconType": "PHOTO",
+        "createdDate": "20250131170109",
+        "updatedDate": "20250131170109",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3a9e0fd7-2c6e-4cef-b617-980d8f568712\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d8198c69-34ba-4a62-be63-660a9b12b498\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\" style=\"width:840px; max-width:100%;\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-3ed0731f-0e78-4f2f-bec1-5ea8f2e35bb4\", \"src\" : \"https://i.imgur.com/xo9IXiA.png\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/xo9IXiA.png\" alt=\"\" style=\"width:100%; height:auto;\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f6454eb6-7492-483b-ac1d-2f1aee5de2a4\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e29f5432-972a-45ab-be54-59c2774a3968\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-86a3065a-d6fc-4df3-b2ed-0c47414dbf9c\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-24b21ba8-2b81-4b12-9d35-8c3568eafc7a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-acc6d60d-2e76-4077-8d77-35d8ea90477a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-817f23da-ba02-40dd-9531-e893aa3b2513\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e7afb242-8eae-42b8-b238-976b3115cbb4\">2025년 2월의 카운터사이드 달력을 공개합니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c16fda20-3c9e-41bb-8168-14d2217801b3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e9188728-c785-47e3-a2f5-aed93e13ddd6\">카운터사이드 달력을 통해 사장님의 일정을 관리해 보세요!</span><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-system  se-style-unset \" id=\"SE-413ad16e-60e9-47bb-916c-58003b71809e\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-111f5e1f-8214-48e5-ae1c-bfe2c9d7a386\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b6749889-a49d-4891-85c9-e94fbb2077af\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4be045b5-ce2f-4859-a9e9-e3fbc88e9749\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b5328f73-96a0-448f-a6e2-39ca10620e6a\">▷ </span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-866672f0-15c5-42cd-afe7-a21e62b3bc69\"><a href=\"https://drive.google.com/drive/folders/162hVXjkEzs9yf1quPcQxpriYJWBC5qpf?usp&#x3D;sharing\" class=\"se-link __se_link\" data-linktype=\"text\" data-linkdata='{\"id\": \"SE-866672f0-15c5-42cd-afe7-a21e62b3bc69\", \"link\": \"https://drive.google.com/drive/folders/162hVXjkEzs9yf1quPcQxpriYJWBC5qpf?usp&#x3D;sharing\"}' target=\"_blank\"><b>[2025년 2월 달력]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-55fe33e0-3738-439f-973d-eb8dc7591f94\"> 다운로드</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bff5bc7c-260b-4cc0-b78b-38d9616f26d6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f4e4da0c-6ffd-42fe-b130-7971a050e697\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5f603f4c-4480-40d9-b5e1-bcedf5b97b67\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-11ca8b43-1340-4a21-b1af-882e084fb459\"><b>[가로]</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-61669154-bc72-4e8e-9f25-794f5ec9555b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-61669154-bc72-4e8e-9f25-794f5ec9555b\", \"src\" : \"https://i.imgur.com/fR8Cfn2.jpeg\", \"originalWidth\" : \"1920\", \"originalHeight\" : \"1080\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/fR8Cfn2.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d46ead7e-e812-4f40-a25a-b374d0a6edbc\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7c08cc32-3209-4ce5-bc69-e33b1fe9dd5c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c7d15cbe-d2ef-4618-aeb5-9d94f4a704da\"><b>[세로]</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-6fe63ded-9d7d-4ac7-9d46-caafcc6aa01c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-6fe63ded-9d7d-4ac7-9d46-caafcc6aa01c\", \"src\" : \"https://i.imgur.com/LJCxTdl.jpeg\", \"originalWidth\" : \"1100\", \"originalHeight\" : \"2000\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/LJCxTdl.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-89ab696e-4057-49a8-ae9d-6fb73661e9c3\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ffea71c6-4aee-4d4e-88a8-152e7b6ce9de\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-e65bc222-e779-436e-a982-92959f24c317\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 2,
+        "commentCount": 2,
+        "replyCount": 0,
+        "exposeCount": 2
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5558583",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5558583"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 7,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 693,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 5558582,
+      "postFeedId": 5588590,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 5558583
+    }
+  }
+}

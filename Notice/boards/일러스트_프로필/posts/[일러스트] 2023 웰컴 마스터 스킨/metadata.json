@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371490,
+  "folder": "[일러스트] 2023 웰컴 마스터 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2023 웰컴 마스터 스킨/index.html",
+  "title": "[일러스트] 2023 웰컴 마스터 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T10:52:17",
+  "updated_at": "2024-01-02T10:52:17",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371490",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/Ti2TjoH.jpg",
+      "asset_path": "assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+      "bytes": 260454,
+      "sha256": "d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/iYNYrbV.jpg",
+      "asset_path": "assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+      "bytes": 402785,
+      "sha256": "1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "955af7a199397c8c88ad2f6124e01a0dca6e63df763f43ee8d9c990bbbb64c2f",
+  "localized_body_sha256": "819942610b7839fdd83455f77df11ae66c4c09ecabd8a5501379c235b8678204"
+}

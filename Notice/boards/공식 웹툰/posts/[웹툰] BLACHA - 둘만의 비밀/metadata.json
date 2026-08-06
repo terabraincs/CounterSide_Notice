@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 5605290,
+  "folder": "[웹툰] BLACHA - 둘만의 비밀",
+  "asset_folder": "[웹툰] BLACHA - 둘만의 비밀",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 둘만의 비밀/index.html",
+  "title": "[웹툰] BLACHA - 둘만의 비밀",
+  "author": "GM 이수연",
+  "created_at": "2025-02-12T10:01:16+09:00",
+  "updated_at": "2025-02-12T10:01:16+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5605290",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/DeNjLjn.jpeg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 둘만의 비밀/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/1.jpg",
+      "bytes": 181780
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTAyMTFfMjMg/MDAxNzM5MjY3ODY3ODI3.VoDF__bzAeii1AseNcXjO9cSjQJutU5gmmJlTcY8fk8g.t22oWmNTOYyKuObFYZdyGjPTLKVYAkTRUQ1-ORp_owQg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_018%ED%99%94_%EC%99%84%EC%84%B1%EB%B3%B8.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 둘만의 비밀/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/2.png",
+      "bytes": 2255704
+    },
+    {
+      "number": 3,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTAyMTFfMTI1/MDAxNzM5MjY3ODY3Nzk2.bFc0SntSvcyltC3aOY4P-ur-qhSu1eXOJTB5QxytinIg.D79Ed0g-5BLV8cljqPgT29JngPvOuepJS0RuF0Tkqkgg.PNG/018_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 둘만의 비밀/3.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/3.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EB%91%98%EB%A7%8C%EC%9D%98%20%EB%B9%84%EB%B0%80/3.png",
+      "bytes": 410328
+    }
+  ],
+  "image_count": 3,
+  "localized_body_sha256": "db17c6a19c9ab8b41178769ef627c4d81871a6f33443ca9bd2a16da2aa33ac3e"
+}

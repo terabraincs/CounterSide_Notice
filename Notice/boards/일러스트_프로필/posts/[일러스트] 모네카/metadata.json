@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1674949,
+  "folder": "[일러스트] 모네카",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 모네카/index.html",
+  "title": "[일러스트] 모네카",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T12:03:52",
+  "updated_at": "2023-03-10T12:03:52",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1674949",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjcy/MDAxNjc4MzY0MzQ0OTkz.46jPOn5-ZEpH7fhz1SsLaXTD4I8hdZuYTQYdfNTf-vUg.pQPUL7sX5CnIKePir752EeLY91pxcwX6yfLwVWCvoVQg.PNG/%EB%AA%A8%EB%84%A4%EC%B9%B4.png",
+      "asset_path": "assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+      "bytes": 1795448,
+      "sha256": "501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "df12a298182b9199a9fc7945245cff30e4119a6b4539f8e5fa9801f1ba1fe93a",
+  "localized_body_sha256": "5504c50f1cad4e2587c9d1b638b49b44cffbe3a5ca775c9b78642bdfcb60117d"
+}

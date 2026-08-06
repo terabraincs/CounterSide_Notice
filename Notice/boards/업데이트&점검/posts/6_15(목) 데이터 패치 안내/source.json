@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2192602,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2192602",
+      "title": "6/15(목) 데이터 패치 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 8,
+      "nerf": 0,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230615120019",
+      "updatedDate": "20230615122829",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-ae5cb99d-7664-4024-b932-fc41d5551ed2\",\"layout\":\"default\",\"src\":\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg\",\"domain\":\"https://www.counterside.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"13799a235b10a03183c8157d2416de84_1686796656_5558.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f0d95e95-b482-4b74-9635-995637f437c8\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-32780178-1d48-4db5-bc03-5375887f6ad5\",\"nodes\":[{\"id\":\"SE-1a26f51d-157c-4b7e-a78b-ac8c3421c6a4\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bc04788f-09f7-4d67-9e03-dbb629353562\",\"nodes\":[{\"id\":\"SE-c573a815-961e-433d-b381-f59a02cee384\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b5482b6e-ebec-4e5a-909f-0daa648c1f5c\",\"nodes\":[{\"id\":\"SE-efb18fd6-a307-4bb5-ae71-7e856448b0c0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c1867727-e70f-4938-9516-24a1313cc2e8\",\"nodes\":[{\"id\":\"SE-fbd816bb-bbdb-42a5-ab4b-1970292cfd69\",\"value\":\"6/15(목) 16시 데이터 패치가 진행됩니다. 안내해 드린 시간 이후 게임에 접속하시면 데이터 패치가 다운로드 및 적용됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-780500a8-7864-4619-bf77-cb469a2aa326\",\"nodes\":[{\"id\":\"SE-86756a7d-a187-4847-9f2f-420c79075cd4\",\"value\":\"자세한 내용은 아래를 참고하시어 게임 이용에 불편이 없으시길 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-284c6cbb-8c84-4245-b036-49c78cb77dd0\",\"nodes\":[{\"id\":\"SE-5fb1e82c-3469-440d-8d16-00c98cce3e5e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-14b1c9d2-c809-4fb1-83d8-fafa1510d0e2\",\"nodes\":[{\"id\":\"SE-58b9827b-bda7-4a3d-b8c1-7b8ea7228af8\",\"value\":\"[6/15(목) 데이터 패치 안내]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0c912a8f-c87f-4f63-a633-b5cb2cb8113a\",\"nodes\":[{\"id\":\"SE-1dedaa33-5bea-4d9f-aabc-8aad71b0fccc\",\"value\":\"▣ 시간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-b0519ba0-84ba-47a6-b42a-4052f6e25067\",\"value\":\": 6/15(목) 16시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ac660475-e03e-481e-aa1a-18253089efe6\",\"nodes\":[{\"id\":\"SE-a36d961d-7cf6-44f8-8e94-9cc8ecf251b4\",\"value\":\"▣ 내용\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9e65ba69-8e58-4368-a607-05d3a429dd35\",\"nodes\":[{\"id\":\"SE-6e02d058-8a3d-4f1c-a479-42e9dbac4362\",\"value\":\"- 해양 수사 - 강소영 스킨의 접속 대사가 잘못 출력되는 오류 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-440ded70-d90a-4dd0-bdc4-2c7d5ed7074e\",\"nodes\":[{\"id\":\"SE-d4ea838a-d786-49c7-a3ba-852ea5eaa11b\",\"value\":\"- 구매 횟수가 남지 않은 패키지 상품에 품절 표시가 출력되지 않는 오류 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-af635cfb-b5a2-4c0b-b9ac-e78a3334aec3\",\"nodes\":[{\"id\":\"SE-298a47b3-a269-45dd-8ad9-316fb3e9b219\",\"value\":\"- 2023 바캉스 스킨 배너 이미지 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-01bede68-55f5-4a5b-92e1-a38ca81aaa01\",\"nodes\":[{\"id\":\"SE-419bb404-928d-462b-8e48-0a21dcad9f1a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-7cf2c07a-72c5-412e-89eb-2eecd268305d\",\"nodes\":[{\"id\":\"SE-31b8f75c-9e67-4b4f-90d7-798f37948d4a\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-baff3469-7b02-46b7-b11d-2d18f2a0b079\",\"nodes\":[{\"id\":\"SE-58c9ee4f-5725-402f-8ebd-e46347ab2851\",\"value\":\"- 패치 상황에 따라 일정이 변경될 수 있으며, 변동 사항이 있는 경우 해당 공지로 추가 안내를 드리겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1f3e14e6-3eed-417b-bfc0-8b679b0555cd\",\"nodes\":[{\"id\":\"SE-75e20c34-3d38-46d7-9f4d-4a1b0ac972e9\",\"value\":\"- 재접속 시 패치 다운로드를 위한 데이터 사용이 필요하니 Wi-Fi 이용을 권해드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-68c18be5-9d09-408c-bb3f-283362d8a9d3\",\"nodes\":[{\"id\":\"SE-0ce8a320-d3e6-4d8a-9282-eca0951ac328\",\"value\":\"- 패치를 받지 않아도 게임 플레이에 영향을 주지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 4,
+      "commentCount": 2,
+      "replyCount": 2,
+      "exposeCount": 4
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2192602",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2192602"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 12,
+      "boardName": "업데이트&점검",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 8,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 661,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2192602
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2192602,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2192602",
+        "title": "6/15(목) 데이터 패치 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 8,
+        "nerf": 0,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230615120019",
+        "updatedDate": "20230615122829",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-ae5cb99d-7664-4024-b932-fc41d5551ed2\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-ae5cb99d-7664-4024-b932-fc41d5551ed2\", \"src\" : \"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686796656_5558.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f0d95e95-b482-4b74-9635-995637f437c8\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-32780178-1d48-4db5-bc03-5375887f6ad5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1a26f51d-157c-4b7e-a78b-ac8c3421c6a4\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bc04788f-09f7-4d67-9e03-dbb629353562\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c573a815-961e-433d-b381-f59a02cee384\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-b5482b6e-ebec-4e5a-909f-0daa648c1f5c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-efb18fd6-a307-4bb5-ae71-7e856448b0c0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c1867727-e70f-4938-9516-24a1313cc2e8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fbd816bb-bbdb-42a5-ab4b-1970292cfd69\">6/15(목) 16시 데이터 패치가 진행됩니다. 안내해 드린 시간 이후 게임에 접속하시면 데이터 패치가 다운로드 및 적용됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-780500a8-7864-4619-bf77-cb469a2aa326\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-86756a7d-a187-4847-9f2f-420c79075cd4\">자세한 내용은 아래를 참고하시어 게임 이용에 불편이 없으시길 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-284c6cbb-8c84-4245-b036-49c78cb77dd0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5fb1e82c-3469-440d-8d16-00c98cce3e5e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-14b1c9d2-c809-4fb1-83d8-fafa1510d0e2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-58b9827b-bda7-4a3d-b8c1-7b8ea7228af8\"><b>[6/15(목) 데이터 패치 안내]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0c912a8f-c87f-4f63-a633-b5cb2cb8113a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1dedaa33-5bea-4d9f-aabc-8aad71b0fccc\"><b>▣ 시간</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b0519ba0-84ba-47a6-b42a-4052f6e25067\">: 6/15(목) 16시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ac660475-e03e-481e-aa1a-18253089efe6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a36d961d-7cf6-44f8-8e94-9cc8ecf251b4\"><b>▣ 내용</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9e65ba69-8e58-4368-a607-05d3a429dd35\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6e02d058-8a3d-4f1c-a479-42e9dbac4362\">- 해양 수사 - 강소영 스킨의 접속 대사가 잘못 출력되는 오류 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-440ded70-d90a-4dd0-bdc4-2c7d5ed7074e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d4ea838a-d786-49c7-a3ba-852ea5eaa11b\">- 구매 횟수가 남지 않은 패키지 상품에 품절 표시가 출력되지 않는 오류 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-af635cfb-b5a2-4c0b-b9ac-e78a3334aec3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-298a47b3-a269-45dd-8ad9-316fb3e9b219\">- 2023 바캉스 스킨 배너 이미지 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-01bede68-55f5-4a5b-92e1-a38ca81aaa01\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-419bb404-928d-462b-8e48-0a21dcad9f1a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7cf2c07a-72c5-412e-89eb-2eecd268305d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-31b8f75c-9e67-4b4f-90d7-798f37948d4a\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-baff3469-7b02-46b7-b11d-2d18f2a0b079\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-58c9ee4f-5725-402f-8ebd-e46347ab2851\">- 패치 상황에 따라 일정이 변경될 수 있으며, 변동 사항이 있는 경우 해당 공지로 추가 안내를 드리겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1f3e14e6-3eed-417b-bfc0-8b679b0555cd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-75e20c34-3d38-46d7-9f4d-4a1b0ac972e9\">- 재접속 시 패치 다운로드를 위한 데이터 사용이 필요하니 Wi-Fi 이용을 권해드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-68c18be5-9d09-408c-bb3f-283362d8a9d3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0ce8a320-d3e6-4d8a-9282-eca0951ac328\">- 패치를 받지 않아도 게임 플레이에 영향을 주지 않습니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 4,
+        "commentCount": 2,
+        "replyCount": 2,
+        "exposeCount": 4
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2192602",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2192602"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 12,
+        "boardName": "업데이트&점검",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 8,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 661,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2176071,
+      "postFeedId": 2227884,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2192602
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2870876,
+  "folder": "[웹툰] BLACHA - 조깅",
+  "asset_folder": "[웹툰] BLACHA - 조깅",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 조깅/index.html",
+  "title": "[웹툰] BLACHA - 조깅",
+  "author": "GM 이수연",
+  "created_at": "2023-10-04T14:00:38+09:00",
+  "updated_at": "2023-10-04T14:00:38+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2870876",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/3xqDoX2.jpg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 조깅/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%A1%B0%EA%B9%85/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%A1%B0%EA%B9%85/1.jpg",
+      "bytes": 1911788
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/LPBFf9c.jpg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 조깅/2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%A1%B0%EA%B9%85/2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%EC%A1%B0%EA%B9%85/2.jpg",
+      "bytes": 849308
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "fb3495d6d9848304b99a56049ff5e2920cc650e785bbf3fef5fd9141af9fbe86"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 7243571,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-7243571",
+      "title": "2026년 2월 카운터사이드 달력 월페이퍼",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png",
+      "attachCount": 3,
+      "attachIconType": "PHOTO",
+      "createdDate": "20260130180038",
+      "updatedDate": "20260130180038",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01KG6RGYG82MJ93KAX5AQMM5S2\",\"components\":[{\"id\":\"SE-84cc54f2-7148-41fb-8aaf-b35d2b3a8344\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":610117,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"KR일반공지_본문_썸넬_GM노트_960X540.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-cda35337-5d06-47ca-90f2-f2407f240f2b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-8a763491-f77c-42c6-b463-54315d1ae665\",\"nodes\":[{\"id\":\"SE-0f7290c4-b7c1-4246-80da-041e35d82395\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a5323398-3dfc-45bf-a9c3-762f457d2f50\",\"nodes\":[{\"id\":\"SE-a9a32f44-d073-429f-9bc1-b93244af6b50\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-856ad517-0423-4b75-81bc-b012180cdd4e\",\"nodes\":[{\"id\":\"SE-77551215-02f7-472d-8688-9f6fd0299469\",\"value\":\"2026년 2월의 카운터사이드 달력을 공개합니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-335c9749-0458-4d01-890c-2e3e25f4d101\",\"nodes\":[{\"id\":\"SE-eea33444-4a12-430b-bffa-ab05649ca759\",\"value\":\"카운터사이드 달력을 통해 사장님의 일정을 관리해 보세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-0c5eba8e-71c4-4cbf-8da5-8e757aca545b\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-95ba1906-d524-4b0c-a43a-bb0e00cb4eca\",\"nodes\":[{\"id\":\"SE-d98abcd0-9162-4bd4-94fc-45db59a8e287\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b19c63ca-7c90-4312-8d17-1250c68d5555\",\"nodes\":[{\"id\":\"SE-d9a07744-8dee-4949-bc9e-4eb0be8ea30b\",\"value\":\"▷ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-57118771-63b7-4c99-82c2-ec0e9b18bce8\",\"value\":\"[2026년 2월 달력]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://drive.google.com/drive/folders/1Hvsx5FqxiqWpnY9weaiKSodbhgfh9-93?usp=drive_link\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-63268c7c-3b01-48aa-92ab-3bbcf83e71be\",\"value\":\" 다운로드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7c54815e-594d-497d-9db4-8a02f2367d13\",\"nodes\":[{\"id\":\"SE-21bf9aa3-1b67-42b7-8acd-db124026b9ba\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-60ab5b17-a452-4a4b-810c-5ff1dd3afbfe\",\"nodes\":[{\"id\":\"SE-6f9f2e16-4bd6-4a0a-96ef-a081149429c2\",\"value\":\"[가로]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-060a66b4-7c97-4dfa-916e-764f1eea941d\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMTgg/MDAxNzY5NzUzODIwOTU3.4HoLTZ0ZntynJJ6L1SpZDG372Z5fqC_1AWYNvx6iQzkg.XraVPD8gFKzGL-mAJJsuRF_JeNpOdGu9Phn8LWYg7Lcg.JPEG/CounterSide_Feb_2026_-_horizontal.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNjAxMzBfMTgg/MDAxNzY5NzUzODIwOTU3.4HoLTZ0ZntynJJ6L1SpZDG372Z5fqC_1AWYNvx6iQzkg.XraVPD8gFKzGL-mAJJsuRF_JeNpOdGu9Phn8LWYg7Lcg.JPEG/CounterSide_Feb_2026_-_horizontal.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":322471,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":1920,\"originalHeight\":1080,\"fileName\":\"CounterSide_Feb_2026_-_horizontal.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-c6cd6fc6-26c5-4d2c-8f30-cab2016a132f\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-09f1f42d-5c9e-430c-9fa1-8ffaba4b7aae\",\"nodes\":[{\"id\":\"SE-8b868144-83fa-420f-9c67-85fdde259ff7\",\"value\":\"[세로]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3c9d380c-ed54-4b9e-a33a-5a32bc3c7fb9\",\"nodes\":[{\"id\":\"SE-2674c69d-8580-40ba-8bd2-327ef42462b7\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-cb84ec8c-9340-4264-b897-8055cedda176\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjk3/MDAxNzY5NzUzODIwOTc4.f8TQvJ7738rPpXI3j03KDgQMpRdXsMcWp4FJkWfv3l4g.5zLq2wkjWeVW47l4SErue5Es4bdYaf2QK7p16Cn9h9kg.JPEG/CounterSide_Feb_2026_-_Vertical.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNjAxMzBfMjk3/MDAxNzY5NzUzODIwOTc4.f8TQvJ7738rPpXI3j03KDgQMpRdXsMcWp4FJkWfv3l4g.5zLq2wkjWeVW47l4SErue5Es4bdYaf2QK7p16Cn9h9kg.JPEG/CounterSide_Feb_2026_-_Vertical.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":394887,\"width\":840,\"widthPercentage\":0,\"height\":1527,\"originalWidth\":1100,\"originalHeight\":2000,\"fileName\":\"CounterSide_Feb_2026_-_Vertical.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-1d53a2d1-d940-432e-8bb4-58f97d363065\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-6a7229d0-e7fe-4a4c-9581-a36e5f0a4889\",\"nodes\":[{\"id\":\"SE-56344e00-f99a-4df3-939e-609535d51a8c\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":817,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7243571",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7243571"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 463,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 7243571
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 7243571,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-7243571",
+        "title": "2026년 2월 카운터사이드 달력 월페이퍼",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png",
+        "attachCount": 3,
+        "attachIconType": "PHOTO",
+        "createdDate": "20260130180038",
+        "updatedDate": "20260130180038",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-84cc54f2-7148-41fb-8aaf-b35d2b3a8344\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-84cc54f2-7148-41fb-8aaf-b35d2b3a8344\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"610117\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjkx/MDAxNzY5NzUzODQwNTk2.L47pRHsCfVP1L7YiqUNlBxXXrKnBH7ZSdftQ3QowJxog.b_nItHbFE57_Ll8nazb1Y26l0W8yA3lspzwLD-Qmmdgg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_GM%EB%85%B8%ED%8A%B8_960X540.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-84cc54f2-7148-41fb-8aaf-b35d2b3a8344\", \"data\": {\"ctype\": \"image\", \"fileSize\": \"610117\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-cda35337-5d06-47ca-90f2-f2407f240f2b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8a763491-f77c-42c6-b463-54315d1ae665\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0f7290c4-b7c1-4246-80da-041e35d82395\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a5323398-3dfc-45bf-a9c3-762f457d2f50\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a9a32f44-d073-429f-9bc1-b93244af6b50\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-856ad517-0423-4b75-81bc-b012180cdd4e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-77551215-02f7-472d-8688-9f6fd0299469\">2026년 2월의 카운터사이드 달력을 공개합니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-335c9749-0458-4d01-890c-2e3e25f4d101\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-eea33444-4a12-430b-bffa-ab05649ca759\">카운터사이드 달력을 통해 사장님의 일정을 관리해 보세요!</span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-  se-style-unset \" id=\"SE-0c5eba8e-71c4-4cbf-8da5-8e757aca545b\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-95ba1906-d524-4b0c-a43a-bb0e00cb4eca\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d98abcd0-9162-4bd4-94fc-45db59a8e287\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b19c63ca-7c90-4312-8d17-1250c68d5555\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d9a07744-8dee-4949-bc9e-4eb0be8ea30b\">▷ </span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-57118771-63b7-4c99-82c2-ec0e9b18bce8\"><a href=\"https://drive.google.com/drive/folders/1Hvsx5FqxiqWpnY9weaiKSodbhgfh9-93?usp&#x3D;drive_link\" class=\"se-link __se_link\" data-linktype=\"text\" data-linkdata='{\"id\": \"SE-57118771-63b7-4c99-82c2-ec0e9b18bce8\", \"link\": \"https://drive.google.com/drive/folders/1Hvsx5FqxiqWpnY9weaiKSodbhgfh9-93?usp&#x3D;drive_link\"}' target=\"_blank\"><b>[2026년 2월 달력]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-63268c7c-3b01-48aa-92ab-3bbcf83e71be\"> 다운로드</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7c54815e-594d-497d-9db4-8a02f2367d13\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-21bf9aa3-1b67-42b7-8acd-db124026b9ba\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-60ab5b17-a452-4a4b-810c-5ff1dd3afbfe\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6f9f2e16-4bd6-4a0a-96ef-a081149429c2\"><b>[가로]</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-cda35337-5d06-47ca-90f2-f2407f240f2b\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-060a66b4-7c97-4dfa-916e-764f1eea941d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-060a66b4-7c97-4dfa-916e-764f1eea941d\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMTgg/MDAxNzY5NzUzODIwOTU3.4HoLTZ0ZntynJJ6L1SpZDG372Z5fqC_1AWYNvx6iQzkg.XraVPD8gFKzGL-mAJJsuRF_JeNpOdGu9Phn8LWYg7Lcg.JPEG/CounterSide_Feb_2026_-_horizontal.jpg?type=w1678\", \"originalWidth\" : \"1920\", \"originalHeight\" : \"1080\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"322471\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMTgg/MDAxNzY5NzUzODIwOTU3.4HoLTZ0ZntynJJ6L1SpZDG372Z5fqC_1AWYNvx6iQzkg.XraVPD8gFKzGL-mAJJsuRF_JeNpOdGu9Phn8LWYg7Lcg.JPEG/CounterSide_Feb_2026_-_horizontal.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-060a66b4-7c97-4dfa-916e-764f1eea941d\", \"data\": {\"ctype\": \"image\", \"fileSize\": \"322471\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-c6cd6fc6-26c5-4d2c-8f30-cab2016a132f\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-09f1f42d-5c9e-430c-9fa1-8ffaba4b7aae\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8b868144-83fa-420f-9c67-85fdde259ff7\"><b>[세로]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3c9d380c-ed54-4b9e-a33a-5a32bc3c7fb9\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-2674c69d-8580-40ba-8bd2-327ef42462b7\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-c6cd6fc6-26c5-4d2c-8f30-cab2016a132f\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-cb84ec8c-9340-4264-b897-8055cedda176\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-cb84ec8c-9340-4264-b897-8055cedda176\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjk3/MDAxNzY5NzUzODIwOTc4.f8TQvJ7738rPpXI3j03KDgQMpRdXsMcWp4FJkWfv3l4g.5zLq2wkjWeVW47l4SErue5Es4bdYaf2QK7p16Cn9h9kg.JPEG/CounterSide_Feb_2026_-_Vertical.jpg?type=w1678\", \"originalWidth\" : \"1100\", \"originalHeight\" : \"2000\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"394887\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNjAxMzBfMjk3/MDAxNzY5NzUzODIwOTc4.f8TQvJ7738rPpXI3j03KDgQMpRdXsMcWp4FJkWfv3l4g.5zLq2wkjWeVW47l4SErue5Es4bdYaf2QK7p16Cn9h9kg.JPEG/CounterSide_Feb_2026_-_Vertical.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-cb84ec8c-9340-4264-b897-8055cedda176\", \"data\": {\"ctype\": \"image\", \"fileSize\": \"394887\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1d53a2d1-d940-432e-8bb4-58f97d363065\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6a7229d0-e7fe-4a4c-9581-a36e5f0a4889\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-56344e00-f99a-4df3-939e-609535d51a8c\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-1d53a2d1-d940-432e-8bb4-58f97d363065\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7243571",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7243571"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 463,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 7243431,
+      "postFeedId": 7273151,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 7243571
+    }
+  }
+}

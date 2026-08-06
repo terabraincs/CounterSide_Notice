@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3223645,
+  "folder": "[웹툰] ZL100 - 아빠! 나도 해볼래!",
+  "asset_folder": "[웹툰] ZL100 - 아빠! 나도 해볼래!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 아빠! 나도 해볼래!/index.html",
+  "title": "[웹툰] ZL100 - 아빠! 나도 해볼래!",
+  "author": "GM 이수연",
+  "created_at": "2023-12-06T14:00:32+09:00",
+  "updated_at": "2023-12-06T14:00:32+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3223645",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/6dOXpAm.jpg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 아빠! 나도 해볼래!/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%95%84%EB%B9%A0%21%20%EB%82%98%EB%8F%84%20%ED%95%B4%EB%B3%BC%EB%9E%98%21/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%95%84%EB%B9%A0%21%20%EB%82%98%EB%8F%84%20%ED%95%B4%EB%B3%BC%EB%9E%98%21/1.jpg",
+      "bytes": 2069459
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/u9CIRW9.png",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 아빠! 나도 해볼래!/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%95%84%EB%B9%A0%21%20%EB%82%98%EB%8F%84%20%ED%95%B4%EB%B3%BC%EB%9E%98%21/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%95%84%EB%B9%A0%21%20%EB%82%98%EB%8F%84%20%ED%95%B4%EB%B3%BC%EB%9E%98%21/2.png",
+      "bytes": 918619
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "1fe52b2b1eb9a378dd4a87c0dcff94a60b05fcdb149aceb2d28e233572668690"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371644,
+  "folder": "[일러스트] 목요일은 스위트 캐주얼 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 목요일은 스위트 캐주얼 스킨/index.html",
+  "title": "[일러스트] 목요일은 스위트 캐주얼 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T11:34:13",
+  "updated_at": "2024-01-02T11:34:13",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371644",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/9PFLFBB.jpg",
+      "asset_path": "assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+      "bytes": 344873,
+      "sha256": "dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "9d1d04fe4d1c1da01a69cb35a6e7ded13356d33dd4b7f904251ed48d9a90d90d",
+  "localized_body_sha256": "d349cdf70f045c242231b30a9062abd771d060769c6fad2dcdc4e8f3d7e170b9"
+}

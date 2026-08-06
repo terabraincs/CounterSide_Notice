@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371660,
+  "folder": "[일러스트] 2023 프레스티지 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2023 프레스티지 스킨/index.html",
+  "title": "[일러스트] 2023 프레스티지 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T11:39:26",
+  "updated_at": "2024-01-02T11:39:26",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371660",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/mVzC1mY.jpg",
+      "asset_path": "assets/30-illustration-profile/ae/ae70a3ee68390be9126ce27eee6e7fb4c1ebe5bcc1e3c22ccf530570788d1cfb.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/ae/ae70a3ee68390be9126ce27eee6e7fb4c1ebe5bcc1e3c22ccf530570788d1cfb.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/ae/ae70a3ee68390be9126ce27eee6e7fb4c1ebe5bcc1e3c22ccf530570788d1cfb.jpg",
+      "bytes": 345427,
+      "sha256": "ae70a3ee68390be9126ce27eee6e7fb4c1ebe5bcc1e3c22ccf530570788d1cfb",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/ranTcHI.jpg",
+      "asset_path": "assets/00-shared/ed/ed761e38a3106b51d8bf2489912443c9b66e30fd0b045daf1dcceebbc6eb34b3.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ed/ed761e38a3106b51d8bf2489912443c9b66e30fd0b045daf1dcceebbc6eb34b3.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ed/ed761e38a3106b51d8bf2489912443c9b66e30fd0b045daf1dcceebbc6eb34b3.jpg",
+      "bytes": 231981,
+      "sha256": "ed761e38a3106b51d8bf2489912443c9b66e30fd0b045daf1dcceebbc6eb34b3",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 3,
+      "source_url": "https://i.imgur.com/mSJFxag.jpg",
+      "asset_path": "assets/13-gm-note/95/956bc2bc1749344707145fc96200c4060c1f5759850cd4dfb0c1ac7ebc037dc4.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/95/956bc2bc1749344707145fc96200c4060c1f5759850cd4dfb0c1ac7ebc037dc4.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/95/956bc2bc1749344707145fc96200c4060c1f5759850cd4dfb0c1ac7ebc037dc4.jpg",
+      "bytes": 244516,
+      "sha256": "956bc2bc1749344707145fc96200c4060c1f5759850cd4dfb0c1ac7ebc037dc4",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 3,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f7ae2a2bef87b1a332dbdaca526320c1ce64471040559e2bf563e0cbe37129f4",
+  "localized_body_sha256": "57c80a53577e9f7301add975d76c62ba365fe306a93fa87f459170aead1c0fc9"
+}

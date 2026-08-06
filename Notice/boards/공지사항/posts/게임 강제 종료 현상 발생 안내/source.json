@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2966695,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2966695",
+      "title": "게임 강제 종료 현상 발생 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 1,
+      "nerf": 0,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20231025202222",
+      "updatedDate": "20231026103244",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-c8480a1f-9691-410f-b15b-8245d06e08e6\",\"layout\":\"default\",\"src\":\"https://www.counterside.com/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg\",\"domain\":\"https://www.counterside.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"13799a235b10a03183c8157d2416de84_1695264000_1312.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-2814df31-3875-4b66-8b92-34c9ef32ccf5\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-bb5ec09f-0e57-4ade-8ea5-05f1ec4a90bc\",\"nodes\":[{\"id\":\"SE-cb06da50-6770-4d2f-933c-3d8098b91055\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-acbd4a49-2d05-49bb-9964-118f071c98cb\",\"nodes\":[{\"id\":\"SE-5073b457-cb06-40ce-8b53-a8a0e01f8b59\",\"value\":\"카운터사이드 운영팀 입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-de0913a3-cc41-4fdf-94b0-392f94e82e59\",\"nodes\":[{\"id\":\"SE-c313075d-3a36-4ca3-ac60-d80f5bf959b0\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-4833cd7f-9524-4b27-b528-ccb63d8126ea\",\"nodes\":[{\"id\":\"SE-a8873412-58f9-4923-99ee-3c62989195f1\",\"value\":\"현재 일부 환경에서 간헐적으로 게임 플레이 도중 게임이 강제 종료되고 있는 현상이 확인되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-0f56a791-24b4-430f-9ddc-5f436b128f5c\",\"nodes\":[{\"id\":\"SE-ee1684a7-80a9-4a5c-9f4e-c80839c20022\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-9367fbe0-6441-4c6a-8a96-5a8393cb99aa\",\"nodes\":[{\"id\":\"SE-3d01bf50-7791-4fe0-af42-37a2355efbda\",\"value\":\"해당 현상의 원인 파악을 진행 중이니 조금만 기다려 주시길 바라며, 조치가 완료되는 즉시 본 공지를 통해 안내해 드리겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-7020c57d-71c8-421c-b7e3-3463952148d8\",\"nodes\":[{\"id\":\"SE-17412eb2-6da7-4d70-8706-7efa4f251b6e\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-9e6aff31-08f3-4345-b8f8-aacf077836d4\",\"nodes\":[{\"id\":\"SE-e454e97e-9a46-4d3d-b701-b6fcae063cb3\",\"value\":\"이용에 불편함을 드려 대단히 죄송합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-ce949299-99e5-4754-a134-c5956dd550c7\",\"nodes\":[{\"id\":\"SE-69461de0-35a5-4807-9d0a-b569f221de05\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-0c0c3d54-6833-482a-b0ed-97c33f5385d7\",\"nodes\":[{\"id\":\"SE-a2115e0c-9910-4d7e-ba71-6c0ace322479\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2966695",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2966695"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 1,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 205,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2966695
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2966695,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2966695",
+        "title": "게임 강제 종료 현상 발생 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 1,
+        "nerf": 0,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20231025202222",
+        "updatedDate": "20231026103244",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c8480a1f-9691-410f-b15b-8245d06e08e6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-c8480a1f-9691-410f-b15b-8245d06e08e6\", \"src\" : \"https://www.counterside.com/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://www.counterside.com/datas/seditor/2023/09/13799a235b10a03183c8157d2416de84_1695264000_1312.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2814df31-3875-4b66-8b92-34c9ef32ccf5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-bb5ec09f-0e57-4ade-8ea5-05f1ec4a90bc\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-cb06da50-6770-4d2f-933c-3d8098b91055\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-acbd4a49-2d05-49bb-9964-118f071c98cb\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-5073b457-cb06-40ce-8b53-a8a0e01f8b59\">카운터사이드 운영팀 입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-de0913a3-cc41-4fdf-94b0-392f94e82e59\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-c313075d-3a36-4ca3-ac60-d80f5bf959b0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4833cd7f-9524-4b27-b528-ccb63d8126ea\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-a8873412-58f9-4923-99ee-3c62989195f1\">현재 일부 환경에서 간헐적으로 게임 플레이 도중 게임이 강제 종료되고 있는 현상이 확인되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-0f56a791-24b4-430f-9ddc-5f436b128f5c\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-ee1684a7-80a9-4a5c-9f4e-c80839c20022\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9367fbe0-6441-4c6a-8a96-5a8393cb99aa\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-3d01bf50-7791-4fe0-af42-37a2355efbda\">해당 현상의 원인 파악을 진행 중이니 조금만 기다려 주시길 바라며, 조치가 완료되는 즉시 본 공지를 통해 안내해 드리겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-7020c57d-71c8-421c-b7e3-3463952148d8\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-17412eb2-6da7-4d70-8706-7efa4f251b6e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9e6aff31-08f3-4345-b8f8-aacf077836d4\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-e454e97e-9a46-4d3d-b701-b6fcae063cb3\">이용에 불편함을 드려 대단히 죄송합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ce949299-99e5-4754-a134-c5956dd550c7\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-69461de0-35a5-4807-9d0a-b569f221de05\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-0c0c3d54-6833-482a-b0ed-97c33f5385d7\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-a2115e0c-9910-4d7e-ba71-6c0ace322479\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2966695",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2966695"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 1,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 205,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2934679,
+      "postFeedId": 2972356,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2966695
+    }
+  }
+}

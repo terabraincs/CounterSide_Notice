@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675054,
+  "folder": "[일러스트] 피오네 로웰 - 은밀한 휴가",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 피오네 로웰 - 은밀한 휴가/index.html",
+  "title": "[일러스트] 피오네 로웰 - 은밀한 휴가",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T12:31:15",
+  "updated_at": "2023-03-10T12:31:15",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675054",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjk3/MDAxNjc4MzY5MTA5MDUx.sQBWnK5vwVPv7F2fHfPvyBaDWJ5yD4YweNV9zCIrc-Eg.s8oP60iFuVlElWpHURWtv0A9YlgFX9O-LTP84IolYB4g.PNG/%ED%94%BC%EC%98%A4%EB%84%A4_%EB%A1%9C%EC%9B%B0%EC%83%81%EC%84%A4%EC%8A%A4%ED%82%A8.png",
+      "asset_path": "assets/30-illustration-profile/75/75f17c2e9396ee2656452ce1bcb9bf15d57ec2c503ceecfe191c504af7ba5f35.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/75/75f17c2e9396ee2656452ce1bcb9bf15d57ec2c503ceecfe191c504af7ba5f35.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/75/75f17c2e9396ee2656452ce1bcb9bf15d57ec2c503ceecfe191c504af7ba5f35.png",
+      "bytes": 3434623,
+      "sha256": "75f17c2e9396ee2656452ce1bcb9bf15d57ec2c503ceecfe191c504af7ba5f35",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "1b92006591a93c226c2c5f6aa5b217f6b9151643367eed951ecc621d5a0ad0d8",
+  "localized_body_sha256": "964b8683a09d1ce0138a0f84d21f0d0d8aa51e8726ba68ec07dd354559c3ed7d"
+}

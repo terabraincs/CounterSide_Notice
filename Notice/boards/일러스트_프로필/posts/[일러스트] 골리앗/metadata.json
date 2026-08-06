@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675381,
+  "folder": "[일러스트] 골리앗",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 골리앗/index.html",
+  "title": "[일러스트] 골리앗",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:17:38",
+  "updated_at": "2023-03-10T14:17:38",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675381",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjM1/MDAxNjc4MzY5ODcxNDc5.Tx_19fZtLOP4iGUd3rWmBvFU0xGf1otIxYPGenUgV7Yg.HFk3VRWUaQUrn4--En8prYXgZqSbUp-5-K-h8rtZXnMg.PNG/%EA%B3%A8%EB%A6%AC%EC%95%97.png",
+      "asset_path": "assets/30-illustration-profile/f8/f85434227c804e60e1d81f9d3097d2d4d27f9449421b6349a5b630fb9af5047a.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f8/f85434227c804e60e1d81f9d3097d2d4d27f9449421b6349a5b630fb9af5047a.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f8/f85434227c804e60e1d81f9d3097d2d4d27f9449421b6349a5b630fb9af5047a.png",
+      "bytes": 1857220,
+      "sha256": "f85434227c804e60e1d81f9d3097d2d4d27f9449421b6349a5b630fb9af5047a",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "ec1c8b96af19fde9a0078241bfde8223f241f914d81fc2a847f240d4a547fe35",
+  "localized_body_sha256": "017f82606d1f028342fb3174c91ad708f08d9fdc25bff7d3c679fca80bde1ab2"
+}

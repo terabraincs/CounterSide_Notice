@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 1913542,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-1913542",
+      "title": "CounterSide - SoundSide 스팀 출시",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 7,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg",
+      "attachCount": 3,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230504150041",
+      "updatedDate": "20230504150041",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-41cbac6f-31ee-4424-a636-453b705663a1\",\"layout\":\"default\",\"align\":\"left\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":404726,\"width\":840,\"widthPercentage\":0,\"height\":840,\"originalWidth\":1000,\"originalHeight\":1000,\"fileName\":\"앨범표지아트.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-3c189e0e-7425-4ba4-bb93-76728e3a5f52\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-9cb12824-917c-4fcd-bcce-ae1dbaf5b42f\",\"nodes\":[{\"id\":\"SE-33a8f116-7d4d-40e0-8d91-d5ab8699b4bb\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-72807d0f-90b2-4d36-b1b9-ba95257c08a5\",\"nodes\":[{\"id\":\"SE-817b6a9c-b6c0-4404-b93a-6ff65d4b6388\",\"value\":\" \",\"style\":{\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-83a4adb7-c29d-48b6-be11-6436d7844a91\",\"nodes\":[{\"id\":\"SE-55606352-c7aa-42c5-9b13-b7a724c38bfe\",\"value\":\"감미로운 명곡들이 가득 담긴 카운터사이드만의 OST [CounterSide - SoundSide]가 5월 4일 15시에 공개되었습니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1c1435ab-b4fa-439c-bc5a-742e68ee5999\",\"nodes\":[{\"id\":\"SE-b016e7e0-fa86-49d0-8db8-c4ccd1b377b7\",\"value\":\"지금 바로 스팀에서 만나보세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-18d24c0e-0b65-427f-acc0-ff60b88b1d71\",\"nodes\":[{\"id\":\"SE-7e4d185b-61a8-43fc-8833-5ea1785c0cfa\",\"value\":\"\",\"style\":{\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7aac3e53-25a7-4e1a-b590-bbc1c232e279\",\"nodes\":[{\"id\":\"SE-3adf2de6-b120-458c-a8d6-7a81b2ab2f24\",\"value\":\"▷\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-2adbe77e-f073-43fe-94e9-87ca9d9574ab\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-923a68bb-77cb-4d5d-8722-c494ae75dce5\",\"value\":\"[스팀에서 듣기]\",\"style\":{\"fontColor\":\"#1155CC\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://store.steampowered.com/app/2118160/CounterSide__SoundSide/\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-57d03c18-1904-46c5-974d-5b8590bb15b2\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-77f673ce-0d90-4d8d-8da1-315a2f1a62e1\",\"nodes\":[{\"id\":\"SE-4409183d-84a8-4d2c-9d25-6fcf3c238a92\",\"value\":\" \",\"style\":{\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2e8c1839-13bd-4e5c-b77c-66eb696a9651\",\"nodes\":[{\"id\":\"SE-3f61dab7-3ed3-443c-85eb-b47a62a0f31a\",\"value\":\"[트랙 리스트]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-92d4b836-af5e-4eb8-b9b5-497acfb1682c\",\"layout\":\"default\",\"align\":\"left\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTM5/MDAxNjgzMTcwNzI4NzIx.HTWv-2g8dC9wUvjWeZt89tOsq2Bf3G79XGFJDhR31Uwg.LTrysBqPO7pjQ-R3qUj4SzeoU81umO_Ii29lyPmjQIQg.JPEG/sound_side_vol_1.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzA1MDRfMTM5/MDAxNjgzMTcwNzI4NzIx.HTWv-2g8dC9wUvjWeZt89tOsq2Bf3G79XGFJDhR31Uwg.LTrysBqPO7pjQ-R3qUj4SzeoU81umO_Ii29lyPmjQIQg.JPEG/sound_side_vol_1.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":482796,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":1920,\"originalHeight\":1080,\"fileName\":\"sound_side_vol_1.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-e620369c-6269-4f9c-9478-0bc3d4a7dcd6\",\"layout\":\"default\",\"align\":\"left\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTcz/MDAxNjgzMTcwNzI4NzEw.z7tSDBKqYWfVsU9PZwVxdHuM3G4x-KP2DKHB91vyDfog.p8SVhQZSEhtS1YPTsjlPXm4BBbfIW3Dn-tSYpj_JjkMg.JPEG/sound_side_vol_2.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzA1MDRfMTcz/MDAxNjgzMTcwNzI4NzEw.z7tSDBKqYWfVsU9PZwVxdHuM3G4x-KP2DKHB91vyDfog.p8SVhQZSEhtS1YPTsjlPXm4BBbfIW3Dn-tSYpj_JjkMg.JPEG/sound_side_vol_2.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":489830,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":1920,\"originalHeight\":1080,\"fileName\":\"sound_side_vol_2.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-138ac12d-d6fd-4a62-9606-eb62cd65bc97\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-e4228754-bd57-42d7-a764-976dbd733e01\",\"nodes\":[{\"id\":\"SE-0c5a68f5-cdd7-4804-841c-ce36c04917e2\",\"value\":\"◈\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-ca9eafe1-8e34-4bcc-b5a9-c42e399f4fe2\",\"value\":\" 판매 가격\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e9c2fce8-68c1-4add-b5d4-1f23dba12d58\",\"nodes\":[{\"id\":\"SE-452541af-8a7d-4b35-8ab4-ce2e45c744b8\",\"value\":\"- 2,500원\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ef3c0e10-1cd8-47e0-b861-64972ac403d2\",\"nodes\":[{\"id\":\"SE-b48af744-ce00-43d2-844d-d30697a23bf1\",\"value\":\" \",\"style\":{\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-dd7e5194-a57c-4481-ac27-3c9ee7f87cdd\",\"nodes\":[{\"id\":\"SE-87941b96-0234-4499-a5d3-dd0e3b2712de\",\"value\":\"* 스팀 환율 정책에 따라 거주 지역별 판매 가격에 차이가 있을 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d8e72140-cbfd-4919-b435-640d2f7a2851\",\"nodes\":[{\"id\":\"SE-624d37fd-e0b8-4e23-8c4a-f6476e4b9772\",\"value\":\"* 스팀 상점 상황에 따라 국가별로 노출되는 시점에 차이가 있을 수있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"lineHeight\":1.3,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 4,
+      "commentCount": 4,
+      "replyCount": 0,
+      "exposeCount": 4
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1913542",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1913542"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 7,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1220,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 1913542
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 1913542,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-1913542",
+        "title": "CounterSide - SoundSide 스팀 출시",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 7,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg",
+        "attachCount": 3,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230504150041",
+        "updatedDate": "20230504150041",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-41cbac6f-31ee-4424-a636-453b705663a1\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-left\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-41cbac6f-31ee-4424-a636-453b705663a1\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg?type=w1678\", \"originalWidth\" : \"1000\", \"originalHeight\" : \"1000\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTMw/MDAxNjgzMTcwNjg0NjM5.TyxwOCjjJ97lKVE6CsJcHEoNEvKu39ENY9WTeW09gZUg.rF-B0cc0Wy_ClI0ASdNoUnd7NvKZyvhkecQNufFjiKAg.JPEG/%EC%95%A8%EB%B2%94%ED%91%9C%EC%A7%80%EC%95%84%ED%8A%B8.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3c189e0e-7425-4ba4-bb93-76728e3a5f52\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-9cb12824-917c-4fcd-bcce-ae1dbaf5b42f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-33a8f116-7d4d-40e0-8d91-d5ab8699b4bb\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-72807d0f-90b2-4d36-b1b9-ba95257c08a5\"><span style=\"\" class=\"se-fs-fs16 se-ff-system   \" id=\"SE-817b6a9c-b6c0-4404-b93a-6ff65d4b6388\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-83a4adb7-c29d-48b6-be11-6436d7844a91\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-55606352-c7aa-42c5-9b13-b7a724c38bfe\">감미로운 명곡들이 가득 담긴 카운터사이드만의 OST [CounterSide - SoundSide]가 5월 4일 15시에 공개되었습니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-1c1435ab-b4fa-439c-bc5a-742e68ee5999\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-b016e7e0-fa86-49d0-8db8-c4ccd1b377b7\">지금 바로 스팀에서 만나보세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-18d24c0e-0b65-427f-acc0-ff60b88b1d71\"><span style=\"\" class=\"se-fs-fs16 se-ff-system   \" id=\"SE-7e4d185b-61a8-43fc-8833-5ea1785c0cfa\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-7aac3e53-25a7-4e1a-b590-bbc1c232e279\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-   \" id=\"SE-3adf2de6-b120-458c-a8d6-7a81b2ab2f24\"><b>▷</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-2adbe77e-f073-43fe-94e9-87ca9d9574ab\"><b> </b></span><span style=\"color:#1155CC;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-923a68bb-77cb-4d5d-8722-c494ae75dce5\"><a href=\"https://store.steampowered.com/app/2118160/CounterSide__SoundSide/\" class=\"se-link\" target=\"_blank\"><b>[스팀에서 듣기]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-57d03c18-1904-46c5-974d-5b8590bb15b2\"><b> </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-77f673ce-0d90-4d8d-8da1-315a2f1a62e1\"><span style=\"\" class=\"se-fs-fs16 se-ff-system   \" id=\"SE-4409183d-84a8-4d2c-9d25-6fcf3c238a92\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-2e8c1839-13bd-4e5c-b77c-66eb696a9651\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-3f61dab7-3ed3-443c-85eb-b47a62a0f31a\"><b>[트랙 리스트]</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-92d4b836-af5e-4eb8-b9b5-497acfb1682c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-left\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-92d4b836-af5e-4eb8-b9b5-497acfb1682c\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTM5/MDAxNjgzMTcwNzI4NzIx.HTWv-2g8dC9wUvjWeZt89tOsq2Bf3G79XGFJDhR31Uwg.LTrysBqPO7pjQ-R3qUj4SzeoU81umO_Ii29lyPmjQIQg.JPEG/sound_side_vol_1.jpg?type=w1678\", \"originalWidth\" : \"1920\", \"originalHeight\" : \"1080\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTM5/MDAxNjgzMTcwNzI4NzIx.HTWv-2g8dC9wUvjWeZt89tOsq2Bf3G79XGFJDhR31Uwg.LTrysBqPO7pjQ-R3qUj4SzeoU81umO_Ii29lyPmjQIQg.JPEG/sound_side_vol_1.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-e620369c-6269-4f9c-9478-0bc3d4a7dcd6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-left\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-e620369c-6269-4f9c-9478-0bc3d4a7dcd6\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTcz/MDAxNjgzMTcwNzI4NzEw.z7tSDBKqYWfVsU9PZwVxdHuM3G4x-KP2DKHB91vyDfog.p8SVhQZSEhtS1YPTsjlPXm4BBbfIW3Dn-tSYpj_JjkMg.JPEG/sound_side_vol_2.jpg?type=w1678\", \"originalWidth\" : \"1920\", \"originalHeight\" : \"1080\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzA1MDRfMTcz/MDAxNjgzMTcwNzI4NzEw.z7tSDBKqYWfVsU9PZwVxdHuM3G4x-KP2DKHB91vyDfog.p8SVhQZSEhtS1YPTsjlPXm4BBbfIW3Dn-tSYpj_JjkMg.JPEG/sound_side_vol_2.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-138ac12d-d6fd-4a62-9606-eb62cd65bc97\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-e4228754-bd57-42d7-a764-976dbd733e01\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-   \" id=\"SE-0c5a68f5-cdd7-4804-841c-ce36c04917e2\"><b>◈</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-ca9eafe1-8e34-4bcc-b5a9-c42e399f4fe2\"><b> 판매 가격</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-e9c2fce8-68c1-4add-b5d4-1f23dba12d58\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-452541af-8a7d-4b35-8ab4-ce2e45c744b8\">- 2,500원</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-ef3c0e10-1cd8-47e0-b861-64972ac403d2\"><span style=\"\" class=\"se-fs-fs16 se-ff-system   \" id=\"SE-b48af744-ce00-43d2-844d-d30697a23bf1\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-dd7e5194-a57c-4481-ac27-3c9ee7f87cdd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-87941b96-0234-4499-a5d3-dd0e3b2712de\">* 스팀 환율 정책에 따라 거주 지역별 판매 가격에 차이가 있을 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"line-height:1.3;\" id=\"SE-d8e72140-cbfd-4919-b435-640d2f7a2851\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system   \" id=\"SE-624d37fd-e0b8-4e23-8c4a-f6476e4b9772\">* 스팀 상점 상황에 따라 국가별로 노출되는 시점에 차이가 있을 수있습니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 4,
+        "commentCount": 4,
+        "replyCount": 0,
+        "exposeCount": 4
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1913542",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1913542"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 7,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1220,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 1909717,
+      "postFeedId": 1933839,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 1913542
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 1580885,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-1580885",
+      "title": "공식 홈페이지 1:1 문의 오류 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 2,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230216144423",
+      "updatedDate": "20230216144423",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-492862b7-7fb7-4fdc-b9df-206474528d8b\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":166175,\"width\":840,\"widthPercentage\":0,\"height\":272,\"originalWidth\":1920,\"originalHeight\":622,\"fileName\":\"1920X622.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8b1e3773-2f51-431a-86ae-9fe15a438416\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-af20872c-4596-4615-b83f-57c53ab83d1a\",\"nodes\":[{\"id\":\"SE-e9e0b5ab-410d-4310-85eb-f91ff28caa14\",\"value\":\"안녕하세요, \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-e4385ca3-51ff-44ff-b42f-2e613a986c3d\",\"value\":\"카운터사이드 서비스팀 입니다.\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-10664b3c-2541-4ef4-b418-f52ed336c300\",\"nodes\":[{\"id\":\"SE-0fa59a82-51b9-4ea8-9dd8-2227d43873ed\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-20fd2f03-a62e-4230-9039-81fc18902e6b\",\"nodes\":[{\"id\":\"SE-03ef8735-6ac5-4b8c-be25-0c8d4105e0f3\",\"value\":\"현재 공식 홈페이지의 1:1 문의 기능이 정상적으로 작동하지 않는 것으로 확인되었습니다. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4fdc6a96-b758-492a-aec3-76aff4ea60e2\",\"nodes\":[{\"id\":\"SE-3433667c-f2c0-43a8-ad99-bfb28e7179c2\",\"value\":\"이에, 해당 기능에 대한 점검이 진행 중이며, 조속히 문제를 해결할 수 있도록 하겠습니다. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c8534431-2feb-468f-96ed-fa400bd0f5e6\",\"nodes\":[{\"id\":\"SE-1da232a6-8385-4a61-b2e2-7ae20e06fa13\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c399ed71-8ff7-4c25-9bc5-3c428d17e74d\",\"nodes\":[{\"id\":\"SE-aa1a64f4-2fa9-41c8-a034-f2a95c3534a5\",\"value\":\"만약 고객센터로 문의가 필요하신 경우, help_cs@studiobside.com 으로 메일을 보내시거나 게임 내 고객센터로 문의를 넣어주시기 바랍니다. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-950e10f8-136e-479a-98e2-214f63fba828\",\"nodes\":[{\"id\":\"SE-28fed399-17ec-4112-b8fa-0b98e79a3d8a\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-d573a277-4f83-49e4-af89-f6fe77e8e319\",\"nodes\":[{\"id\":\"SE-da7ec2e4-b944-4039-8591-1fd4918ad83d\",\"value\":\"◈ 게임 내 고객센터 이용 방법(모바일)\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9cbdca00-613e-43fd-882c-47772abbc5a3\",\"nodes\":[{\"id\":\"SE-417afb48-e7bb-4564-b65b-1762eed2c71d\",\"value\":\"1. 로비 화면 우측 상단 [게임 설정(톱니바퀴)] 선택\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1db9e8b2-201b-457d-a5d7-1f2e2a5145a7\",\"nodes\":[{\"id\":\"SE-4234ab0b-7faa-4eb7-8201-7fc1fab06047\",\"value\":\"2. 좌측 [계정 관리] 선택 > [고객 센터] 선택\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bcfaa05c-afb0-42fc-9b89-a9a660f904a5\",\"nodes\":[{\"id\":\"SE-41b551fa-32d9-4504-8565-be46f2a7ea63\",\"value\":\"3. [1:1 문의] 선택 후 내용을 작성하여 등록\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bac25197-d6e3-487e-9123-b57b8107d7e8\",\"nodes\":[{\"id\":\"SE-adca3073-a5ff-46de-b9ef-81d04cabddea\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-89315a0e-8231-4d55-92a7-9ce08624219e\",\"nodes\":[{\"id\":\"SE-dc75e257-5a70-469e-a01c-e3fddf60f30b\",\"value\":\"◈ 이메일 문의 접수 양식\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-88336681-fb18-454b-bb04-f72fa44906ce\",\"nodes\":[{\"id\":\"SE-51abb755-8bf5-4b0e-aa4e-db7a19ade516\",\"value\":\"- 게임 내 닉네임: \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-86c001d9-3385-47e4-87ff-dc494592e40f\",\"nodes\":[{\"id\":\"SE-e9634ae5-673e-4d22-8849-9426dabd3fbf\",\"value\":\"- 사용 중인 기기의 OS:  Android / IOS / 기타\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cae116a8-3400-41c2-b7fc-82bebda83d7c\",\"nodes\":[{\"id\":\"SE-de97b2f2-835d-443d-acf0-951d235e8f07\",\"value\":\"- 사용 중인 기기의 모델명:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-82531007-df4d-4ce4-9446-96a6153ecb1b\",\"nodes\":[{\"id\":\"SE-ec66432f-2a35-44a1-84c3-dcdf4114e09e\",\"value\":\"- 사업자 등록 번호:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e280e61b-2d93-4b0b-9040-760b259d81e8\",\"nodes\":[{\"id\":\"SE-aa2f4dfc-c5c7-4215-8039-ef8afa881c99\",\"value\":\"- 회원 코드 (결제 관련 문의인 경우): \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-de2d064c-17d0-4394-94ec-c85343a508ab\",\"nodes\":[{\"id\":\"SE-8bb6b3b7-61af-439c-931b-9b38cce365f4\",\"value\":\"- 결제 영수증 번호 (결제 관련 문의인 경우): \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c937bdd9-cb1d-46e1-b22e-494b1342646c\",\"nodes\":[{\"id\":\"SE-18334d5f-146e-487b-9d09-5ae3ddaffd7c\",\"value\":\"- 상세 내용 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-15f79621-3d01-4c6f-9716-f0c6ac28323f\",\"nodes\":[{\"id\":\"SE-e022ac39-e320-4282-83e4-a0eb178c0088\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-40ccbb1f-033f-4695-83ac-caa04bc2698e\",\"nodes\":[{\"id\":\"SE-ec6ea665-9f74-404c-9817-07b7a17d945a\",\"value\":\"※ 스팀 클라이언트로 카운터사이드를 이용하시는 경우, 모바일 카운터사이드 또는 위 이메일 주소로 문의를 접수해 주시길 부탁드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2b4c68a1-149d-4441-81a9-a4b1770d277c\",\"nodes\":[{\"id\":\"SE-afa2678b-c015-4a78-83a9-b06d8e8b7551\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-1bd1485b-b67e-43fe-8eb1-982fc9ba7e6e\",\"nodes\":[{\"id\":\"SE-d23ac4b5-0906-48b8-84e9-0375af98f662\",\"value\":\"이용에 불편을 드려 죄송합니다. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-306b2561-bca5-4bfc-9c3e-4732a79cec2e\",\"nodes\":[{\"id\":\"SE-61445c07-b5e1-40b9-ba9f-90149c91a766\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 22,
+      "commentCount": 20,
+      "replyCount": 2,
+      "exposeCount": 22
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1580885",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1580885"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 2,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1908,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 1580885
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 1580885,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-1580885",
+        "title": "공식 홈페이지 1:1 문의 오류 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 2,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230216144423",
+        "updatedDate": "20230216144423",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-492862b7-7fb7-4fdc-b9df-206474528d8b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-492862b7-7fb7-4fdc-b9df-206474528d8b\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg?type=w1678\", \"originalWidth\" : \"1920\", \"originalHeight\" : \"622\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTZfMjgx/MDAxNjc2NTI0MjU0NzEy.HRD6JwrbG8eoGQIMGNUpzcJYL_gUursqhNe2w7j7JtQg.2hQPPlMJA_5hd3Xpuz49Q_sM_2CRoX635QE0A6GR42wg.JPEG/1920X622.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8b1e3773-2f51-431a-86ae-9fe15a438416\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-af20872c-4596-4615-b83f-57c53ab83d1a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-e9e0b5ab-410d-4310-85eb-f91ff28caa14\">안녕하세요, </span><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-e4385ca3-51ff-44ff-b42f-2e613a986c3d\">카운터사이드 서비스팀 입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-10664b3c-2541-4ef4-b418-f52ed336c300\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-0fa59a82-51b9-4ea8-9dd8-2227d43873ed\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-20fd2f03-a62e-4230-9039-81fc18902e6b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-03ef8735-6ac5-4b8c-be25-0c8d4105e0f3\">현재 공식 홈페이지의 1:1 문의 기능이 정상적으로 작동하지 않는 것으로 확인되었습니다. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4fdc6a96-b758-492a-aec3-76aff4ea60e2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-3433667c-f2c0-43a8-ad99-bfb28e7179c2\">이에, 해당 기능에 대한 점검이 진행 중이며, 조속히 문제를 해결할 수 있도록 하겠습니다. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c8534431-2feb-468f-96ed-fa400bd0f5e6\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-1da232a6-8385-4a61-b2e2-7ae20e06fa13\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c399ed71-8ff7-4c25-9bc5-3c428d17e74d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-aa1a64f4-2fa9-41c8-a034-f2a95c3534a5\">만약 고객센터로 문의가 필요하신 경우, help_cs@studiobside.com 으로 메일을 보내시거나 게임 내 고객센터로 문의를 넣어주시기 바랍니다. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-950e10f8-136e-479a-98e2-214f63fba828\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-28fed399-17ec-4112-b8fa-0b98e79a3d8a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d573a277-4f83-49e4-af89-f6fe77e8e319\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-da7ec2e4-b944-4039-8591-1fd4918ad83d\"><b>◈ 게임 내 고객센터 이용 방법(모바일)</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9cbdca00-613e-43fd-882c-47772abbc5a3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-417afb48-e7bb-4564-b65b-1762eed2c71d\">1. 로비 화면 우측 상단 [게임 설정(톱니바퀴)] 선택</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1db9e8b2-201b-457d-a5d7-1f2e2a5145a7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-4234ab0b-7faa-4eb7-8201-7fc1fab06047\">2. 좌측 [계정 관리] 선택 &gt; [고객 센터] 선택</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bcfaa05c-afb0-42fc-9b89-a9a660f904a5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-41b551fa-32d9-4504-8565-be46f2a7ea63\">3. [1:1 문의] 선택 후 내용을 작성하여 등록</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-bac25197-d6e3-487e-9123-b57b8107d7e8\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-adca3073-a5ff-46de-b9ef-81d04cabddea\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-89315a0e-8231-4d55-92a7-9ce08624219e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-dc75e257-5a70-469e-a01c-e3fddf60f30b\"><b>◈ 이메일 문의 접수 양식</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-88336681-fb18-454b-bb04-f72fa44906ce\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-51abb755-8bf5-4b0e-aa4e-db7a19ade516\">- 게임 내 닉네임: </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-86c001d9-3385-47e4-87ff-dc494592e40f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-e9634ae5-673e-4d22-8849-9426dabd3fbf\">- 사용 중인 기기의 OS:  Android / IOS / 기타</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cae116a8-3400-41c2-b7fc-82bebda83d7c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-de97b2f2-835d-443d-acf0-951d235e8f07\">- 사용 중인 기기의 모델명:</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-82531007-df4d-4ce4-9446-96a6153ecb1b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-ec66432f-2a35-44a1-84c3-dcdf4114e09e\">- 사업자 등록 번호:</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e280e61b-2d93-4b0b-9040-760b259d81e8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-aa2f4dfc-c5c7-4215-8039-ef8afa881c99\">- 회원 코드 (결제 관련 문의인 경우): </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-de2d064c-17d0-4394-94ec-c85343a508ab\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-8bb6b3b7-61af-439c-931b-9b38cce365f4\">- 결제 영수증 번호 (결제 관련 문의인 경우): </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c937bdd9-cb1d-46e1-b22e-494b1342646c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-18334d5f-146e-487b-9d09-5ae3ddaffd7c\">- 상세 내용 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-15f79621-3d01-4c6f-9716-f0c6ac28323f\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-e022ac39-e320-4282-83e4-a0eb178c0088\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-40ccbb1f-033f-4695-83ac-caa04bc2698e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-ec6ea665-9f74-404c-9817-07b7a17d945a\">※ 스팀 클라이언트로 카운터사이드를 이용하시는 경우, 모바일 카운터사이드 또는 위 이메일 주소로 문의를 접수해 주시길 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-2b4c68a1-149d-4441-81a9-a4b1770d277c\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-afa2678b-c015-4a78-83a9-b06d8e8b7551\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1bd1485b-b67e-43fe-8eb1-982fc9ba7e6e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-d23ac4b5-0906-48b8-84e9-0375af98f662\">이용에 불편을 드려 죄송합니다. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-306b2561-bca5-4bfc-9c3e-4732a79cec2e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-61445c07-b5e1-40b9-ba9f-90149c91a766\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 22,
+        "commentCount": 20,
+        "replyCount": 2,
+        "exposeCount": 22
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1580885",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/1580885"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 2,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1908,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 1565970,
+      "postFeedId": 1677032,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 1580885
+    }
+  }
+}

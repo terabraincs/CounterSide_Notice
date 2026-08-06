@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1577643,
+  "folder": "[웹툰] 네모가 - 비밀 거래",
+  "asset_folder": "[웹툰] 네모가 - 비밀 거래",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 비밀 거래/index.html",
+  "title": "[웹툰] 네모가 - 비밀 거래",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T20:14:54+09:00",
+  "updated_at": "2023-02-15T20:14:54+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577643",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDcg/MDAxNjc2NDU5NjcyNjY0.UVw3GyMr2QisFDCXqBNb9XhkFDCfoiK1KWzdjDGsDnMg.bVajnp2tchBdeajcx8FxTkYpvv_0qdyYKqgM6BEZq-4g.PNG/12%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 비밀 거래/1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/1.png",
+      "bytes": 972112
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzUg/MDAxNjc2NDU5Njc1MDA1.yVLlqHJ4LufwJ9qKcV2WvJATvTdDztd21l2IDLcjiswg.oRskiEk3BRKPqgxbPTAgFEpo2HOp7pX9yWHiM1kIkBIg.PNG/12%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 비밀 거래/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/2.png",
+      "bytes": 209057
+    }
+  ],
+  "image_count": 2,
+  "localized_body_sha256": "dc23d18743911e4e507bc8868806d666eef7fc332c9fbc0eba0605fb29d6cba9"
+}

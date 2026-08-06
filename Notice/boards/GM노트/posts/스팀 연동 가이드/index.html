@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스팀 연동 가이드 - GM노트</title>
+  <link rel="stylesheet" href="../../../../assets/archive.css">
+</head>
+<body>
+  <header id="lnb" class="lounge-lnb">
+    <div class="lounge-lnb__cover">
+      <div class="lounge-lnb__inner">
+        <a class="lounge-identity" href="../../../../index.html" aria-label="카운터사이드 공지 백업 페이지 메인">
+          <img class="lounge-identity__icon" src="../../../../assets/lounge-icon.png" alt="">
+          <div class="lounge-identity__data">
+            <h1>카운터사이드 공지 백업 페이지</h1>
+          </div>
+        </a>
+        <a class="lounge-supporter-card" href="https://game.naver.com/lounge/COUNTERSIDE/board" target="_blank" rel="noopener noreferrer" aria-label="카운터사이드 공식 라운지 바로가기">
+          <div class="lounge-supporter-card__image-area">
+            <img class="lounge-supporter-card__image" src="../../../../assets/lounge-icon.png" alt="카운터사이드 공식 라운지">
+          </div>
+          <div class="lounge-supporter-card__info">
+            <p class="lounge-supporter-card__message">공식 라운지 바로가기</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+  <nav class="lounge-tabs" aria-label="라운지 메뉴">
+    <div class="lounge-tabs__inner">
+      <a href="../../../공지사항/index.html">공지사항</a><a href="../../../업데이트&amp;점검/index.html">업데이트&amp;점검</a><a href="../../../GM노트/index.html" class="is-active" aria-current="page">GM노트</a><a href="../../../사내 정책/index.html">사내 정책</a><a href="../../../고객센터/index.html">고객센터</a><a href="../../../이벤트 안내/index.html" class="is-group-start">이벤트 안내</a><a href="../../../이벤트 결과/index.html">이벤트 결과</a><a href="../../../가이드 웹툰/index.html" class="is-group-start">가이드 웹툰</a><a href="../../../공식 웹툰/index.html">공식 웹툰</a><a href="../../../공식 미디어 믹스/index.html">공식 미디어 믹스</a><a href="../../../일러스트_프로필/index.html">일러스트/프로필</a>
+    </div>
+  </nav>
+  <main class="page-shell">
+    <article class="post-card">
+      <header class="post-header">
+        <a class="post-category" href="../../index.html">GM노트<span class="post-category__arrow" aria-hidden="true">&gt;</span></a>
+        <h1>스팀 연동 가이드</h1>
+        <div class="post-meta"><span>GM 오르카</span><span>2023.02.09</span></div>
+      </header>
+      <section class="notice-content"><div class="se-viewer se-theme-default" lang="ko-KR">
+    <!-- SE_DOC_HEADER_START -->
+    <!--@CONTENTS_HEADER-->
+    <!-- SE_DOC_HEADER_END -->
+    <div class="se-main-container">
+                <div class="se-component se-image se-l-default" id="SE-764bca45-1b0f-483c-89e6-542e08eca2c5">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-764bca45-1b0f-483c-89e6-542e08eca2c5&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/5d/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg&quot;,&quot;originalWidth&quot;:&quot;1920&quot;,&quot;originalHeight&quot;:&quot;622&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/5d/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-e310c66e-afa3-489f-a59e-69e76468571c">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-4e9682e6-5fec-4427-9ab3-1afd97d0b993"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-985ccb8b-b5b4-4fc2-90fb-580e13a9c6cc">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-c50e6f94-22a2-43a8-b5ef-2317e57010bb"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-6ea5c0ce-9630-4ed3-bd4a-be5d20e5469f">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-ac72da18-bce9-403b-a145-44923261b1df"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-1f7bed26-1116-41fe-8b55-edca8e2ba9ea">카운터사이드 6.0 업데이트 이후 스팀을 통해 PC버전의 카운터사이드를 이용하실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-994e3d52-0f35-479d-a457-498fad9ec6a4"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-f0d4c781-f743-406b-8661-e978c1c828f0">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-497537a6-21f7-4df2-b3d1-9a3b50dbf2dc"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-57a11bb4-669a-495f-b81a-e5ce6fc6b526">기존의 PC버전과는 차이가 있는 만큼 많은 사장님께서 어떻게 스팀에서 카운터사이드를 이용할 수 있을지 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-3d48b72a-ed9d-426e-b135-80c3ddf5832e"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-388b0616-a1e2-40f2-955d-595d7e79fc9b">궁금하실 것 같아 스팀 연동 가이드를 안내해 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-cf89d83d-3cce-42e1-b312-3212ee32c520"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-d2b015cf-4fbd-44fb-b5e1-5bb72fded48d">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-24e5e90c-7975-43f6-ad02-87cbc0506ede"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-98194ca0-1402-40a4-ac33-93c6ac64bb2f">본 가이드를 참고하셔서 원하시는 방법으로 카운터사이드를 이용하실 수 있기를 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-4a7fb4e7-9b94-4071-9618-6a3ac5b022b8"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-d574aad0-7031-4330-b992-661f752616a0">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-0fb84011-6590-4f00-8a83-cf33aaba0600"><span style="color:#000000;" class="se-fs-fs24 se-ff-system  se-style-unset " id="SE-4d860275-fbc5-48fb-b12f-88bbeb527c74"><b>[스팀 연동 방법]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-c27678d7-a479-441e-b719-8b76d6b57a3b"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-5608b495-cdbe-4752-89eb-8039abbc823a">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-d36941d1-5422-46f6-8f0c-b6be56703bb1"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-4a91d06d-4e4f-4f51-872c-0f83ec35e9ff"><b>1. 모바일 기기와 스팀에서 [카운터사이드]를 실행해 주세요.</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-82bc1ff0-9028-47b4-aed2-4a91cdc98d0c"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-6089c60b-0cb7-404d-bc08-e82c7a468382">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-fc26c8a5-e415-431f-8587-8b16b5d856d9"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-35a7574a-f28a-498a-9767-3e4581c5a600"><b>2. 모바일 기기의 카운터사이드에서 [설정 &gt; 계정 관리]에 있는 [스팀 계정 연동]을 선택해 주세요</b></span><span style="color:#000000;" class="se-fs-fs19 se-ff-system se-weight-unset se-style-unset " id="SE-2dea5a54-0f2a-4f4e-b115-a3be2ec5d4fe">.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-5dcab088-e7f1-41d6-b7e0-6cd0bc7f9f83"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-54beff71-c04f-4d78-891d-921a486f5a7f">※ 스팀에서 연동을 진행하실 경우 [모바일 계정 연동]을 선택해 주세요.</span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-e70eb210-dfd2-4bd8-a5e8-594ed8fd7105">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-e70eb210-dfd2-4bd8-a5e8-594ed8fd7105&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/eb/ebea795fa0ed97b892786fba06788a8a855a87d6cd8e0b8fe88babc25d7b5408.png&quot;,&quot;originalWidth&quot;:&quot;1916&quot;,&quot;originalHeight&quot;:&quot;861&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/eb/ebea795fa0ed97b892786fba06788a8a855a87d6cd8e0b8fe88babc25d7b5408.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-b1ddb264-a92c-4c0f-a094-e33cb7416a89">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-e2eb24ea-071d-4085-bd18-053c35d7ff3e"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-5a72c2ad-5fbd-4a35-b679-70624eb8a201">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-979cc292-5ea6-4bf5-a24f-596bfd863683"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-6ecc3ecd-da42-472d-a67a-6298dc89146c"><b>3. 계정 연동 알림 창의 [확인]을 선택해 주세요.</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-3640bf9f-9703-48fb-a52f-2520bc65f4a2"><span style="color:#ff0010;" class="se-fs-fs15 se-ff-system  se-style-unset " id="SE-594d3a45-e275-4bd2-a964-ce258a27d345"><b>※ 스팀/모바일 계정 연동은 1회만 가능하며, 연동 이후 복구가 가능하지 않으니 유의해 주시기 바랍니다.</b></span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-98586311-d4bf-4f5f-b875-0312dfc92d6c">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-98586311-d4bf-4f5f-b875-0312dfc92d6c&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/48/48ad954c3fbe3013957f421f2b5509faedfefdb5e61262e795abe40d6462977c.png&quot;,&quot;originalWidth&quot;:&quot;1919&quot;,&quot;originalHeight&quot;:&quot;859&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/48/48ad954c3fbe3013957f421f2b5509faedfefdb5e61262e795abe40d6462977c.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-7aa2f93e-0e88-4998-95e4-9cda8c8ff786">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-94309785-a406-4e66-a2f0-0e40b7b25700"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-9ff8f492-01c0-4d2b-9d12-8cf09e0c5acb">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-a38600b5-7d1c-49f3-ad6f-ab5bdf1951ad"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-31acd621-a6a6-45d6-9f52-9d49fc858d59"><b>4. 사업자 등록 번호 입력 창에 연동할 계정의 [사업자 등록 번호]를 입력해 주세요.</b></span><span style="color:#000000;" class="se-fs-fs19 se-ff-system se-weight-unset se-style-unset " id="SE-e89dd410-61b8-43b4-bbc0-95ffb10de195"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-eca2738e-efaf-4599-9f49-6ceec2bb513d"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-fe4e05aa-38c3-4074-b2fe-b2c6b31401de">(예: 모바일 기기에서 연동하는 경우 스팀 계정의 사업자 등록 번호 입력)</span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-28629437-3da6-4845-99ed-b423d0f7af48">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-28629437-3da6-4845-99ed-b423d0f7af48&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/52/52592e80f1c505bfcebb049ce4d3837f4025294b98bbb8ad427c55af94b02c55.png&quot;,&quot;originalWidth&quot;:&quot;1918&quot;,&quot;originalHeight&quot;:&quot;862&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/52/52592e80f1c505bfcebb049ce4d3837f4025294b98bbb8ad427c55af94b02c55.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-75a2eb14-51a9-407f-8101-5a908a4fcd1d">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-969b73da-2531-424e-b16f-f11ecb5e3cf7"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-86457359-b14f-44a7-b715-f212bfea223e">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-4063306c-9fd2-4bfa-aa94-cc9f4515dde0"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-da8db441-c7b6-4a35-bea4-06f45df7bfd7"><b>5. 사업자 등록 번호를 입력하고 [확인]을 선택하면 계정간 연동 코드가 발행됩니다.</b></span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-04c0713c-5a5e-47df-a2fd-2cd9ba7ab6d1">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-04c0713c-5a5e-47df-a2fd-2cd9ba7ab6d1&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/34/34dc11e92062e719f1eeea1b356e5488c743385be4a9f34059e23242c465c37b.png&quot;,&quot;originalWidth&quot;:&quot;1907&quot;,&quot;originalHeight&quot;:&quot;861&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/34/34dc11e92062e719f1eeea1b356e5488c743385be4a9f34059e23242c465c37b.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-2fa8f68c-5c9e-441f-a455-cae8e3dad907">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-34e0bd44-2fb7-45b4-ab8f-7f656c3da232"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-aa0f19c5-3154-452b-9cf7-f836c1be32b4">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-7cf86528-dd19-4be0-8256-c4c66036051c"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-784dfac0-cd5f-42b0-8a87-9aafde8cb139"><b>6. 계정을 연동할 다른 계정에서 [연동 코드 입력]을 선택하신 뒤 발행된 연동 코드를 입력해 주세요.</b></span><span style="color:#000000;" class="se-fs-fs19 se-ff-system se-weight-unset se-style-unset " id="SE-a3c3dd26-5799-4f55-9467-be927c1a8ea1"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-5aee5268-6013-4280-b767-19f30dc464cd"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-ddf97cd0-a897-4240-b6d4-a605cfd0f8cf">(예: 모바일에서 위 과정을 진행하신 경우 스팀 계정에 연동 코드 입력)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-c4e4cb8e-6b60-425c-85ec-1bc28b592f60"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-85beac03-0a69-4601-8591-a47b2e8131d2">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-9f968bc3-844b-4d21-86f7-2bb5ab2ad862"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-d6c95caa-4e05-4d3a-abaa-eb4767203930">※ 정해진 시간 안에 연동하지 않는 경우 계정 연동이 중단됩니다.</span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-2028836e-4330-4b8f-8298-09ed7c1c9355">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-2028836e-4330-4b8f-8298-09ed7c1c9355&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/a1/a14e152a4c95411c7f7b5e6fa6cd2fc7902c16467ca3226b4e076f90fc2317cc.png&quot;,&quot;originalWidth&quot;:&quot;1603&quot;,&quot;originalHeight&quot;:&quot;897&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/a1/a14e152a4c95411c7f7b5e6fa6cd2fc7902c16467ca3226b4e076f90fc2317cc.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-image se-l-default" id="SE-fa5c7dff-31b3-44b3-8237-bc4d8818b146">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-fa5c7dff-31b3-44b3-8237-bc4d8818b146&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/ad/ad19067145939ff1ddd76e6b51f1c118d2ad114df73875497bcc2c55edd78388.png&quot;,&quot;originalWidth&quot;:&quot;1600&quot;,&quot;originalHeight&quot;:&quot;898&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/ad/ad19067145939ff1ddd76e6b51f1c118d2ad114df73875497bcc2c55edd78388.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-f553c291-c44a-4592-9423-937a01992450">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-43768915-a07c-46ad-a5f1-46c02a201976"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-a16ef595-18c8-4d47-aac1-f50342fccaa7"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-8ea1aace-2793-4da0-a222-56a1ad6f3d80"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-da74454d-661b-4dc7-87dd-541cd13103bc"><b>7. [연동 코드 입력] 후 보이는 스팀 계정과 모바일 계정 중 사용하실 계정을 선택해 주세요.</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-b70411f7-b856-4662-90ce-f024569e0eaf"><span style="color:#ff0010;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-0a19cd2b-299d-4300-bfb9-287e3ed0b922">※ 선택을 완료하면 선택되지 않은 계정은 복구가 가능하지 않습니다.</span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-da62b65c-2507-42ea-acbe-3045731953a9">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-da62b65c-2507-42ea-acbe-3045731953a9&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/59/593af4b2797fe8416e8aa8917c83511c9840d9867d7347d2f5302b5ecfbc63d7.png&quot;,&quot;originalWidth&quot;:&quot;1918&quot;,&quot;originalHeight&quot;:&quot;864&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/59/593af4b2797fe8416e8aa8917c83511c9840d9867d7347d2f5302b5ecfbc63d7.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-image se-l-default" id="SE-54ab908a-f775-44ce-8018-e5ebdf4ccff8">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-54ab908a-f775-44ce-8018-e5ebdf4ccff8&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/08/08f2faac3a2010ab2457261bacf31a7dae1d972dfb21fe36de0525decac59d88.png&quot;,&quot;originalWidth&quot;:&quot;1916&quot;,&quot;originalHeight&quot;:&quot;861&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/08/08f2faac3a2010ab2457261bacf31a7dae1d972dfb21fe36de0525decac59d88.png" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-cc23b591-c771-45e3-ad95-81387574f6f4">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-dbaee9f5-7c5c-47fd-bda2-d6f307203f8f"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-1b7a1117-ca3c-4248-93df-36fef18ce3f7">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-e22a4eeb-b4da-4487-9ac6-6d00e2414426"><span style="color:#000000;" class="se-fs-fs19 se-ff-system  se-style-unset " id="SE-8d7278ac-211b-4123-b3ae-b88b1284713c"><b>8. 계정 연동이 완료되면 두 기기의 [카운터사이드]가 모두 종료됩니다. 이후 다시 카운터사이드를 실행하셔서 게임을 이용해 주세요!</b></span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>                <div class="se-component se-image se-l-default" id="SE-32b11308-1e2c-4f58-a157-335ffb6e93e8">
+                    <div class="se-component-content se-component-content-fit">
+                        <div class="se-section se-section-image se-l-default se-section-align-">
+                                <div class="se-module se-module-image" style="">
+                                    <a href="#" class="se-module-image-link __se_image_link __se_link" style="" data-linktype="img" data-linkdata="{&quot;id&quot;:&quot;SE-32b11308-1e2c-4f58-a157-335ffb6e93e8&quot;,&quot;src&quot;:&quot;https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/95/9580cab623396c0e7fdce1f1121ead1c789b9ee13db0fe109278d54bca49059c.jpg&quot;,&quot;originalWidth&quot;:&quot;2400&quot;,&quot;originalHeight&quot;:&quot;1080&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}">
+                                        <img src="https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/95/9580cab623396c0e7fdce1f1121ead1c789b9ee13db0fe109278d54bca49059c.jpg" alt="" class="se-image-resource">
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="se-component se-text se-l-default" id="SE-b984b6ea-32ec-4035-a1a0-0062b2aec73c">
+                    <div class="se-component-content">
+                        <div class="se-section se-section-text se-l-default">
+                            <div class="se-module se-module-text">
+                                    <!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-ec90f606-ac5e-4e23-ba6f-6b93f01ecd0e"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-4481e764-6ad4-44f9-80b7-a511ecb161d3">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-6fa2bd76-50eb-4972-a6f1-8308ee2de2ef"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-d71900dd-83b4-4bd3-a7e3-909566792848">안내해 드린 내용이 사장님께 도움이 되기를 바라요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="" id="SE-5a7301eb-84c6-40fc-84c5-672eec0559f7"><span style="" class="se-fs- se-ff- se-weight-unset  " id="SE-b190c7de-bbf6-429d-a3bd-000f017a3768">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class="se-text-paragraph se-text-paragraph-align- " style="line-height:1.38;" id="SE-fb92a364-ec68-4cbf-abd9-886f015a182b"><span style="color:#000000;" class="se-fs-fs15 se-ff-system se-weight-unset se-style-unset " id="SE-755d3909-3f23-4feb-9631-354d218088d2">감사합니다.</span></p><!-- } SE-TEXT -->
+                            </div>
+                        </div>
+                    </div>
+                </div>    </div>
+</div>
+</section>
+      <footer class="post-footer"><a href="https://game.naver.com/lounge/COUNTERSIDE/board/detail/1548442" target="_blank" rel="noopener noreferrer">네이버 라운지 원문 열기</a></footer>
+    </article>
+  </main>
+</body>
+</html>

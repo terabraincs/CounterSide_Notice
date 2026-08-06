@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 5154282,
+  "folder": "[일러스트] 2024 용사 파티 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2024 용사 파티 스킨/index.html",
+  "title": "[일러스트] 2024 용사 파티 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-11-22T16:00:44",
+  "updated_at": "2024-11-22T16:00:44",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5154282",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDExMjJfNTgg/MDAxNzMyMjU0OTE4NDk2.T7tiGXx8RghLcfqVWfORtROg_yq1dYQtkm8u2sLIyokg.GoGzcpVbkkHdDWSnIN2M6xSGSib6YX2kuPME1DLccqgg.JPEG/re_%EB%AF%B8%EB%A6%AC%EB%84%A4_%ED%95%A0%EB%A1%9C%EC%9C%88_%EC%8A%A4%ED%83%A0%EB%94%A9.jpg",
+      "asset_path": "assets/30-illustration-profile/de/de45afb1d710c9c88ae7e667a40bf6878d1d58701dcc91f2176fc245860e6b5b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/de/de45afb1d710c9c88ae7e667a40bf6878d1d58701dcc91f2176fc245860e6b5b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/de/de45afb1d710c9c88ae7e667a40bf6878d1d58701dcc91f2176fc245860e6b5b.jpg",
+      "bytes": 960787,
+      "sha256": "de45afb1d710c9c88ae7e667a40bf6878d1d58701dcc91f2176fc245860e6b5b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDExMjJfMTU1/MDAxNzMyMjU0OTMxOTk3._zQ6peKbiEWqw7vzOuID2mMh4aPHI46o_AHHvoSVSucg.4u0SuPkkKtD1xqrqAb9hjEu8zEh7TKQHpXiE1z21a7gg.PNG/%EC%A7%84%EB%B3%B4%EB%9D%BC_%EC%88%98%EC%A0%95.png",
+      "asset_path": "assets/30-illustration-profile/c4/c41d518b3fa0ad3eaa241549e9099b4e836df5a233435fc5bf230277ed9455ad.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c4/c41d518b3fa0ad3eaa241549e9099b4e836df5a233435fc5bf230277ed9455ad.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c4/c41d518b3fa0ad3eaa241549e9099b4e836df5a233435fc5bf230277ed9455ad.png",
+      "bytes": 8363932,
+      "sha256": "c41d518b3fa0ad3eaa241549e9099b4e836df5a233435fc5bf230277ed9455ad",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "59a73535fbdd9dc1fe63a5a069c675334ecb5df3e13873c7eea3cb683ce19440",
+  "localized_body_sha256": "1b40814935083653a1a69389fe50893eefe1cd4f5933136e1b163f42d4b62bf7"
+}

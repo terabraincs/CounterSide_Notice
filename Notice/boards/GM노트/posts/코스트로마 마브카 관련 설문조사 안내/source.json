@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3741646,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3741646",
+      "title": "코스트로마 마브카 관련 설문조사 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 8,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/dlDtle4.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240314150032",
+      "updatedDate": "20240314150032",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HRXNMYZRH3JQK60SKDMF5VX8\",\"components\":[{\"id\":\"SE-fb647e16-59b1-4e25-987c-0b464d588a03\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-351846d8-4d13-4d31-a4a6-f50ffdf5df92\",\"nodes\":[{\"id\":\"SE-1a68e3e3-8471-475f-a745-d8a0dc6dd6a8\",\"src\":\"https://i.imgur.com/dlDtle4.png\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/dlDtle4.png\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":472,\"fileName\":\"dlDtle4.png\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-ca302add-d27a-43ce-a451-91b1484b3fd9\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.656,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-49aed54e-00d4-4b14-b348-0e496d0a6092\",\"nodes\":[{\"id\":\"SE-976c29fb-a4c4-4e96-940d-eccfda9227e7\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6b8ae87d-3e7b-45a7-8125-8a2bd5bc8432\",\"nodes\":[{\"id\":\"SE-63530b3d-4693-4f4d-8092-f9ec8ab1ba58\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c9da9614-e31e-458f-801c-c57115f17034\",\"nodes\":[{\"id\":\"SE-f794b7dd-a369-4cbd-8378-7f8ed100dcd3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b93aa809-0332-4864-a028-f43860a939d0\",\"nodes\":[{\"id\":\"SE-e66b68ee-9b3e-49f8-8fbb-9ac12dae2318\",\"value\":\"3/13(수) 업데이트를 통해 신규 각성 사원, 코스트로마 마브카가 신규 출시되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-39cfb616-a927-4d26-8911-a6e58316256b\",\"nodes\":[{\"id\":\"SE-a5bcaa6e-606d-4068-a954-1bff01431d94\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5692fca6-f277-4d70-8e8f-c51584fca10e\",\"nodes\":[{\"id\":\"SE-36d77959-cfe1-43b3-9f86-82f1bc7dc703\",\"value\":\"마브카는 디펜더 타입의 사원을 빠르게 제압할 수 있는 스킬 구조를 가진 레인저 사원입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7da1f566-b76b-4600-ace5-8e3208214ed2\",\"nodes\":[{\"id\":\"SE-440999ef-3d23-4229-aba9-2385f1a4a122\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b9148ebd-4c91-46c7-8432-d1e7906da2d9\",\"nodes\":[{\"id\":\"SE-219f3577-8878-4ff7-a6d0-146156b1017a\",\"value\":\"운영팀에서는 이번 신규 출시된 마브카의 성능에 대해 사장님들의 소중한 의견을 여쭙고자 설문조사를 준비하게 되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-885343a0-2662-42a9-81f6-9e5c21e65d12\",\"nodes\":[{\"id\":\"SE-697f4914-9adb-4133-a821-0e07bb825b62\",\"value\":\"사장님들께서 주신 소중한 의견을 통해 보다 즐거운 게임 환경을 제공할 수 있도록 하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-41c604a8-b021-44a9-98a3-1aff77fc82ad\",\"nodes\":[{\"id\":\"SE-8a8bd105-ec40-4667-b6ef-a88c34f36b89\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-920c151c-154b-447f-b331-803ad2de5b4e\",\"nodes\":[{\"id\":\"SE-a8e41b7e-6dd0-4850-af20-1f648947f258\",\"value\":\"많은 관심과 참여 부탁드립니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-883563d6-33d8-4ed2-90b1-8cdf7b8419c6\",\"nodes\":[{\"id\":\"SE-919b6864-8c0d-4d71-bab0-a306f6f62ee5\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8a534791-7786-4e84-9a09-91a27d62f052\",\"nodes\":[{\"id\":\"SE-c9257732-2a15-480d-b8d4-5be1f71fa2db\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7eb8bf02-12f8-4168-9c4d-58b477d4b833\",\"nodes\":[{\"id\":\"SE-de358ce9-1f3f-4e95-8946-0eef3304a87f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-93bafec9-87dd-46ab-9b82-68c0a42d61ae\",\"nodes\":[{\"id\":\"SE-81a41481-f742-4242-ab86-57db7d13f54f\",\"value\":\"▶ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-a1d12f61-a6b0-4dbd-b183-26d9845784a3\",\"value\":\"[코스트로마 마브카 관련 설문조사]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://forms.gle/35q243p4exSC8Tzs9\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-2fae38c6-b051-400b-8703-20a4b256fae8\",\"value\":\" 바로가기\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5d3baa1a-e0f2-4ca2-ad99-6882a06b397f\",\"nodes\":[{\"id\":\"SE-406904dd-fea2-4416-826b-a797fa4daa56\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8b8ab773-f951-44f4-9072-91ffc9d03dc4\",\"nodes\":[{\"id\":\"SE-5367e19c-bd0a-4fd2-aaf9-08aec3b17d65\",\"value\":\"◈ 진행기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-551e3f35-a6b9-4421-9393-b2c372d00f72\",\"nodes\":[{\"id\":\"SE-4d0f1a0d-fc22-4092-a07d-6c7802fecf67\",\"value\":\"- 2024.3.14(목) 15:00 ~ 2024.3.21(목) 23:59\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-144600de-159f-4c13-8719-2a4d0d751d84\",\"nodes\":[{\"id\":\"SE-d7d87c52-29a1-46a7-b804-4da6431a4d0d\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2c166c8c-82f2-4f90-a6b0-c15585347038\",\"nodes\":[{\"id\":\"SE-06fb2684-9dca-467b-8aae-9a51fdbb53ff\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d15ff45-f2c0-49ff-a3cd-c4f4c453ce49\",\"nodes\":[{\"id\":\"SE-e2d73df0-98e1-4d4c-87e0-6fe65a8f994a\",\"value\":\"- 설문조사는 익명으로 진행됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-03ccb273-1c7a-4293-a5db-55d9d634814a\",\"nodes\":[{\"id\":\"SE-e0f54a1b-05c1-44ca-b46b-b39d2894a2b9\",\"value\":\"- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a91505f8-7709-4003-a53c-aef99ae02c1c\",\"nodes\":[{\"id\":\"SE-8c83efd3-9b03-4495-80ee-53e86a7c3344\",\"value\":\"- 설문조사는 사정에 따라 내용 및 일정이 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내 드리도록 하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-94c1abeb-5ec9-4c6b-8732-6e222d3bce96\",\"nodes\":[{\"id\":\"SE-6c8028c7-192b-4df1-984c-0221db221bae\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":1713,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 11,
+      "commentCount": 10,
+      "replyCount": 1,
+      "exposeCount": 11
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3741646",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3741646"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 8,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1132,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3741646
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3741646,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3741646",
+        "title": "코스트로마 마브카 관련 설문조사 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 8,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/dlDtle4.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240314150032",
+        "updatedDate": "20240314150032",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-fb647e16-59b1-4e25-987c-0b464d588a03\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.656;\" id=\"SE-351846d8-4d13-4d31-a4a6-f50ffdf5df92\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-1a68e3e3-8471-475f-a745-d8a0dc6dd6a8\", \"src\" : \"https://i.imgur.com/dlDtle4.png\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/dlDtle4.png\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-system  se-style-unset \" id=\"SE-ca302add-d27a-43ce-a451-91b1484b3fd9\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-49aed54e-00d4-4b14-b348-0e496d0a6092\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-976c29fb-a4c4-4e96-940d-eccfda9227e7\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6b8ae87d-3e7b-45a7-8125-8a2bd5bc8432\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-63530b3d-4693-4f4d-8092-f9ec8ab1ba58\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c9da9614-e31e-458f-801c-c57115f17034\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f794b7dd-a369-4cbd-8378-7f8ed100dcd3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b93aa809-0332-4864-a028-f43860a939d0\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-e66b68ee-9b3e-49f8-8fbb-9ac12dae2318\">3/13(수) 업데이트를 통해 신규 각성 사원, 코스트로마 마브카가 신규 출시되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-39cfb616-a927-4d26-8911-a6e58316256b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a5bcaa6e-606d-4068-a954-1bff01431d94\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5692fca6-f277-4d70-8e8f-c51584fca10e\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-36d77959-cfe1-43b3-9f86-82f1bc7dc703\">마브카는 디펜더 타입의 사원을 빠르게 제압할 수 있는 스킬 구조를 가진 레인저 사원입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7da1f566-b76b-4600-ace5-8e3208214ed2\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-440999ef-3d23-4229-aba9-2385f1a4a122\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b9148ebd-4c91-46c7-8432-d1e7906da2d9\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-219f3577-8878-4ff7-a6d0-146156b1017a\">운영팀에서는 이번 신규 출시된 마브카의 성능에 대해 사장님들의 소중한 의견을 여쭙고자 설문조사를 준비하게 되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-885343a0-2662-42a9-81f6-9e5c21e65d12\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-697f4914-9adb-4133-a821-0e07bb825b62\">사장님들께서 주신 소중한 의견을 통해 보다 즐거운 게임 환경을 제공할 수 있도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-41c604a8-b021-44a9-98a3-1aff77fc82ad\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8a8bd105-ec40-4667-b6ef-a88c34f36b89\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-920c151c-154b-447f-b331-803ad2de5b4e\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-a8e41b7e-6dd0-4850-af20-1f648947f258\">많은 관심과 참여 부탁드립니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-883563d6-33d8-4ed2-90b1-8cdf7b8419c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-919b6864-8c0d-4d71-bab0-a306f6f62ee5\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8a534791-7786-4e84-9a09-91a27d62f052\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-c9257732-2a15-480d-b8d4-5be1f71fa2db\">감사합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7eb8bf02-12f8-4168-9c4d-58b477d4b833\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-de358ce9-1f3f-4e95-8946-0eef3304a87f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-93bafec9-87dd-46ab-9b82-68c0a42d61ae\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-81a41481-f742-4242-ab86-57db7d13f54f\"><b>▶ </b></span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-a1d12f61-a6b0-4dbd-b183-26d9845784a3\"><a href=\"https://forms.gle/35q243p4exSC8Tzs9\" class=\"se-link\" target=\"_blank\"><b>[코스트로마 마브카 관련 설문조사]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-2fae38c6-b051-400b-8703-20a4b256fae8\"><b> 바로가기</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5d3baa1a-e0f2-4ca2-ad99-6882a06b397f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-406904dd-fea2-4416-826b-a797fa4daa56\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8b8ab773-f951-44f4-9072-91ffc9d03dc4\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-5367e19c-bd0a-4fd2-aaf9-08aec3b17d65\"><b>◈ 진행기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-551e3f35-a6b9-4421-9393-b2c372d00f72\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-4d0f1a0d-fc22-4092-a07d-6c7802fecf67\">- 2024.3.14(목) 15:00 ~ 2024.3.21(목) 23:59</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-144600de-159f-4c13-8719-2a4d0d751d84\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d7d87c52-29a1-46a7-b804-4da6431a4d0d\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2c166c8c-82f2-4f90-a6b0-c15585347038\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-06fb2684-9dca-467b-8aae-9a51fdbb53ff\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d15ff45-f2c0-49ff-a3cd-c4f4c453ce49\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-e2d73df0-98e1-4d4c-87e0-6fe65a8f994a\">- 설문조사는 익명으로 진행됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-03ccb273-1c7a-4293-a5db-55d9d634814a\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-e0f54a1b-05c1-44ca-b46b-b39d2894a2b9\">- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a91505f8-7709-4003-a53c-aef99ae02c1c\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-8c83efd3-9b03-4495-80ee-53e86a7c3344\">- 설문조사는 사정에 따라 내용 및 일정이 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내 드리도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-94c1abeb-5ec9-4c6b-8732-6e222d3bce96\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6c8028c7-192b-4df1-984c-0221db221bae\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 11,
+        "commentCount": 10,
+        "replyCount": 1,
+        "exposeCount": 11
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3741646",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3741646"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 8,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1132,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3736021,
+      "postFeedId": 3748016,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3741646
+    }
+  }
+}

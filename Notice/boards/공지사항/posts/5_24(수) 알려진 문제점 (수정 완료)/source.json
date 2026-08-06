@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2024357,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2024357",
+      "title": "5/24(수) 알려진 문제점 (수정 완료)",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 1,
+      "nerf": 1,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230524173404",
+      "updatedDate": "20230608160812",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-7c18bb09-a1fe-460d-a27b-073274bfbb98\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg?type=w1678\",\"internalResource\":false,\"represent\":false,\"path\":\"/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"%EA%B5%AD%EB%AC%B8_1200X630.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-028dda18-35a4-4ebb-93e5-630ededc086d\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-15aefab7-53f4-46b2-91c0-cdfecb874d0a\",\"nodes\":[{\"id\":\"SE-ebffe8a2-0463-410a-99dd-0cc1b14ee81d\",\"value\":\"안녕하세요 사장님,\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5d852458-87a9-493c-9a84-e8c60cdd87e5\",\"nodes\":[{\"id\":\"SE-8fc87328-c0b3-4d70-a38b-bb16079a22c6\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-400fbc68-10bd-418d-bec1-259202b4efa3\",\"nodes\":[{\"id\":\"SE-4deb593b-491c-45f9-8ce5-85b14bcf5375\",\"value\":\"​\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e1c0dec7-5cd8-45e9-bf86-c1d3f1e22951\",\"nodes\":[{\"id\":\"SE-701d93db-e394-4d30-9bf9-8c2d01c4b7fb\",\"value\":\"현재 확인된 알려진 문제점에 대하여 안내 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-30aa8d94-a2bd-44ce-8a02-7eda92f8f5c4\",\"nodes\":[{\"id\":\"SE-be54d829-4bec-43cb-815e-5b6a5a1c6134\",\"value\":\"아래 내용에 대한 신속한 해결을 위해 조속히 수정 작업을 진행하고 있으며,\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5ca1516f-2169-47dc-98e1-6c6d7a8ed724\",\"nodes\":[{\"id\":\"SE-e82b5017-3a42-44bf-a1ef-2182168f3db1\",\"value\":\"조치가 완료되면 해당 공지를 통하여 다시 안내를 드릴 수 있도록 하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-60365126-8958-4539-b738-20ae3db67984\",\"nodes\":[{\"id\":\"SE-62216a36-48ad-4184-934e-57a9985ae683\",\"value\":\"​\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e1e3fec3-3010-4f5e-a19e-51414b3c88ed\",\"nodes\":[{\"id\":\"SE-a365f560-50e6-44ec-be7e-3554f64396a6\",\"value\":\"게임 이용에 불편을 드려 대단히 죄송합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-25cfbaee-9262-4522-b6f5-e49ca8fc1f93\",\"nodes\":[{\"id\":\"SE-d80d8af9-58d0-437e-bb57-534547a8f5a9\",\"value\":\"​\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-43c9868f-5663-43f6-b93c-bba944ae538a\",\"nodes\":[{\"id\":\"SE-44b7cbed-1fa0-46c7-b177-10ad1db6d9e5\",\"value\":\"[최근 업데이트]\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ea8b1d7c-dbae-4520-b9ce-a8e8dc2ff2e0\",\"nodes\":[{\"id\":\"SE-ac558da4-58f0-42c5-947d-3140ad5cd7b6\",\"value\":\"- 5/24(수) 업데이트\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-693a43c5-0add-4688-9a9f-5b49484df6b4\",\"nodes\":[{\"id\":\"SE-60554c83-6f7c-4e7a-90ed-a917408f46cc\",\"value\":\"​\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c976a387-3d66-47b7-9f77-b721dd4197f7\",\"nodes\":[{\"id\":\"SE-9ab8e15b-cd19-4366-9ecc-a53d45b3fe94\",\"value\":\"[알려진 문제점]\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-807ad8ce-0d97-4ebd-92ce-b0ddb7a7a302\",\"nodes\":[{\"id\":\"SE-0da6efcb-924b-4e3f-a55d-ae5eeb4b59d6\",\"value\":\"- \",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-8553ed95-4ac9-4a71-9c5a-38039e4da80f\",\"value\":\"[스티커 - 유진과 샤오린] 트로피의 배치 이미지가 [스티커 - 코핀 컴퍼니] 트로피로 나오는 오류\",\"style\":{\"fontColor\":\"#333333\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d21ffb65-f4ba-4c25-b1ae-b90be9e2ac4f\",\"nodes\":[{\"id\":\"SE-82aaa3ef-fb30-4699-bc30-e441c09d4ae4\",\"value\":\"- 커스텀 픽업 대상 선택 화면에서 사원을 길게 터치하면 오류 발생 메시지가 출력되는 오류(5/24 18:55)\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0c71f8f7-071d-4be9-acca-cf5236ade67b\",\"nodes\":[{\"id\":\"SE-1ebc60c7-07e3-4506-b96a-6721e6fb2b38\",\"value\":\"- 신규 강화모듈을 사용하여 강화 진행 시 강화 미션이 진행되지 않는 오류\",\"style\":{\"fontColor\":\"#1d1c1d\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-b58b9ce9-7407-4095-a9af-fdf71dc136c6\",\"value\":\"(5/24 18:55)\",\"style\":{\"fontColor\":\"#1d1c1d\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"align\":\"left\",\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 3,
+      "commentCount": 1,
+      "replyCount": 2,
+      "exposeCount": 3
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2024357",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2024357"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 1,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 405,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2024357
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2024357,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2024357",
+        "title": "5/24(수) 알려진 문제점 (수정 완료)",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 1,
+        "nerf": 1,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230524173404",
+        "updatedDate": "20230608160812",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7c18bb09-a1fe-460d-a27b-073274bfbb98\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-7c18bb09-a1fe-460d-a27b-073274bfbb98\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzA0MjZfODgg/MDAxNjgyNDc5NDg0MDM1.43o_4rjfrL4RWYJjNfe5KCFvC4jDK6bXkrtUASVJLHUg.JLdlHoIXsw1xyPbe4fRVvueDTQVQ_eeSlR3IrstxSXcg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-028dda18-35a4-4ebb-93e5-630ededc086d\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-15aefab7-53f4-46b2-91c0-cdfecb874d0a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ebffe8a2-0463-410a-99dd-0cc1b14ee81d\">안녕하세요 사장님,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-5d852458-87a9-493c-9a84-e8c60cdd87e5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8fc87328-c0b3-4d70-a38b-bb16079a22c6\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-400fbc68-10bd-418d-bec1-259202b4efa3\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4deb593b-491c-45f9-8ce5-85b14bcf5375\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-e1c0dec7-5cd8-45e9-bf86-c1d3f1e22951\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-701d93db-e394-4d30-9bf9-8c2d01c4b7fb\">현재 확인된 알려진 문제점에 대하여 안내 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-30aa8d94-a2bd-44ce-8a02-7eda92f8f5c4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-be54d829-4bec-43cb-815e-5b6a5a1c6134\">아래 내용에 대한 신속한 해결을 위해 조속히 수정 작업을 진행하고 있으며,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-5ca1516f-2169-47dc-98e1-6c6d7a8ed724\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e82b5017-3a42-44bf-a1ef-2182168f3db1\">조치가 완료되면 해당 공지를 통하여 다시 안내를 드릴 수 있도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-60365126-8958-4539-b738-20ae3db67984\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-62216a36-48ad-4184-934e-57a9985ae683\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-e1e3fec3-3010-4f5e-a19e-51414b3c88ed\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a365f560-50e6-44ec-be7e-3554f64396a6\">게임 이용에 불편을 드려 대단히 죄송합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-25cfbaee-9262-4522-b6f5-e49ca8fc1f93\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d80d8af9-58d0-437e-bb57-534547a8f5a9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-43c9868f-5663-43f6-b93c-bba944ae538a\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-44b7cbed-1fa0-46c7-b177-10ad1db6d9e5\"><b>[최근 업데이트]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-ea8b1d7c-dbae-4520-b9ce-a8e8dc2ff2e0\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ac558da4-58f0-42c5-947d-3140ad5cd7b6\">- 5/24(수) 업데이트</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-693a43c5-0add-4688-9a9f-5b49484df6b4\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-60554c83-6f7c-4e7a-90ed-a917408f46cc\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-c976a387-3d66-47b7-9f77-b721dd4197f7\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9ab8e15b-cd19-4366-9ecc-a53d45b3fe94\"><b>[알려진 문제점]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-807ad8ce-0d97-4ebd-92ce-b0ddb7a7a302\"><span style=\"color:#333333;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0da6efcb-924b-4e3f-a55d-ae5eeb4b59d6\">- </span><span style=\"color:#333333;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-8553ed95-4ac9-4a71-9c5a-38039e4da80f\">[스티커 - 유진과 샤오린] 트로피의 배치 이미지가 [스티커 - 코핀 컴퍼니] 트로피로 나오는 오류</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"\" id=\"SE-d21ffb65-f4ba-4c25-b1ae-b90be9e2ac4f\"><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-82aaa3ef-fb30-4699-bc30-e441c09d4ae4\">- 커스텀 픽업 대상 선택 화면에서 사원을 길게 터치하면 오류 발생 메시지가 출력되는 오류(5/24 18:55)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-left \" style=\"\" id=\"SE-0c71f8f7-071d-4be9-acca-cf5236ade67b\"><span style=\"color:#1d1c1d;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-1ebc60c7-07e3-4506-b96a-6721e6fb2b38\">- 신규 강화모듈을 사용하여 강화 진행 시 강화 미션이 진행되지 않는 오류</span><span style=\"color:#1d1c1d;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b58b9ce9-7407-4095-a9af-fdf71dc136c6\">(5/24 18:55)</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 3,
+        "commentCount": 1,
+        "replyCount": 2,
+        "exposeCount": 3
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2024357",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2024357"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 1,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 405,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 1989870,
+      "postFeedId": 2033064,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2024357
+    }
+  }
+}

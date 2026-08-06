@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 5434103,
+  "folder": "[웹툰] ZL100 - 칠흑의 구원자",
+  "asset_folder": "[웹툰] ZL100 - 칠흑의 구원자",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 칠흑의 구원자/index.html",
+  "title": "[웹툰] ZL100 - 칠흑의 구원자",
+  "author": "GM 이수연",
+  "created_at": "2025-01-08T10:00:52+09:00",
+  "updated_at": "2025-01-08T10:00:52+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5434103",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/DeNjLjn.jpeg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 칠흑의 구원자/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/1.jpg",
+      "bytes": 181780
+    },
+    {
+      "number": 2,
+      "source_url": "https://i.imgur.com/vqtNPrO.jpeg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 칠흑의 구원자/2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/2.jpg",
+      "bytes": 2242097
+    },
+    {
+      "number": 3,
+      "source_url": "https://i.imgur.com/2vNd6Dj.png",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 칠흑의 구원자/3.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/3.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%B9%A0%ED%9D%91%EC%9D%98%20%EA%B5%AC%EC%9B%90%EC%9E%90/3.png",
+      "bytes": 1155839
+    }
+  ],
+  "image_count": 3,
+  "localized_body_sha256": "76cf21f02a43b58a132e1739780698121f061a3c1e0e0016ec96ec7bf42633f5"
+}

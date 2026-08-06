@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3863495,
+  "folder": "[일러스트] 소녀들의 일상 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 소녀들의 일상 스킨/index.html",
+  "title": "[일러스트] 소녀들의 일상 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-04-03T17:00:37",
+  "updated_at": "2024-04-03T17:00:37",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3863495",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDA0MDJfMTAx/MDAxNzEyMDQ4MDI1MTUz.K-_mAbJf2x8d4CVdfoK2aHWrgpuh2wEccMeTUKSG3BAg.P5edd4IofyHSf3FPxPztKmJucGUJIPo1E2voLvEy0rUg.JPEG/re_ZL100_afd_dorothy.jpg",
+      "asset_path": "assets/30-illustration-profile/f2/f2b03a703418e173832addbbcf7a82b3d569d188b0419423daa75661f1874334.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f2/f2b03a703418e173832addbbcf7a82b3d569d188b0419423daa75661f1874334.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/f2/f2b03a703418e173832addbbcf7a82b3d569d188b0419423daa75661f1874334.jpg",
+      "bytes": 148883,
+      "sha256": "f2b03a703418e173832addbbcf7a82b3d569d188b0419423daa75661f1874334",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDA0MDJfMjA0/MDAxNzEyMDQ4MDI1MTUw.t5AnKvO923zU9Bi9z1dzo-gGPl633BT5OLXrgK0RuGAg.y1BQRk3bPr5z9kgRJCc1AZZwv6-IX3T4GJnTz4kmw6Ug.JPEG/re_ZL100_afd_noel.jpg",
+      "asset_path": "assets/30-illustration-profile/c5/c550236a48d7d5818c0b4ce7b7018028ca0d12149ac0aad5e7affa39bc7c775a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c5/c550236a48d7d5818c0b4ce7b7018028ca0d12149ac0aad5e7affa39bc7c775a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/c5/c550236a48d7d5818c0b4ce7b7018028ca0d12149ac0aad5e7affa39bc7c775a.jpg",
+      "bytes": 168453,
+      "sha256": "c550236a48d7d5818c0b4ce7b7018028ca0d12149ac0aad5e7affa39bc7c775a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": ""
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "54d7fca1d9cbf4cde252de1c5e44489ca4f5f057c4ad928ab56d7013b1783164",
+  "localized_body_sha256": "5f980df391f2277319204dfc1ed54e10ce316c46f76862a3932d6a6b801a8b59"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_type": "external-comics-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 5894601,
+  "folder": "[웹툰] ZL100 - 수도원의 파수꾼",
+  "asset_folder": "[웹툰] ZL100 - 수도원의 파수꾼",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 수도원의 파수꾼/index.html",
+  "title": "[웹툰] ZL100 - 수도원의 파수꾼",
+  "author": "GM 이수연",
+  "created_at": "2025-04-16T10:00:49+09:00",
+  "updated_at": "2025-04-16T10:00:49+09:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5894601",
+  "content_text": "",
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://i.imgur.com/yysNUUT.jpeg",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 수도원의 파수꾼/1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/1.jpg",
+      "bytes": 181780
+    },
+    {
+      "number": 2,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MTVfMjEw/MDAxNzQ0NzA3MjEyNjg1.BeOjrnVJu49O6JIRCZM9UB3QSnfifQ_khdi3j4lepBMg.Xunx8KWIKigQy0v5k1NCBtJ42HKhTiHGYWdGsECB6Kcg.PNG/ZL100_cswebtoon38_re.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 수도원의 파수꾼/2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/2.png",
+      "bytes": 9386455
+    },
+    {
+      "number": 3,
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MTVfMTQ1/MDAxNzQ0NzA3MjEyNjI1.ILs7j67n-nx8WYG4ww1cqdTkwU8toeHLOU0bnftLackg.BlgfIhI1UcZ7qkJJK-AeSy2D7XGjSWhMZijc8m2Zk80g.PNG/ZL100_cswebtoon38-2_re.png?type=w1678",
+      "asset_path": "KOR/공식 웹툰/[웹툰] ZL100 - 수도원의 파수꾼/3.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/3.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20ZL100%20-%20%EC%88%98%EB%8F%84%EC%9B%90%EC%9D%98%20%ED%8C%8C%EC%88%98%EA%BE%BC/3.png",
+      "bytes": 1720233
+    }
+  ],
+  "image_count": 3,
+  "localized_body_sha256": "1e86b2e587e3b0257c44104b7961a065657618fb6fa8881b8ff392baa78eaf05"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4723026,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4723026",
+      "title": "건틀렛 랭크전 환경 설문조사 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 7,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/NL0QOyA.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240906180050",
+      "updatedDate": "20240906180050",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J737WEC2KZFT9WA4Q2WQDE78\",\"components\":[{\"id\":\"SE-26d26dfc-da08-4a3a-8f6c-752c00f25f69\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/NL0QOyA.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/NL0QOyA.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"NL0QOyA.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-600ba953-e181-483f-b1bb-9a6376834d79\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-92daeb64-10a0-4d8a-aa2b-48f6b406fff9\",\"nodes\":[{\"id\":\"SE-c12ab78b-07e5-48c0-9099-d9d92e602202\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-89f21bf2-117d-44d0-8922-6c168f7ab61d\",\"nodes\":[{\"id\":\"SE-3551072e-1830-461e-b51d-86a17bd0f767\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-080f62be-ef0d-4499-9a11-1577bf582633\",\"nodes\":[{\"id\":\"SE-71e44b07-a3bc-45ce-bd72-e369b0623738\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-acd90503-e894-43c6-8799-85fc3b584ca7\",\"nodes\":[{\"id\":\"SE-e08a2ddb-5bae-47da-8cd0-42dbcdc8a67b\",\"value\":\"8/14 업데이트를 통해 건틀렛 랭크전의 업 시스템이 개편되었는데요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9e207050-9432-4545-9044-90d0f7d19abe\",\"nodes\":[{\"id\":\"SE-9613a0ff-578b-4864-86cf-8193ee314709\",\"value\":\"사장님들과 함께 더 즐거운 건틀렛 환경을 만들어 가기 위해 업 시스템 개편 이후의 건틀렛 환경에 관한 사장님들의 의견을 듣고자 합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-74031463-7258-4291-89fb-087733acb572\",\"nodes\":[{\"id\":\"SE-0d3d20c8-322c-42e5-af1d-7888809496ec\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b5385e2b-fd23-48a0-b02d-ddd63d6f0ace\",\"nodes\":[{\"id\":\"SE-f62f3bfb-f05f-4acc-b250-a1b2ebe6c0bc\",\"value\":\"업 시스템 개편 이후 랭크전을 플레이하시면서 겪은 소중한 경험을 전해주신다면 이를 통해 보다 만족스러운 건틀렛 환경을 제공해 드릴 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8fe1f1e3-5099-4974-b312-83a958818648\",\"nodes\":[{\"id\":\"SE-fcce2a64-aabf-4324-984e-ab7206acd09a\",\"value\":\"많은 관심과 참여 부탁드립니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-31c46703-1280-4d96-9c32-520eb101cfa4\",\"nodes\":[{\"id\":\"SE-d3acd0f2-97b1-445d-b6a0-5d1a70f578c2\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-13b8e385-a3bd-4320-bb05-e6c1b96176be\",\"nodes\":[{\"id\":\"SE-332a7419-e5e7-49f7-b100-631e8a49cf33\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-40af5fa5-06df-4e6c-bfb1-db217589bb9a\",\"nodes\":[{\"id\":\"SE-3cd0548e-38bb-4e5c-a7b4-9dbbedcb90bd\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-51f7ac01-6fea-40df-9b3a-0b7461d8b118\",\"nodes\":[{\"id\":\"SE-478a14f4-239d-45b1-a571-4dc6d78c9900\",\"value\":\"▶ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-1763338a-53ae-4f81-b9eb-2790e55672e9\",\"value\":\"[건틀렛 환경 설문조사]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://forms.gle/8y2sC6G4ko2Fy3rt6\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-08828487-2220-476f-92b5-4fb3faa03d00\",\"value\":\" 바로가기\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5856d454-d6a9-4d13-a4f4-a40245482478\",\"nodes\":[{\"id\":\"SE-dcf1bc2a-120d-4a7c-8240-9ad368b42fd7\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bacb1c75-0c08-4ec1-a8da-48221c8386ba\",\"nodes\":[{\"id\":\"SE-a715b779-9112-41d3-a578-62eed2c6b360\",\"value\":\"◈ 참여 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3dc5f975-145a-4047-b5de-08929ff94a79\",\"nodes\":[{\"id\":\"SE-553f2b55-9978-4bd2-93e3-1dac37dc9762\",\"value\":\"- 10,000 이터니움\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7796263f-1762-4c64-a3bd-fd0319dd8210\",\"nodes\":[{\"id\":\"SE-fa451ff6-cb6b-4a7a-b065-e496032ab31b\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2361dabd-8e4a-47fd-8ab9-ce8eb6703332\",\"nodes\":[{\"id\":\"SE-d2134161-20a5-4c97-8e24-a5a97daca8af\",\"value\":\"◈ 진행기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-18510237-f660-4905-a13f-93c770e4d094\",\"nodes\":[{\"id\":\"SE-b4b38349-dbd3-42a5-bd93-065704ddb73d\",\"value\":\"- 2024.9.6(금) 18:00 ~ 2024.9.12(목) 23:59\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-51301fd3-b0c0-4f49-8853-a030bdb27f91\",\"nodes\":[{\"id\":\"SE-7514fd18-9be7-47e3-9cff-53c6337b9e81\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f4d7408f-a756-4deb-a797-4258b27b3b75\",\"nodes\":[{\"id\":\"SE-992431f5-82eb-484a-96cb-abbdf1bb1177\",\"value\":\"◈ 지급 일시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a15e450b-c7f1-4623-b280-2f041c1654d3\",\"nodes\":[{\"id\":\"SE-c49ecb61-df71-45b9-a774-546e38f0817b\",\"value\":\"- 2024.9.25(수)\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0da804cc-de66-45de-b282-cd2aefbb7346\",\"nodes\":[{\"id\":\"SE-4c66584a-c850-469c-8049-49d86aeaea7a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1e011a30-0abc-408a-b238-28468bccca8f\",\"nodes\":[{\"id\":\"SE-33767ea9-b29c-4347-b0e5-5ae4619a1b0a\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-58347c5b-06b5-4156-899b-81997dcf1e72\",\"nodes\":[{\"id\":\"SE-796c9ada-2921-49e7-a599-382f4caa8fe3\",\"value\":\"- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-73f1b303-3156-44ae-9328-42590ad76b14\",\"nodes\":[{\"id\":\"SE-6b440f32-a363-4ee6-8add-746747e66180\",\"value\":\"- 설문 제출 시 기재한 게임 내 사업자 등록 번호가 부정확한 경우 보상 지급이 가능하지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-84071aa9-807a-492a-aa98-665faa2126ae\",\"nodes\":[{\"id\":\"SE-b539a7a6-c870-4ccc-8866-5e843fa7c490\",\"value\":\"- 설문조사 내용 및 일정은 당사의 사정에 따라 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":408,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 4,
+      "commentCount": 4,
+      "replyCount": 0,
+      "exposeCount": 4
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4723026",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4723026"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 7,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 600,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4723026
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4723026,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4723026",
+        "title": "건틀렛 랭크전 환경 설문조사 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 7,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/NL0QOyA.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240906180050",
+        "updatedDate": "20240906180050",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-26d26dfc-da08-4a3a-8f6c-752c00f25f69\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-26d26dfc-da08-4a3a-8f6c-752c00f25f69\", \"src\" : \"https://i.imgur.com/NL0QOyA.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/NL0QOyA.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-600ba953-e181-483f-b1bb-9a6376834d79\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-92daeb64-10a0-4d8a-aa2b-48f6b406fff9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c12ab78b-07e5-48c0-9099-d9d92e602202\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-89f21bf2-117d-44d0-8922-6c168f7ab61d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3551072e-1830-461e-b51d-86a17bd0f767\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-080f62be-ef0d-4499-9a11-1577bf582633\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-71e44b07-a3bc-45ce-bd72-e369b0623738\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-acd90503-e894-43c6-8799-85fc3b584ca7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e08a2ddb-5bae-47da-8cd0-42dbcdc8a67b\">8/14 업데이트를 통해 건틀렛 랭크전의 업 시스템이 개편되었는데요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9e207050-9432-4545-9044-90d0f7d19abe\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9613a0ff-578b-4864-86cf-8193ee314709\">사장님들과 함께 더 즐거운 건틀렛 환경을 만들어 가기 위해 업 시스템 개편 이후의 건틀렛 환경에 관한 사장님들의 의견을 듣고자 합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-74031463-7258-4291-89fb-087733acb572\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0d3d20c8-322c-42e5-af1d-7888809496ec\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b5385e2b-fd23-48a0-b02d-ddd63d6f0ace\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f62f3bfb-f05f-4acc-b250-a1b2ebe6c0bc\">업 시스템 개편 이후 랭크전을 플레이하시면서 겪은 소중한 경험을 전해주신다면 이를 통해 보다 만족스러운 건틀렛 환경을 제공해 드릴 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8fe1f1e3-5099-4974-b312-83a958818648\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fcce2a64-aabf-4324-984e-ab7206acd09a\">많은 관심과 참여 부탁드립니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-31c46703-1280-4d96-9c32-520eb101cfa4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d3acd0f2-97b1-445d-b6a0-5d1a70f578c2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-13b8e385-a3bd-4320-bb05-e6c1b96176be\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-332a7419-e5e7-49f7-b100-631e8a49cf33\">감사합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-40af5fa5-06df-4e6c-bfb1-db217589bb9a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3cd0548e-38bb-4e5c-a7b4-9dbbedcb90bd\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-51f7ac01-6fea-40df-9b3a-0b7461d8b118\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-478a14f4-239d-45b1-a571-4dc6d78c9900\">▶ </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1763338a-53ae-4f81-b9eb-2790e55672e9\"><a href=\"https://forms.gle/8y2sC6G4ko2Fy3rt6\" class=\"se-link\" target=\"_blank\"><b>[건틀렛 환경 설문조사]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-08828487-2220-476f-92b5-4fb3faa03d00\"> 바로가기</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5856d454-d6a9-4d13-a4f4-a40245482478\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-dcf1bc2a-120d-4a7c-8240-9ad368b42fd7\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bacb1c75-0c08-4ec1-a8da-48221c8386ba\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a715b779-9112-41d3-a578-62eed2c6b360\"><b>◈ 참여 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3dc5f975-145a-4047-b5de-08929ff94a79\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-553f2b55-9978-4bd2-93e3-1dac37dc9762\">- 10,000 이터니움</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7796263f-1762-4c64-a3bd-fd0319dd8210\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-fa451ff6-cb6b-4a7a-b065-e496032ab31b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2361dabd-8e4a-47fd-8ab9-ce8eb6703332\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d2134161-20a5-4c97-8e24-a5a97daca8af\"><b>◈ 진행기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-18510237-f660-4905-a13f-93c770e4d094\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b4b38349-dbd3-42a5-bd93-065704ddb73d\">- 2024.9.6(금) 18:00 ~ 2024.9.12(목) 23:59</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-51301fd3-b0c0-4f49-8853-a030bdb27f91\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7514fd18-9be7-47e3-9cff-53c6337b9e81\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f4d7408f-a756-4deb-a797-4258b27b3b75\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-992431f5-82eb-484a-96cb-abbdf1bb1177\"><b>◈ 지급 일시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a15e450b-c7f1-4623-b280-2f041c1654d3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c49ecb61-df71-45b9-a774-546e38f0817b\">- 2024.9.25(수)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0da804cc-de66-45de-b282-cd2aefbb7346\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4c66584a-c850-469c-8049-49d86aeaea7a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1e011a30-0abc-408a-b238-28468bccca8f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-33767ea9-b29c-4347-b0e5-5ae4619a1b0a\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-58347c5b-06b5-4156-899b-81997dcf1e72\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-796c9ada-2921-49e7-a599-382f4caa8fe3\">- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-73f1b303-3156-44ae-9328-42590ad76b14\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6b440f32-a363-4ee6-8add-746747e66180\">- 설문 제출 시 기재한 게임 내 사업자 등록 번호가 부정확한 경우 보상 지급이 가능하지 않습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-84071aa9-807a-492a-aa98-665faa2126ae\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b539a7a6-c870-4ccc-8866-5e843fa7c490\">- 설문조사 내용 및 일정은 당사의 사정에 따라 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 4,
+        "commentCount": 4,
+        "replyCount": 0,
+        "exposeCount": 4
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4723026",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4723026"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 7,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 600,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4709090,
+      "postFeedId": 4737707,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4723026
+    }
+  }
+}
