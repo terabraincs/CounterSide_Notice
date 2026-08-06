@@ -1,4 +1,4 @@
-name: Deploy static notice archive
+name: Validate static notice archive
 
 on:
   push:
@@ -8,45 +8,27 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: validate-static-notice-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v6
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
+      - name: Set up Python
+        uses: actions/setup-python@v6
         with:
-          enablement: true
-      - name: Prepare Pages artifact
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p _site
-          cp Notice/.nojekyll _site/.nojekyll
-          cp -R Notice/assets _site/assets
-          find Notice -type f -name index.html -print0 |
-            while IFS= read -r -d '' source; do
-              destination="_site/${source#Notice/}"
-              mkdir -p "$(dirname "$destination")"
-              cp "$source" "$destination"
-            done
-      - name: Upload Notice
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: _site
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          timeout: 1200000
+          python-version: "3.13"
+      - name: Run tests
+        working-directory: crawler/notice_archiver
+        run: python -m unittest discover -s tests -v
+      - name: Validate notice archive
+        working-directory: crawler/notice_archiver
+        run: python prepare_github_pages.py --validate-only
+      - name: Validate official media pages
+        working-directory: crawler/notice_archiver
+        run: python build_media_pages.py --validate-only
