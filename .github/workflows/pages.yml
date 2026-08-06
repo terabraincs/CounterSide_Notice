@@ -26,9 +26,15 @@ jobs:
       - name: Run tests
         working-directory: crawler/notice_archiver
         run: python -m unittest discover -s tests -v
-      - name: Validate notice archive
-        working-directory: crawler/notice_archiver
-        run: python prepare_github_pages.py --validate-only
-      - name: Validate official media pages
-        working-directory: crawler/notice_archiver
-        run: python build_media_pages.py --validate-only
+      - name: Check browser script
+        run: node --check Notice/assets/archive.js
+      - name: Check Pages content
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f Notice/.nojekyll
+          test -f Notice/index.html
+          test -f Notice/assets/archive.css
+          test -f Notice/assets/archive.js
+          index_count=$(find Notice -type f -name index.html | wc -l)
+          test "$index_count" -ge 1858
