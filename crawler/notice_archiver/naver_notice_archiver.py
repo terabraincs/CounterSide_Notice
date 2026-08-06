@@ -1093,7 +1093,7 @@ def render_archive_home(
   {lounge_header}
   <main class="archive-home">
     {''.join(sections)}
-    <div class="archive-meta">수집 시각: {timestamp} · 게시판을 선택하면 전체 게시글을 볼 수 있습니다.</div>
+    <div class="archive-meta">수집 시각: {timestamp}</div>
   </main>
 </body>
 </html>
