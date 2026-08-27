@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -25,25 +26,89 @@ from naver_notice_archiver import (
     validate_archive,
 )
 from prepare_github_pages import (
+    DEFAULT_COMMON_BANNERS_PATH,
+    _asset_location,
+    _load_common_banner_pairs,
     _remove_orphan_managed_assets,
     externalize_archive_images,
     validate_split_archive,
 )
-from build_comics_pages import _asset_url, _numbered_images, merge_media_group
+from build_comics_pages import _asset_url, _numbered_images
 from build_media_pages import (
+    MEDIA_PAGE_BOARDS,
     _build_post as _build_media_post,
+    merge_media_group,
     parse_link_cards,
     restore_safe_youtube_embeds,
 )
 from crawl_media_assets import (
+    MEDIA_BOARDS,
     AssetStore,
+    _cleanup_media_assets_after_run,
     _completed_post,
     _remove_unreferenced_media_assets,
+    _separate_existing_post_assets,
     _unwrap_dthumb_source,
 )
 
 
 class HelperTests(unittest.TestCase):
+    def test_all_four_official_webtoon_banner_variants_are_selected(self) -> None:
+        pairs = _load_common_banner_pairs(DEFAULT_COMMON_BANNERS_PATH)
+        expected = {
+            (24, "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098"),
+            (24, "a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13"),
+            (24, "da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed"),
+            (24, "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357"),
+        }
+        self.assertTrue(expected.issubset(pairs))
+
+    def test_unified_media_crawler_and_builder_cover_all_four_boards(self) -> None:
+        expected = [23, 24, 26, 30]
+        self.assertEqual([board["board_id"] for board in MEDIA_BOARDS], expected)
+        self.assertEqual([board["board_id"] for board in MEDIA_PAGE_BOARDS], expected)
+
+    def test_only_explicitly_selected_images_are_common_board_headers(self) -> None:
+        digest = "a" * 64
+        other = "b" * 64
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "common_banners.json"
+            path.write_text(
+                json.dumps(
+                    {
+                        "schema_version": 1,
+                        "banners": [
+                            {"board_id": 11, "label": "테스트", "sha256": digest}
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            self.assertEqual(_load_common_banner_pairs(path), {(11, digest)})
+        self.assertIn(
+            "assets/00-shared/aa/",
+            _asset_location(
+                digest,
+                ".png",
+                board_id=11,
+                feed_id=101,
+                image_number=1,
+                common_board_header=True,
+            ),
+        )
+        self.assertIn(
+            "assets/11-notice/101-2/",
+            _asset_location(
+                other,
+                ".png",
+                board_id=11,
+                feed_id=101,
+                image_number=2,
+                common_board_header=False,
+            ),
+        )
+
     def test_media_board_name_with_slash_uses_single_safe_folder(self) -> None:
         metadata, _source_body, _body = _build_media_post(
             {
@@ -203,6 +268,69 @@ class HelperTests(unittest.TestCase):
             self.assertFalse(removed.exists())
             self.assertTrue(unrelated.is_file())
 
+    def test_partial_media_crawl_skips_orphan_cleanup(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            kept = root / "assets" / "26-official-media-mix" / "1-1" / "kept.png"
+            outside_partial_result = (
+                root / "assets" / "26-official-media-mix" / "2-1" / "existing.png"
+            )
+            for path in (kept, outside_partial_result):
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(path.name.encode("utf-8"))
+
+            removed_count, cleanup_performed = _cleanup_media_assets_after_run(
+                root,
+                {kept.resolve()},
+                max_posts_per_board=1,
+                crawl_complete=True,
+            )
+
+            self.assertEqual(removed_count, 0)
+            self.assertFalse(cleanup_performed)
+            self.assertTrue(kept.is_file())
+            self.assertTrue(outside_partial_result.is_file())
+
+    def test_incomplete_media_crawl_skips_orphan_cleanup(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            existing = (
+                root / "assets" / "30-illustration-profile" / "1-1" / "existing.png"
+            )
+            existing.parent.mkdir(parents=True, exist_ok=True)
+            existing.write_bytes(b"existing")
+
+            removed_count, cleanup_performed = _cleanup_media_assets_after_run(
+                root,
+                set(),
+                max_posts_per_board=None,
+                crawl_complete=False,
+            )
+
+            self.assertEqual(removed_count, 0)
+            self.assertFalse(cleanup_performed)
+            self.assertTrue(existing.is_file())
+
+    def test_complete_media_crawl_performs_orphan_cleanup(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            existing = (
+                root / "assets" / "30-illustration-profile" / "1-1" / "existing.png"
+            )
+            existing.parent.mkdir(parents=True, exist_ok=True)
+            existing.write_bytes(b"existing")
+
+            removed_count, cleanup_performed = _cleanup_media_assets_after_run(
+                root,
+                set(),
+                max_posts_per_board=None,
+                crawl_complete=True,
+            )
+
+            self.assertEqual(removed_count, 1)
+            self.assertTrue(cleanup_performed)
+            self.assertFalse(existing.exists())
+
     def test_notice_asset_cleanup_preserves_pending_media_folders(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             assets_dir = Path(temp_dir)
@@ -222,6 +350,23 @@ class HelperTests(unittest.TestCase):
             self.assertEqual(removed, 0)
             self.assertTrue(pending.is_file())
 
+    def test_notice_asset_cleanup_preserves_selected_media_common_banner(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            assets_dir = Path(temp_dir)
+            digest = "a" * 64
+            banner = assets_dir / "assets" / "00-shared" / digest[:2] / f"{digest}.jpg"
+            banner.parent.mkdir(parents=True)
+            banner.write_bytes(b"media-common-banner")
+
+            removed = _remove_orphan_managed_assets(
+                assets_dir,
+                set(),
+                {digest},
+            )
+
+            self.assertEqual(removed, 0)
+            self.assertTrue(banner.is_file())
+
     def test_dthumb_fallback_extracts_quoted_original_url(self) -> None:
         wrapped = (
             "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fexample.com%2F"
@@ -232,35 +377,102 @@ class HelperTests(unittest.TestCase):
             "https://example.com/%EA%B5%AD%EB%AC%B8.jpg",
         )
 
-    def test_media_asset_store_reuses_sha256_across_boards(self) -> None:
+    def test_media_asset_store_keeps_duplicate_references_separate(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
             store = AssetStore(root, "https://raw.example/assets")
-            first = store.save(b"same-image", ".png", "26-official-media-mix")
-            second = store.save(b"same-image", ".jpg", "30-illustration-profile")
+            first = store.save(
+                b"same-image", ".png", "30-illustration-profile", 1674864, 1
+            )
+            second = store.save(
+                b"same-image", ".png", "30-illustration-profile", 1674864, 2
+            )
 
             self.assertTrue(first["created"])
-            self.assertFalse(second["created"])
-            self.assertEqual(first["asset_path"], second["asset_path"])
+            self.assertTrue(second["created"])
+            self.assertNotEqual(first["asset_path"], second["asset_path"])
+            self.assertIn("/1674864-1/", first["asset_path"])
+            self.assertIn("/1674864-2/", second["asset_path"])
             self.assertTrue(
                 _completed_post(
                     {
-                        "board_id": 26,
+                        "feed_id": 1674864,
+                        "board_id": 30,
+                        "asset_folder": "30-illustration-profile",
                         "images": [
                             {
                                 "number": 1,
                                 "asset_path": first["asset_path"],
                                 "sha256": first["sha256"],
-                            }
+                            },
+                            {
+                                "number": 2,
+                                "asset_path": second["asset_path"],
+                                "sha256": second["sha256"],
+                            },
                         ],
                         "representative_image_url": "",
                         "representative_image": None,
                         "failures": [],
                     },
                     root,
-                    26,
+                    30,
                 )
             )
+
+    def test_media_asset_store_shares_only_selected_first_image_banner(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            body = b"selected-webtoon-banner"
+            digest = hashlib.sha256(body).hexdigest()
+            store = AssetStore(
+                root,
+                "https://raw.example/assets",
+                {(24, digest)},
+            )
+            first = store.save(
+                body, ".jpg", "24-official-webtoon", 100, 1, 24
+            )
+            second = store.save(
+                body, ".jpg", "24-official-webtoon", 200, 1, 24
+            )
+            non_header = store.save(
+                body, ".jpg", "24-official-webtoon", 200, 2, 24
+            )
+
+            self.assertEqual(first["asset_path"], second["asset_path"])
+            self.assertEqual(first["storage_class"], "common-board-header")
+            self.assertFalse(second["created"])
+            self.assertEqual(non_header["storage_class"], "post-copy")
+            self.assertNotEqual(first["asset_path"], non_header["asset_path"])
+
+    def test_existing_media_hash_asset_is_copied_per_image_reference(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            digest = "a" * 64
+            legacy = root / "assets" / "30-illustration-profile" / "aa" / f"{digest}.png"
+            legacy.parent.mkdir(parents=True)
+            legacy.write_bytes(b"legacy")
+            actual_digest = hashlib.sha256(b"legacy").hexdigest()
+            renamed = legacy.with_name(f"{actual_digest}.png")
+            legacy.rename(renamed)
+            post = {
+                "feed_id": 123,
+                "board_id": 30,
+                "asset_folder": "30-illustration-profile",
+                "images": [
+                    {"number": 1, "asset_path": renamed.relative_to(root).as_posix(), "sha256": actual_digest},
+                    {"number": 2, "asset_path": renamed.relative_to(root).as_posix(), "sha256": actual_digest},
+                ],
+            }
+
+            self.assertTrue(
+                _separate_existing_post_assets(post, root, "https://raw.example/assets")
+            )
+            self.assertNotEqual(post["images"][0]["asset_path"], post["images"][1]["asset_path"])
+            self.assertIn("/123-1/", post["images"][0]["asset_path"])
+            self.assertIn("/123-2/", post["images"][1]["asset_path"])
+            self.assertTrue(_completed_post(post, root, 30))
 
     def test_comic_asset_url_encodes_korean_spaces_and_percent(self) -> None:
         url = _asset_url(
@@ -445,6 +657,42 @@ class MultiBoardFakeClient(FakeClient):
                 "feed": {
                     "feedId": feed_id,
                     "title": f"{name} 테스트",
+                    "createdDate": "20260801120000",
+                    "updatedDate": "20260801121000",
+                    "contents": (
+                        f'<div class="se-viewer"><p>{name} 본문</p>'
+                        f'<img src="https://nng-phinf.pstatic.net/a/{feed_id}.png?type=w1678">'
+                        "</div>"
+                    ),
+                },
+                "user": {"nickname": "GM"},
+                "board": {"boardId": board_id, "boardName": name},
+                "comment": {"totalCount": 0},
+                "readCount": 1,
+            }
+        }
+
+
+class RepeatedHeaderMultiBoardFakeClient(MultiBoardFakeClient):
+    def fetch_board_posts(self, board_id, max_posts=None):
+        posts, _total = super().fetch_board_posts(board_id, max_posts)
+        if board_id != 11:
+            return posts, 1
+        repeated = json.loads(json.dumps(posts[0]))
+        repeated["feed"]["feedId"] = 2011
+        repeated["feed"]["title"] = "공지사항 반복 머리 이미지 테스트"
+        return [posts[0], repeated], 2
+
+    def fetch_detail(self, feed_id):
+        self.detail_calls += 1
+        board_id = feed_id % 1000
+        name = self.boards[board_id]
+        title = name + (" 반복 머리 이미지 테스트" if feed_id >= 2000 else " 테스트")
+        return {
+            "content": {
+                "feed": {
+                    "feedId": feed_id,
+                    "title": title,
                     "createdDate": "20260801120000",
                     "updatedDate": "20260801121000",
                     "contents": (
@@ -680,7 +928,7 @@ class ArchiveTests(unittest.TestCase):
             self.assertTrue(resumed["validation"]["ok"])
             self.assertEqual(resume_client.detail_calls, 0)
 
-    def test_github_pages_split_uses_board_shards_and_external_urls(self) -> None:
+    def test_github_pages_split_keeps_cross_board_duplicates_separate(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
             archive = root / "CounterSide_Notice" / "Notice"
@@ -695,9 +943,12 @@ class ArchiveTests(unittest.TestCase):
             self.assertTrue(result["validation"]["ok"])
             self.assertFalse((archive / "assets" / "images").exists())
             manifest = json.loads((assets / "manifest.json").read_text(encoding="utf-8"))
-            self.assertEqual(manifest["unique_image_count"], 1)
+            self.assertEqual(manifest["unique_image_count"], 7)
+            self.assertEqual(manifest["common_asset_count"], 0)
+            self.assertEqual(manifest["post_asset_count"], 7)
             asset = manifest["images"][0]
-            self.assertIn("assets/00-shared/", asset["asset_path"])
+            self.assertEqual(asset["storage_class"], "post-copy")
+            self.assertNotIn("assets/00-shared/", asset["asset_path"])
             self.assertTrue((assets / asset["asset_path"]).is_file())
             metadata_path = next(archive.glob("boards/*/posts/*/metadata.json"))
             metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
@@ -712,7 +963,83 @@ class ArchiveTests(unittest.TestCase):
             self.assertTrue(validation["ok"])
             self.assertEqual(validation["checked_posts"], 7)
             self.assertEqual(validation["checked_images"], 7)
-            self.assertEqual(validation["unique_assets"], 1)
+            self.assertEqual(validation["unique_assets"], 7)
+
+    def test_github_pages_split_shares_only_selected_first_image(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            archive = root / "CounterSide_Notice" / "Notice"
+            assets = root / "CounterSide_Notice_Assets"
+            OfficialBoardsArchiver(
+                RepeatedHeaderMultiBoardFakeClient(), archive, workers=3
+            ).run(max_posts_per_board=2)
+
+            metadata_path = next(archive.glob("boards/공지사항/posts/*/metadata.json"))
+            metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+            banner_hash = metadata["images"][0]["sha256"]
+            common_banners = root / "common_banners.json"
+            common_banners.write_text(
+                json.dumps(
+                    {
+                        "schema_version": 1,
+                        "banners": [
+                            {
+                                "board_id": 11,
+                                "label": "테스트 공용 배너",
+                                "sha256": banner_hash,
+                            }
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+
+            base_url = "https://raw.githubusercontent.com/example/assets/main"
+            result = externalize_archive_images(
+                archive,
+                assets,
+                base_url,
+                common_banners,
+            )
+
+            self.assertTrue(result["validation"]["ok"])
+            manifest = json.loads((assets / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["reference_count"], 8)
+            self.assertEqual(manifest["unique_image_count"], 7)
+            self.assertEqual(manifest["common_asset_count"], 1)
+            self.assertEqual(manifest["post_asset_count"], 6)
+            common = [
+                item
+                for item in manifest["images"]
+                if item["storage_class"] == "common-board-header"
+            ]
+            self.assertEqual(len(common), 1)
+            self.assertEqual(common[0]["reference_count"], 2)
+            self.assertEqual(common[0]["board_ids"], [11])
+            self.assertIn("assets/00-shared/", common[0]["asset_path"])
+
+    def test_github_pages_split_keeps_unselected_reused_image_per_post(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            archive = root / "CounterSide_Notice" / "Notice"
+            assets = root / "CounterSide_Notice_Assets"
+            OfficialBoardsArchiver(
+                RepeatedHeaderMultiBoardFakeClient(), archive, workers=3
+            ).run(max_posts_per_board=2)
+
+            result = externalize_archive_images(
+                archive,
+                assets,
+                "https://raw.githubusercontent.com/example/assets/main",
+            )
+
+            self.assertTrue(result["validation"]["ok"])
+            manifest = result["asset_manifest"]
+            self.assertEqual(manifest["reference_count"], 8)
+            self.assertEqual(manifest["unique_image_count"], 8)
+            self.assertEqual(manifest["common_asset_count"], 0)
+            self.assertEqual(manifest["post_asset_count"], 8)
 
 
 if __name__ == "__main__":

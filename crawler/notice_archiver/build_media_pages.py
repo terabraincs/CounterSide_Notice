@@ -14,7 +14,6 @@ import shutil
 from typing import Any
 from urllib.parse import parse_qs, quote, urlparse
 
-from build_comics_pages import merge_media_group
 from naver_notice_archiver import (
     MEDIA_BOARD_GROUPS,
     ResourceParser,
@@ -42,6 +41,16 @@ DEFAULT_ASSETS_BASE_URL = (
 )
 MEDIA_PAGE_BOARDS = (
     {
+        "board_id": 23,
+        "board_name": "가이드 웹툰",
+        "asset_folder": "23-guide-webtoon",
+    },
+    {
+        "board_id": 24,
+        "board_name": "공식 웹툰",
+        "asset_folder": "24-official-webtoon",
+    },
+    {
         "board_id": 26,
         "board_name": "공식 미디어 믹스",
         "asset_folder": "26-official-media-mix",
@@ -58,6 +67,35 @@ OEMBED_MODULE_PATTERN = re.compile(
     r'<div[^>]*class="[^"]*\bse-module-oembed\b[^"]*"[^>]*>\s*</div>',
     re.IGNORECASE,
 )
+
+
+def merge_media_group(
+    groups: list[dict[str, Any]],
+    updated_boards: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """공식 미디어 그룹을 설정 순서대로 통합한다."""
+
+    group_name = str(MEDIA_BOARD_GROUPS[0]["name"])
+    existing_group = next(
+        (group for group in groups if group.get("group_name") == group_name),
+        {"group_name": group_name, "boards": []},
+    )
+    by_id = {
+        int(board["board_id"]): board
+        for board in existing_group.get("boards") or []
+    }
+    by_id.update({int(board["board_id"]): board for board in updated_boards})
+    configured_ids = [
+        int(board["board_id"])
+        for board in MEDIA_BOARD_GROUPS[0]["boards"]
+    ]
+    ordered = [by_id[board_id] for board_id in configured_ids if board_id in by_id]
+    ordered.extend(
+        board for board_id, board in by_id.items() if board_id not in configured_ids
+    )
+    result = [group for group in groups if group.get("group_name") != group_name]
+    result.append({"group_name": group_name, "boards": ordered})
+    return result
 
 
 def _load_json(path: Path) -> dict[str, Any]:
@@ -244,6 +282,7 @@ def _build_post(
     source_body = str(source.get("source_body") or "")
     body_with_embeds, embed_count = restore_safe_youtube_embeds(source_body)
     body = localize_html(body_with_embeds, replacements, {})
+    body = re.sub(r"[ \t]+(?=\r?$)", "", body, flags=re.MULTILINE)
     link_card_count = len(parse_link_cards(body))
     local_url = f"boards/{board_folder}/posts/{folder}/index.html"
     metadata = {
@@ -347,10 +386,6 @@ def build_media_pages(
         raise ValueError("미디어 에셋 기본 URL은 https://로 시작해야 합니다.")
     notice_payload = _load_json(archive_dir / "data" / "posts.json")
     _refresh_payload_pages(archive_dir, notice_payload)
-    comics_path = archive_dir / "data" / "comics.json"
-    comics_payload = _load_json(comics_path) if comics_path.is_file() else {"posts": [], "groups": []}
-    _refresh_payload_pages(archive_dir, comics_payload)
-
     generated_at = datetime.now().astimezone().isoformat(timespec="seconds")
     board_summaries: list[dict[str, Any]] = []
     all_posts: list[dict[str, Any]] = []
@@ -360,6 +395,10 @@ def build_media_pages(
         if int(source_payload.get("board_id") or 0) != int(board["board_id"]):
             raise ValueError(f"게시판 ID가 다릅니다: {source_path}")
         source_posts = list(source_payload.get("posts") or [])
+        board_name = str(board["board_name"])
+        board_folder = sanitize_folder_name(board_name, str(board["board_id"]))
+        board_dir = archive_dir / "boards" / board_folder
+        _remove_verified_generated_dir(board_dir, int(board["board_id"]))
         board_posts: list[dict[str, Any]] = []
         for source in source_posts:
             metadata, source_body, body = _build_post(source, board=board, base_url=base_url)
@@ -379,8 +418,6 @@ def build_media_pages(
                 )
             board_posts.append(metadata)
             all_posts.append(metadata)
-        board_name = str(board["board_name"])
-        board_folder = sanitize_folder_name(board_name, str(board["board_id"]))
         collected_at = str(source_payload.get("updated_at") or generated_at)
         board_summary = {
             "group_name": str(MEDIA_BOARD_GROUPS[0]["name"]),
@@ -393,7 +430,6 @@ def build_media_pages(
             "archived_count": len(board_posts),
             "source_type": "external-media-repository",
         }
-        board_dir = archive_dir / "boards" / board_folder
         text_write(
             board_dir / "index.html",
             render_board_page(board_summary, board_posts, collected_at, board_summary["api_total_count"]),
@@ -433,19 +469,21 @@ def build_media_pages(
         "posts": all_posts,
     }
     json_dump(archive_dir / "data" / "media.json", media_payload)
-    all_external_posts = list(comics_payload.get("posts") or []) + all_posts
+    comics_path = archive_dir / "data" / "comics.json"
+    comics_path.unlink(missing_ok=True)
     text_write(
         archive_dir / "index.html",
         render_archive_home(
             groups,
             str(notice_payload.get("collected_at") or generated_at),
-            len(notice_payload.get("posts") or []) + len(all_external_posts),
-            int(notice_payload.get("api_total_count") or 0) + len(all_external_posts),
+            len(notice_payload.get("posts") or []) + len(all_posts),
+            int(notice_payload.get("api_total_count") or 0) + len(all_posts),
         ),
     )
     manifest_path = archive_dir / "manifest.json"
     if manifest_path.is_file():
         manifest = _load_json(manifest_path)
+        manifest.pop("external_media", None)
         manifest["external_media_assets"] = {
             "group_name": media_group["group_name"],
             "board_count": len(board_summaries),
@@ -594,7 +632,7 @@ def validate_media_pages(
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="외부 에셋 저장소의 공식 미디어 믹스와 일러스트/프로필 페이지를 생성합니다."
+        description="외부 에셋 저장소의 웹툰 포함 공식 미디어 게시판 페이지를 생성합니다."
     )
     parser.add_argument("--archive-dir", type=Path, default=DEFAULT_ARCHIVE_DIR)
     parser.add_argument("--assets-dir", type=Path, default=DEFAULT_ASSETS_DIR)

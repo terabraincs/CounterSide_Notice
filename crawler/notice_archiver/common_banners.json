@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "description": "반복 횟수와 무관하게 공용 저장할 공식 게시판 배너의 명시적 목록",
+  "banners": [
+    {
+      "board_id": 11,
+      "label": "공지사항",
+      "sha256": "639bfa53035180c20e9592e9db274a3303d6a6ec36a26ece3bc69abae34e617d"
+    },
+    {
+      "board_id": 11,
+      "label": "공지사항 제재",
+      "sha256": "a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00"
+    },
+    {
+      "board_id": 12,
+      "label": "데이터 패치",
+      "sha256": "35e07d48d58701183eed53fdf375c18093221cf53a95219649a47fdb57f20009"
+    },
+    {
+      "board_id": 12,
+      "label": "서버 패치",
+      "sha256": "c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082"
+    },
+    {
+      "board_id": 12,
+      "label": "임시 점검",
+      "sha256": "cb302c2e286a0a1ad17cd2d8717adac4e2330ce51818d8fc5391d79cca2ebfa8"
+    },
+    {
+      "board_id": 13,
+      "label": "개발자 노트",
+      "sha256": "42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5"
+    },
+    {
+      "board_id": 13,
+      "label": "GM 노트",
+      "sha256": "b8bbe6bf5c1435dd906474c7355962a5defe8b2c82d7b8d18304a7ad1e370960"
+    },
+    {
+      "board_id": 16,
+      "label": "깜짝 쿠폰",
+      "sha256": "10b4d2734f6244983d314452f0e2cd7bad56aa746b0682c7f2cf59a2b3c1a9b7"
+    },
+    {
+      "board_id": 16,
+      "label": "이벤트",
+      "sha256": "51717f1a60539f9371c198148789a8a7240c1ad7d044047db2a31edfeab02422"
+    },
+    {
+      "board_id": 16,
+      "label": "서버 패치",
+      "sha256": "c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082"
+    },
+    {
+      "board_id": 17,
+      "label": "이벤트 결과",
+      "sha256": "ce6d84e12514216822ca9bdf537d12166ef8f6405406cd7721b1b55e9734e488"
+    },
+    {
+      "board_id": 11,
+      "label": "공지사항 추가 1",
+      "sha256": "0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af"
+    },
+    {
+      "board_id": 11,
+      "label": "공지사항 추가 2",
+      "sha256": "69680dfb89dc68b0dd88d335f569b9939d7f0a4ef36b8c2fbbd64df8422a5f0c"
+    },
+    {
+      "board_id": 11,
+      "label": "공지사항 추가 3",
+      "sha256": "11021b21cb9f91fccb6dfeb9ad87f5c9286ea15eb251b40a30fb074e3d0880db"
+    },
+    {
+      "board_id": 11,
+      "label": "공지사항 추가 4",
+      "sha256": "9a8af47a3dce65e416b7a83a2935a2506a37adaaeb8871dcd97ca008e6014bd6"
+    },
+    {
+      "board_id": 12,
+      "label": "공지사항 배너 재사용 1",
+      "sha256": "0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af"
+    },
+    {
+      "board_id": 12,
+      "label": "공지사항 배너 재사용 2",
+      "sha256": "11021b21cb9f91fccb6dfeb9ad87f5c9286ea15eb251b40a30fb074e3d0880db"
+    },
+    {
+      "board_id": 12,
+      "label": "상점 안내 추가 1",
+      "sha256": "0983fca388257f94e30a7d5b60909f5824622e6be682d541c190617118c8b6be"
+    },
+    {
+      "board_id": 12,
+      "label": "상점 안내 추가 2",
+      "sha256": "52afd75eeec5fec308464ac9cfa645234afaffd5889da2b463e35aac0b473b3b"
+    },
+    {
+      "board_id": 12,
+      "label": "상점 안내 추가 3",
+      "sha256": "2d5fcf67fca418f3d1723ca50c9c9a9d5618766f4f9135e0e12c46fdc14d2c00"
+    },
+    {
+      "board_id": 12,
+      "label": "상점 안내 추가 4",
+      "sha256": "a3e32c87911073a868e3bcdc513865643c405ed18525a37f61c1b637d63b81b8"
+    },
+    {
+      "board_id": 12,
+      "label": "서버 패치 추가 1",
+      "sha256": "4b3b6a0b0749c8ee8abd4f6e7e88942399099597c28a428cd331e49647fd205a"
+    },
+    {
+      "board_id": 12,
+      "label": "서버 패치 추가 2",
+      "sha256": "c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01"
+    },
+    {
+      "board_id": 12,
+      "label": "패치노트 추가",
+      "sha256": "b55313bd1527a8beb92b498c1196eea2a2e435f2d81325101139db06cd62e86d"
+    },
+    {
+      "board_id": 13,
+      "label": "개발자 노트 추가 1",
+      "sha256": "125d94cf76efd373e5cfaf3be25ab51aaed161f984a174b211a33fc05b532d87"
+    },
+    {
+      "board_id": 13,
+      "label": "개발자 노트 추가 2",
+      "sha256": "a6f7340ec2e5b1ce00d0bc18fcb4754f27815e0bac7d3664ebdf04d25d6825e0"
+    },
+    {
+      "board_id": 13,
+      "label": "상점 안내 배너 재사용",
+      "sha256": "52afd75eeec5fec308464ac9cfa645234afaffd5889da2b463e35aac0b473b3b"
+    },
+    {
+      "board_id": 15,
+      "label": "공지사항 배너 재사용",
+      "sha256": "0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af"
+    },
+    {
+      "board_id": 16,
+      "label": "온/핫타임 추가 1",
+      "sha256": "8bd1ec0c72fd888b2582f661a1222200de9cebef4ffd6464f324f5af2fb26399"
+    },
+    {
+      "board_id": 16,
+      "label": "온/핫타임 추가 2",
+      "sha256": "f9678b687eea73e1d16ee13be485d885553b3e1368f316aef3e052437263b124"
+    },
+    {
+      "board_id": 16,
+      "label": "온/핫타임 추가 3",
+      "sha256": "dd5d522a230157fade8b7c4af3c4895be6cf624d52a87266d5bb989c70685d7d"
+    },
+    {
+      "board_id": 16,
+      "label": "온/핫타임 추가 4",
+      "sha256": "68eee1a42820f6841de8d0bb23d201808f50b6561d3f7754d51fafeeb653cfe6"
+    },
+    {
+      "board_id": 16,
+      "label": "깜짝 쿠폰 추가 1",
+      "sha256": "acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a"
+    },
+    {
+      "board_id": 16,
+      "label": "깜짝 쿠폰 추가 2",
+      "sha256": "b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863"
+    },
+    {
+      "board_id": 16,
+      "label": "깜짝 쿠폰 추가 3",
+      "sha256": "d2d1bc455a2a5bdd4bd923cb5beac7665654ac07d7d7a5045470be8bf7deae49"
+    },
+    {
+      "board_id": 16,
+      "label": "깜짝 쿠폰 추가 4",
+      "sha256": "00692d859a5c684d0c60c07bccbe11ea1f7ea926f83e1b727793899a3a01cd35"
+    },
+    {
+      "board_id": 16,
+      "label": "이벤트 추가 1",
+      "sha256": "8e4a5c11b11405e2bd312229b5b7f125289f328ac55a31688c2e3cb88020b8c4"
+    },
+    {
+      "board_id": 16,
+      "label": "이벤트 추가 2",
+      "sha256": "14ae83c1f0f7605936f357cb0f1807b9f24559ae5f89806c19e536d32fd67861"
+    },
+    {
+      "board_id": 17,
+      "label": "이벤트 결과 추가",
+      "sha256": "0169285b278bbd70f748a970974398c22f75eed4fbc5ce7f70ac39f5f4506a54"
+    },
+    {
+      "board_id": 24,
+      "label": "공식 웹툰 배너 1",
+      "sha256": "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098"
+    },
+    {
+      "board_id": 24,
+      "label": "공식 웹툰 배너 2",
+      "sha256": "a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13"
+    },
+    {
+      "board_id": 24,
+      "label": "공식 웹툰 배너 3",
+      "sha256": "da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed"
+    },
+    {
+      "board_id": 24,
+      "label": "공식 웹툰 배너 4",
+      "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357"
+    }
+  ]
+}

@@ -9,10 +9,12 @@ from datetime import datetime
 import json
 import os
 from pathlib import Path, PurePosixPath
+import shutil
 import threading
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
+from common_banner_config import load_common_banner_pairs
 from naver_notice_archiver import (
     LOUNGE_ID,
     WEB_BASE,
@@ -35,7 +37,19 @@ DEFAULT_ASSETS_BASE_URL = (
     "https://raw.githubusercontent.com/terabraincs/"
     "CounterSide_Notice_Assets/main"
 )
+DEFAULT_COMMON_BANNERS_PATH = SCRIPT_DIR / "common_banners.json"
+SHARED_FOLDER = "00-shared"
 MEDIA_BOARDS = (
+    {
+        "board_id": 23,
+        "board_name": "가이드 웹툰",
+        "asset_folder": "23-guide-webtoon",
+    },
+    {
+        "board_id": 24,
+        "board_name": "공식 웹툰",
+        "asset_folder": "24-official-webtoon",
+    },
     {
         "board_id": 26,
         "board_name": "공식 미디어 믹스",
@@ -47,6 +61,9 @@ MEDIA_BOARDS = (
         "asset_folder": "30-illustration-profile",
     },
 )
+COMMON_BANNER_BOARD_IDS = {11, 12, 13, 14, 15, 16, 17} | {
+    int(board["board_id"]) for board in MEDIA_BOARDS
+}
 IMAGE_SUFFIXES = {".avif", ".bmp", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
 
 
@@ -67,40 +84,74 @@ def _unwrap_dthumb_source(url: str) -> str | None:
     return candidate if candidate.startswith(("http://", "https://")) else None
 
 
-class AssetStore:
-    """SHA-256이 같은 기존 파일을 재사용하고 새 이미지만 원자적으로 저장한다."""
+def _media_asset_target(
+    root: Path,
+    asset_folder: str,
+    feed_id: int,
+    image_number: int,
+    digest: str,
+    suffix: str,
+    common_board_header: bool = False,
+) -> Path:
+    if common_board_header:
+        target = root.resolve() / "assets" / SHARED_FOLDER / digest[:2] / f"{digest}{suffix}"
+    else:
+        target = (
+            root.resolve()
+            / "assets"
+            / asset_folder
+            / f"{feed_id}-{image_number}"
+            / f"{digest}{suffix}"
+        )
+    target = target.resolve()
+    target.relative_to(root.resolve())
+    return target
 
-    def __init__(self, root: Path, base_url: str) -> None:
+
+class AssetStore:
+    """선별 배너는 공용으로, 나머지는 게시글별 경로에 원자적으로 저장한다."""
+
+    def __init__(
+        self,
+        root: Path,
+        base_url: str,
+        common_banner_pairs: set[tuple[int, str]] | None = None,
+    ) -> None:
         self.root = root.resolve()
         self.base_url = base_url.rstrip("/")
+        self.common_banner_pairs = common_banner_pairs or set()
         self._lock = threading.Lock()
-        self._paths: dict[str, Path] = {}
-        assets_root = self.root / "assets"
-        if assets_root.is_dir():
-            for path in assets_root.glob("*/*/*"):
-                if path.is_file() and path.suffix.lower() in IMAGE_SUFFIXES:
-                    digest = path.stem.lower()
-                    if len(digest) == 64 and digest not in self._paths:
-                        self._paths[digest] = path.resolve()
 
-    def save(self, body: bytes, suffix: str, asset_folder: str) -> dict[str, Any]:
+    def save(
+        self,
+        body: bytes,
+        suffix: str,
+        asset_folder: str,
+        feed_id: int,
+        image_number: int,
+        board_id: int | None = None,
+    ) -> dict[str, Any]:
         digest = sha256_bytes(body)
+        common_board_header = (
+            image_number == 1
+            and board_id is not None
+            and (board_id, digest) in self.common_banner_pairs
+        )
+        target = _media_asset_target(
+            self.root,
+            asset_folder,
+            feed_id,
+            image_number,
+            digest,
+            suffix,
+            common_board_header,
+        )
         with self._lock:
-            existing = self._paths.get(digest)
-            if existing is not None:
-                if not existing.is_file() or sha256_file(existing) != digest:
-                    raise ValueError(f"기존 에셋 해시가 다릅니다: {existing}")
-                target = existing
+            if target.is_file():
+                if sha256_file(target) != digest:
+                    raise ValueError(f"기존 에셋 해시가 다릅니다: {target}")
                 created = False
             else:
-                target = (
-                    self.root
-                    / "assets"
-                    / asset_folder
-                    / digest[:2]
-                    / f"{digest}{suffix}"
-                ).resolve()
-                target.relative_to(self.root)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 temporary = target.with_name(f"{target.name}.part")
                 temporary.write_bytes(body)
@@ -108,7 +159,6 @@ class AssetStore:
                     temporary.unlink(missing_ok=True)
                     raise ValueError(f"에셋 저장 검증에 실패했습니다: {target}")
                 os.replace(temporary, target)
-                self._paths[digest] = target
                 created = True
         relative = target.relative_to(self.root).as_posix()
         return {
@@ -117,6 +167,9 @@ class AssetStore:
             "asset_url": f"{self.base_url}/{relative}",
             "bytes": target.stat().st_size,
             "created": created,
+            "storage_class": (
+                "common-board-header" if common_board_header else "post-copy"
+            ),
         }
 
 
@@ -124,7 +177,7 @@ def _remove_unreferenced_media_assets(
     assets_dir: Path,
     referenced_paths: set[Path],
 ) -> int:
-    """이번 두 게시판 폴더 안에서 본문이 참조하지 않는 파일만 제거한다."""
+    """관리 대상 공식 미디어 게시판 폴더에서 참조되지 않는 파일만 제거한다."""
 
     assets_dir = assets_dir.resolve()
     removed = 0
@@ -147,18 +200,119 @@ def _remove_unreferenced_media_assets(
     return removed
 
 
-def _stored_images_valid(post: dict[str, Any], assets_dir: Path) -> bool:
+def _cleanup_media_assets_after_run(
+    assets_dir: Path,
+    referenced_paths: set[Path],
+    *,
+    max_posts_per_board: int | None,
+    crawl_complete: bool,
+) -> tuple[int, bool]:
+    """성공한 전체 수집에서만 참조되지 않는 기존 미디어 에셋을 제거한다."""
+
+    cleanup_performed = max_posts_per_board is None and crawl_complete
+    if not cleanup_performed:
+        return 0, False
+    return _remove_unreferenced_media_assets(assets_dir, referenced_paths), True
+
+
+def _stored_images_valid(
+    post: dict[str, Any],
+    assets_dir: Path,
+    common_banner_pairs: set[tuple[int, str]] | None = None,
+) -> bool:
+    common_banner_pairs = common_banner_pairs or set()
     images = list(post.get("images") or [])
     if [int(image.get("number") or 0) for image in images] != list(range(1, len(images) + 1)):
         return False
+    feed_id = int(post.get("feed_id") or 0)
+    asset_folder = str(post.get("asset_folder") or "")
+    board_id = int(post.get("board_id") or 0)
+    if not feed_id or not asset_folder or not board_id:
+        return False
     for image in images:
-        path = (assets_dir / Path(str(image.get("asset_path") or ""))).resolve()
+        number = int(image["number"])
+        relative = Path(str(image.get("asset_path") or ""))
+        path = (assets_dir / relative).resolve()
         try:
             path.relative_to(assets_dir)
         except ValueError:
             return False
+        parts = PurePosixPath(relative.as_posix()).parts
+        digest = str(image.get("sha256") or "").lower()
+        common_board_header = number == 1 and (board_id, digest) in common_banner_pairs
+        expected_parts = (
+            ("assets", SHARED_FOLDER, digest[:2])
+            if common_board_header
+            else ("assets", asset_folder, f"{feed_id}-{number}")
+        )
+        if len(parts) < 3 or tuple(parts[:3]) != expected_parts:
+            return False
+        expected_storage = "common-board-header" if common_board_header else "post-copy"
+        if image.get("asset_storage") not in (None, expected_storage):
+            return False
         if not path.is_file() or sha256_file(path) != image.get("sha256"):
             return False
+    return True
+
+
+def _separate_existing_post_assets(
+    post: dict[str, Any],
+    assets_dir: Path,
+    base_url: str,
+    common_banner_pairs: set[tuple[int, str]] | None = None,
+) -> bool:
+    """기존 에셋을 현재의 명시적 공용 배너 규칙에 맞게 마이그레이션한다."""
+
+    common_banner_pairs = common_banner_pairs or set()
+    images = list(post.get("images") or [])
+    numbers = [int(image.get("number") or 0) for image in images]
+    if numbers != list(range(1, len(images) + 1)):
+        return False
+    feed_id = int(post.get("feed_id") or 0)
+    asset_folder = str(post.get("asset_folder") or "")
+    board_id = int(post.get("board_id") or 0)
+    if not feed_id or not asset_folder or not board_id:
+        return False
+    updates: list[tuple[dict[str, Any], Path, str, str]] = []
+    for image in images:
+        digest = str(image.get("sha256") or "").lower()
+        source = (assets_dir / Path(str(image.get("asset_path") or ""))).resolve()
+        try:
+            source.relative_to(assets_dir.resolve())
+        except ValueError:
+            return False
+        if not source.is_file() or sha256_file(source) != digest:
+            return False
+        suffix = source.suffix.lower()
+        if suffix not in IMAGE_SUFFIXES:
+            return False
+        common_board_header = (
+            int(image["number"]) == 1
+            and (board_id, digest) in common_banner_pairs
+        )
+        target = _media_asset_target(
+            assets_dir,
+            asset_folder,
+            feed_id,
+            int(image["number"]),
+            digest,
+            suffix,
+            common_board_header,
+        )
+        if not target.is_file():
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+        if sha256_file(target) != digest:
+            return False
+        relative = target.relative_to(assets_dir.resolve()).as_posix()
+        storage_class = "common-board-header" if common_board_header else "post-copy"
+        updates.append((image, target, relative, storage_class))
+    for image, _target, relative, storage_class in updates:
+        url = f"{base_url.rstrip('/')}/{relative}"
+        image["asset_path"] = relative
+        image["asset_url"] = url
+        image["local_path"] = url
+        image["asset_storage"] = storage_class
     return True
 
 
@@ -166,10 +320,11 @@ def _completed_post(
     post: dict[str, Any],
     assets_dir: Path,
     expected_board_id: int,
+    common_banner_pairs: set[tuple[int, str]] | None = None,
 ) -> bool:
     if int(post.get("board_id") or 0) != expected_board_id or post.get("failures"):
         return False
-    return _stored_images_valid(post, assets_dir)
+    return _stored_images_valid(post, assets_dir, common_banner_pairs)
 
 
 def _download_asset(
@@ -177,7 +332,10 @@ def _download_asset(
     store: AssetStore,
     url: str,
     source_url: str,
+    board_id: int,
     asset_folder: str,
+    feed_id: int,
+    image_number: int,
 ) -> tuple[dict[str, Any], int]:
     resolved_source_url = url
     try:
@@ -195,7 +353,14 @@ def _download_asset(
                 f"썸네일={primary_error}; 원본={fallback_error}"
             ) from fallback_error
     suffix = image_extension(result.final_url, result.content_type)
-    saved = store.save(result.body, suffix, asset_folder)
+    saved = store.save(
+        result.body,
+        suffix,
+        asset_folder,
+        feed_id,
+        image_number,
+        board_id,
+    )
     return (
         {
             "source_url": url,
@@ -210,6 +375,7 @@ def _download_asset(
             "archive_source_url": (
                 result.final_url if result.archive_source == "wayback" else ""
             ),
+            "asset_storage": saved["storage_class"],
         },
         int(saved["created"]),
     )
@@ -220,7 +386,9 @@ def _download_images(
     store: AssetStore,
     source_body: str,
     source_url: str,
+    board_id: int,
     asset_folder: str,
+    feed_id: int,
     workers: int,
 ) -> tuple[list[dict[str, Any]], list[dict[str, str]], int]:
     sources = list(enumerate(extract_image_urls(source_body), start=1))
@@ -233,7 +401,10 @@ def _download_images(
                 store,
                 url,
                 source_url,
+                board_id,
                 asset_folder,
+                feed_id,
+                number,
             )
             record["number"] = number
             return record, None, created
@@ -293,14 +464,19 @@ def crawl_media_assets(
     retries: int,
     workers: int,
     resume: bool,
+    common_banners_path: Path = DEFAULT_COMMON_BANNERS_PATH,
     max_posts_per_board: int | None = None,
 ) -> dict[str, Any]:
     assets_dir = assets_dir.resolve()
     if not base_url.startswith("https://"):
         raise ValueError("에셋 기본 URL은 https://로 시작해야 합니다.")
+    common_banner_pairs = load_common_banner_pairs(
+        common_banners_path.resolve(),
+        COMMON_BANNER_BOARD_IDS,
+    )
     assets_dir.mkdir(parents=True, exist_ok=True)
     client = NaverNoticeClient(delay=delay, timeout=timeout, retries=retries)
-    store = AssetStore(assets_dir, base_url)
+    store = AssetStore(assets_dir, base_url, common_banner_pairs)
     started_at = datetime.now().astimezone().isoformat(timespec="seconds")
     summaries: list[dict[str, Any]] = []
     all_posts: list[dict[str, Any]] = []
@@ -319,10 +495,17 @@ def crawl_media_assets(
             int(post["feed_id"]): post
             for post in previous_payload.get("posts") or []
         }
+        for previous_post in all_previous_posts.values():
+            _separate_existing_post_assets(
+                previous_post,
+                assets_dir,
+                base_url,
+                common_banner_pairs,
+            )
         previous_posts = {
             int(post["feed_id"]): post
             for post in previous_payload.get("posts") or []
-            if _completed_post(post, assets_dir, board_id)
+            if _completed_post(post, assets_dir, board_id, common_banner_pairs)
         }
         board_posts: list[dict[str, Any]] = []
         board_created = 0
@@ -351,7 +534,11 @@ def crawl_media_assets(
             source_body = str(detail_feed.get("contents") or list_feed.get("contents") or "")
             source_url = f"{WEB_BASE}/lounge/{LOUNGE_ID}/board/detail/{feed_id}"
             previous_post = all_previous_posts.get(feed_id)
-            if previous_post and _stored_images_valid(previous_post, assets_dir):
+            if previous_post and _stored_images_valid(
+                previous_post,
+                assets_dir,
+                common_banner_pairs,
+            ):
                 images = list(previous_post.get("images") or [])
                 failures = []
                 created = 0
@@ -361,7 +548,9 @@ def crawl_media_assets(
                     store,
                     source_body,
                     source_url,
+                    board_id,
                     str(board["asset_folder"]),
+                    feed_id,
                     workers,
                 )
             metadata = build_metadata(
@@ -420,22 +609,27 @@ def crawl_media_assets(
         board_id = int(post["board_id"])
         for image in post.get("images") or []:
             digest = str(image["sha256"])
+            asset_path = str(image["asset_path"])
+            storage_class = str(image.get("asset_storage") or "post-copy")
             record = asset_records.setdefault(
-                digest,
+                asset_path,
                 {
                     "sha256": digest,
-                    "asset_path": image["asset_path"],
+                    "asset_path": asset_path,
                     "asset_url": image["asset_url"],
                     "bytes": int(image["bytes"]),
                     "reference_count": 0,
                     "board_ids": set(),
+                    "storage_class": storage_class,
                 },
             )
+            if record["storage_class"] != storage_class:
+                raise ValueError(f"에셋 저장 분류가 일치하지 않습니다: {asset_path}")
             record["reference_count"] += 1
             record["board_ids"].add(board_id)
     assets = []
-    for digest in sorted(asset_records):
-        record = asset_records[digest]
+    for asset_path in sorted(asset_records):
+        record = asset_records[asset_path]
         assets.append(
             {
                 **record,
@@ -455,23 +649,41 @@ def crawl_media_assets(
         (assets_dir / Path(str(asset["asset_path"]))).resolve()
         for asset in assets
     }
-    removed_orphan_assets = _remove_unreferenced_media_assets(
+    crawl_complete = not failures and all(board["complete"] for board in summaries)
+    removed_orphan_assets, orphan_cleanup_performed = _cleanup_media_assets_after_run(
         assets_dir,
         referenced_paths,
+        max_posts_per_board=max_posts_per_board,
+        crawl_complete=crawl_complete,
     )
+    if not orphan_cleanup_performed:
+        cleanup_reason = (
+            "--max-posts-per-board 부분 수집"
+            if max_posts_per_board is not None
+            else "완료되지 않은 전체 수집"
+        )
+        print(
+            f"[에셋 정리 생략] {cleanup_reason}에서는 기존 파일을 보존합니다.",
+            flush=True,
+        )
     manifest = {
-        "schema_version": 1,
+        "schema_version": 3,
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "mode": "pending-official-media-assets",
+        "mode": "explicit-common-banner-official-media-assets",
         "source": f"{WEB_BASE}/lounge/{LOUNGE_ID}/board",
         "base_url": base_url.rstrip("/"),
         "reference_count": sum(item["reference_count"] for item in assets),
         "unique_asset_count": len(assets),
         "unique_bytes": sum(item["bytes"] for item in assets),
+        "common_asset_count": sum(
+            item["storage_class"] == "common-board-header" for item in assets
+        ),
+        "post_asset_count": sum(item["storage_class"] == "post-copy" for item in assets),
         "new_asset_count": total_created,
         "removed_orphan_assets": removed_orphan_assets,
+        "orphan_cleanup_performed": orphan_cleanup_performed,
         "boards": summaries,
-        "complete": not failures and all(board["complete"] for board in summaries),
+        "complete": crawl_complete,
         "failures": failures,
         "assets": assets,
     }
@@ -479,12 +691,24 @@ def crawl_media_assets(
     return manifest
 
 
-def validate_media_assets(assets_dir: Path, base_url: str) -> dict[str, Any]:
+def validate_media_assets(
+    assets_dir: Path,
+    base_url: str,
+    common_banners_path: Path = DEFAULT_COMMON_BANNERS_PATH,
+) -> dict[str, Any]:
     assets_dir = assets_dir.resolve()
+    common_banner_pairs = load_common_banner_pairs(
+        common_banners_path.resolve(),
+        COMMON_BANNER_BOARD_IDS,
+    )
     manifest = _load_json(assets_dir / "media-manifest.json")
     errors: list[str] = []
     if not manifest:
         return {"ok": False, "errors": ["media-manifest.json이 없습니다."]}
+    if manifest.get("mode") != "explicit-common-banner-official-media-assets":
+        errors.append(
+            "미디어 에셋 저장 방식이 explicit-common-banner-official-media-assets가 아닙니다."
+        )
     if str(manifest.get("base_url") or "").rstrip("/") != base_url.rstrip("/"):
         errors.append("미디어 에셋 기본 URL이 다릅니다.")
     verified: dict[Path, str] = {}
@@ -515,6 +739,33 @@ def validate_media_assets(assets_dir: Path, base_url: str) -> dict[str, Any]:
             for image in images:
                 checked_references += 1
                 relative = str(image.get("asset_path") or "")
+                number = int(image.get("number") or 0)
+                digest = str(image.get("sha256") or "").lower()
+                relative_parts = PurePosixPath(relative).parts
+                common_board_header = (
+                    number == 1
+                    and (int(board["board_id"]), digest) in common_banner_pairs
+                )
+                expected_parts = (
+                    ("assets", SHARED_FOLDER, digest[:2])
+                    if common_board_header
+                    else (
+                        "assets",
+                        str(board["asset_folder"]),
+                        f"{post['feed_id']}-{number}",
+                    )
+                )
+                expected_storage = (
+                    "common-board-header" if common_board_header else "post-copy"
+                )
+                if (
+                    len(relative_parts) != 4
+                    or tuple(relative_parts[:3]) != expected_parts
+                    or Path(relative_parts[3]).stem.lower() != digest
+                ):
+                    errors.append(f"{post['feed_id']}: 에셋 경로가 다릅니다: {relative}")
+                if image.get("asset_storage") != expected_storage:
+                    errors.append(f"{post['feed_id']}: 에셋 저장 분류가 다릅니다: {relative}")
                 path = (assets_dir / Path(relative)).resolve()
                 try:
                     path.relative_to(assets_dir)
@@ -536,16 +787,31 @@ def validate_media_assets(assets_dir: Path, base_url: str) -> dict[str, Any]:
                     errors.append(f"{post['feed_id']}: 에셋 해시가 다릅니다: {relative}")
                 if path.stat().st_size != int(image.get("bytes") or -1):
                     errors.append(f"{post['feed_id']}: 에셋 크기가 다릅니다: {relative}")
+    manifest_assets = manifest.get("assets") or []
     manifest_paths = {
         (assets_dir / Path(str(asset["asset_path"]))).resolve()
-        for asset in manifest.get("assets") or []
+        for asset in manifest_assets
     }
+    if len(manifest_paths) != len(manifest_assets):
+        errors.append("미디어 메니페스트에 중복 경로가 있습니다.")
     if manifest_paths != referenced_paths:
         errors.append("미디어 메니페스트와 게시글 에셋 참조가 다릅니다.")
     if int(manifest.get("reference_count") or 0) != checked_references:
         errors.append("미디어 메니페스트의 참조 개수가 다릅니다.")
     if int(manifest.get("unique_asset_count") or 0) != len(referenced_paths):
         errors.append("미디어 메니페스트의 고유 에셋 개수가 다릅니다.")
+    common_manifest_assets = [
+        asset for asset in manifest_assets if asset.get("storage_class") == "common-board-header"
+    ]
+    post_manifest_assets = [
+        asset for asset in manifest_assets if asset.get("storage_class") == "post-copy"
+    ]
+    if len(common_manifest_assets) + len(post_manifest_assets) != len(manifest_assets):
+        errors.append("미디어 메니페스트에 알 수 없는 저장 분류가 있습니다.")
+    if int(manifest.get("common_asset_count") or 0) != len(common_manifest_assets):
+        errors.append("미디어 메니페스트의 공용 배너 개수가 다릅니다.")
+    if int(manifest.get("post_asset_count") or 0) != len(post_manifest_assets):
+        errors.append("미디어 메니페스트의 게시글별 에셋 개수가 다릅니다.")
     partial_files = list((assets_dir / "assets").rglob("*.part"))
     if partial_files:
         errors.append(f"완료되지 않은 .part 파일이 {len(partial_files)}개 있습니다.")
@@ -555,6 +821,8 @@ def validate_media_assets(assets_dir: Path, base_url: str) -> dict[str, Any]:
         "checked_references": checked_references,
         "unique_assets": len(referenced_paths),
         "unique_bytes": sum(path.stat().st_size for path in referenced_paths if path.is_file()),
+        "common_assets": len(common_manifest_assets),
+        "post_assets": len(post_manifest_assets),
         "partial_files": len(partial_files),
         "errors": errors,
     }
@@ -562,10 +830,16 @@ def validate_media_assets(assets_dir: Path, base_url: str) -> dict[str, Any]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="공식 미디어 믹스와 일러스트/프로필 게시판의 메타데이터와 이미지를 에셋 저장소에 저장합니다."
+        description="웹툰을 포함한 공식 미디어 게시판의 메타데이터와 이미지를 에셋 저장소에 저장합니다."
     )
     parser.add_argument("--assets-dir", type=Path, default=DEFAULT_ASSETS_DIR)
     parser.add_argument("--assets-base-url", default=DEFAULT_ASSETS_BASE_URL)
+    parser.add_argument(
+        "--common-banners",
+        type=Path,
+        default=DEFAULT_COMMON_BANNERS_PATH,
+        help="공용 저장할 게시판 배너 SHA-256 목록",
+    )
     parser.add_argument("--delay", type=float, default=0.25)
     parser.add_argument("--timeout", type=float, default=30)
     parser.add_argument("--retries", type=int, default=3)
@@ -584,7 +858,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.max_posts_per_board is not None and args.max_posts_per_board < 1:
         raise SystemExit("--max-posts-per-board는 1 이상이어야 합니다.")
     if args.validate_only:
-        result = validate_media_assets(args.assets_dir, args.assets_base_url)
+        result = validate_media_assets(
+            args.assets_dir,
+            args.assets_base_url,
+            args.common_banners,
+        )
     else:
         manifest = crawl_media_assets(
             args.assets_dir,
@@ -594,9 +872,14 @@ def main(argv: list[str] | None = None) -> int:
             retries=args.retries,
             workers=args.workers,
             resume=args.resume,
+            common_banners_path=args.common_banners,
             max_posts_per_board=args.max_posts_per_board,
         )
-        result = validate_media_assets(args.assets_dir, args.assets_base_url)
+        result = validate_media_assets(
+            args.assets_dir,
+            args.assets_base_url,
+            args.common_banners,
+        )
         result["new_asset_count"] = manifest["new_asset_count"]
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if result["ok"] else 1

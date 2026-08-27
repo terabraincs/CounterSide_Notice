@@ -1787,6 +1787,7 @@ class NoticeArchiver:
         folders = build_folder_names(list_items)
         print(f"목록 확인: {len(list_items)}개 (API 전체 {api_total_count}개)", flush=True)
         self.output_dir.mkdir(parents=True, exist_ok=True)
+        text_write(self.output_dir / ".nojekyll", "")
         post_folder_map = {feed_id: folder for feed_id, folder in folders.items()}
         posts: list[dict[str, Any]] = []
         failures: list[dict[str, Any]] = []
@@ -1913,6 +1914,7 @@ class OfficialBoardsArchiver:
     def run(self, max_posts_per_board: int | None = None) -> dict[str, Any]:
         started_at = datetime.now().astimezone().isoformat(timespec="seconds")
         self.output_dir.mkdir(parents=True, exist_ok=True)
+        text_write(self.output_dir / ".nojekyll", "")
         board_jobs: list[dict[str, Any]] = []
         expected_total = 0
         requested_total = 0
