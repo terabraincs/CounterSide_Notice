@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575840,
+  "folder": "[웹툰] 순수한 불순물 - 나나하라 과자점",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 나나하라 과자점/index.html",
+  "title": "[웹툰] 순수한 불순물 - 나나하라 과자점",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:09:53",
+  "updated_at": "2023-02-15T15:09:53",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575840",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDQxMzc2OTM4.JLctrM8-EXi0NS-1hXlozIbiOnghQSO3ivZL9x9ntpcg.nBE2Qr5oGzBzkf-CTkCY7mEyR1jDq7pbV_EMCukznNwg.JPEG/200508%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_7%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDQxMzc2OTM4.JLctrM8-EXi0NS-1hXlozIbiOnghQSO3ivZL9x9ntpcg.nBE2Qr5oGzBzkf-CTkCY7mEyR1jDq7pbV_EMCukznNwg.JPEG/200508%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_7%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575840-1/9ed6a749136747fffe5e924c8b96b747d18bce0635a38e58cc5c51ff916304ed.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575840-1/9ed6a749136747fffe5e924c8b96b747d18bce0635a38e58cc5c51ff916304ed.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575840-1/9ed6a749136747fffe5e924c8b96b747d18bce0635a38e58cc5c51ff916304ed.jpg",
+      "bytes": 828056,
+      "sha256": "9ed6a749136747fffe5e924c8b96b747d18bce0635a38e58cc5c51ff916304ed",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a3a48f77152de61b0989b223137f7d638cb7bd04c774566cfb11ae986eb0905a",
+  "localized_body_sha256": "718f77245b3a66e8373059ead15c81c569ac5aba13976bafe9043b4091fc8c0f"
+}

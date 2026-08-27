@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3188524,
+  "folder": "[웹툰] windy - 마법의 안대",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 마법의 안대/index.html",
+  "title": "[웹툰] windy - 마법의 안대",
+  "author": "GM 이수연",
+  "created_at": "2023-11-29T14:00:34",
+  "updated_at": "2023-11-29T14:00:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3188524",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/rHA3j33.jpg",
+      "resolved_source_url": "https://i.imgur.com/rHA3j33.jpg",
+      "asset_path": "assets/24-official-webtoon/3188524-1/e5600f7be90d249ed7cbeb13efa829d005143bd67519fe8f7b36a78701dc7fa1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3188524-1/e5600f7be90d249ed7cbeb13efa829d005143bd67519fe8f7b36a78701dc7fa1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3188524-1/e5600f7be90d249ed7cbeb13efa829d005143bd67519fe8f7b36a78701dc7fa1.jpg",
+      "bytes": 1366101,
+      "sha256": "e5600f7be90d249ed7cbeb13efa829d005143bd67519fe8f7b36a78701dc7fa1",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "41f9a9812569b35c01661d468b3b607b578052e78cbe94a5f6f792f95344cbdc",
+  "localized_body_sha256": "2c89343518360584dce4cca5bb5a366553e93ed67d74fe6f68c80a1fea0b1e44"
+}

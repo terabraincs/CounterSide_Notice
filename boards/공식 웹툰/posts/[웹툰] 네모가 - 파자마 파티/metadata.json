@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1577676,
+  "folder": "[웹툰] 네모가 - 파자마 파티",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 파자마 파티/index.html",
+  "title": "[웹툰] 네모가 - 파자마 파티",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T20:19:33",
+  "updated_at": "2023-02-15T20:19:33",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577676",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTY4/MDAxNjc2NDU5OTUzMTc4.ig5UjmeJcL_j2nzICB4rRr_anbG51yFDgqt0bNXGz0Yg.3MaCYldZEac8Nuf2SQiYuDkE25_QyAjjJgg4l93O-gwg.PNG/15%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTY4/MDAxNjc2NDU5OTUzMTc4.ig5UjmeJcL_j2nzICB4rRr_anbG51yFDgqt0bNXGz0Yg.3MaCYldZEac8Nuf2SQiYuDkE25_QyAjjJgg4l93O-gwg.PNG/15%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1577676-1/1f4a335965b47f76903a6082b840aa9cd0c6fe49481d32657ca53e01988bf59c.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577676-1/1f4a335965b47f76903a6082b840aa9cd0c6fe49481d32657ca53e01988bf59c.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577676-1/1f4a335965b47f76903a6082b840aa9cd0c6fe49481d32657ca53e01988bf59c.png",
+      "bytes": 1221412,
+      "sha256": "1f4a335965b47f76903a6082b840aa9cd0c6fe49481d32657ca53e01988bf59c",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU2/MDAxNjc2NDU5OTU1NTE5.d9AUA0G5NNe_qcO1vaaW3NbLSYF8kGiICcQTnfcHPt4g.XS252u4CY3P-JkB04ELzKOLVWK3muQDSmULWfsfc_h0g.PNG/15%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU2/MDAxNjc2NDU5OTU1NTE5.d9AUA0G5NNe_qcO1vaaW3NbLSYF8kGiICcQTnfcHPt4g.XS252u4CY3P-JkB04ELzKOLVWK3muQDSmULWfsfc_h0g.PNG/15%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1577676-2/f7ece9da1cd3d4f6f5254050df7da712f6dfe8ed979ecc53dc9bf41adccc0967.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577676-2/f7ece9da1cd3d4f6f5254050df7da712f6dfe8ed979ecc53dc9bf41adccc0967.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577676-2/f7ece9da1cd3d4f6f5254050df7da712f6dfe8ed979ecc53dc9bf41adccc0967.png",
+      "bytes": 529789,
+      "sha256": "f7ece9da1cd3d4f6f5254050df7da712f6dfe8ed979ecc53dc9bf41adccc0967",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "9f7dbbddc34a36fd49c79d9051ce28f0eb869d76826ccaef8d6f59ff2e719f61",
+  "localized_body_sha256": "3b724001c4c3fd7b7f5a92ee00a2c05a271e2b95d51a14832c8ef58c2e02af86"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 5588724,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-5588724",
+      "title": "특수융합핵 제작 횟수 누적 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 3,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/WTgq6p6.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20250207210017",
+      "updatedDate": "20250207210017",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JKG3G2A6VNANA4DJV6NZ8FSY\",\"components\":[{\"id\":\"SE-db46dbf0-85c0-4269-903c-c3d55de21c8e\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/WTgq6p6.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/WTgq6p6.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"WTgq6p6.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-92538a07-80a0-49d3-979e-05ef78023637\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-8301692f-d0ec-466c-9d76-e39458cbe28a\",\"nodes\":[{\"id\":\"SE-9a5982c7-bca1-4d8d-8e7b-436fa1b6d6f6\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ee6c8078-ebfe-40fe-98e0-b6cdf19ed4ac\",\"nodes\":[{\"id\":\"SE-bffa3699-78fa-43cb-8a2c-c1eb522dbdca\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-257e4d32-d4db-42bd-8b59-cd156627526e\",\"nodes\":[{\"id\":\"SE-4e9125db-ef4d-483f-baa6-b31e16f6ff8f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5478c284-2d20-4298-b5a4-890e15590cb3\",\"nodes\":[{\"id\":\"SE-5d401ebb-5752-47e8-9186-521b22cad218\",\"value\":\"카운터사이드 오리진 2주년 Talk:Side를 통해 안내해 드린 [특수융합핵] 제작 횟수의 이월에 대해 추가로 안내해 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-81b4d348-1cdf-44a8-80b9-13238817fd14\",\"nodes\":[{\"id\":\"SE-93ad735c-bfe5-4187-aa7e-fd09b18118eb\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7d58c459-a03e-4269-9c6e-004ddb680345\",\"nodes\":[{\"id\":\"SE-c60c5fb0-434a-4870-a46a-c39464c36ad0\",\"value\":\"2/12(수) 업데이트를 통해 [특수융합핵]의 제작 횟수 누적 기능이 추가되며, 기존 [특수융합핵] 금형 제작이 삭제되고, 누적 기능이 추가된 [특수융합핵] 금형 제작이 추가됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-46157282-ff71-486f-9e6d-5c45016fa153\",\"nodes\":[{\"id\":\"SE-01dfb89b-fa3c-40e3-86df-a685ae577791\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-85931add-9792-4be2-adfe-40f06ab2b646\",\"nodes\":[{\"id\":\"SE-85359f9d-ccf2-4b7d-ab26-b641da744228\",\"value\":\"따라서, 2/10(월)부터 2/12(수) 정기 점검 전까지 기존의 [특수융합핵] 금형 제작을 완료하신 경우, 2/12(수) 업데이트 이후 새로운 [특수융합핵] 금형 제작이 가능하니 이용에 참고해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5b6e676e-8766-4cac-926d-0c13eb0989c6\",\"nodes\":[{\"id\":\"SE-df889866-2fcb-472e-84e0-f167b0b03cff\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f234c1f8-d28a-4014-a46d-e0707532e3b2\",\"nodes\":[{\"id\":\"SE-42c163dc-9357-42eb-92dd-36a72a4af2ea\",\"value\":\"■ 예시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-53b2bef8-1f45-4485-8a6d-01ce8b0f790d\",\"nodes\":[{\"id\":\"SE-895bab6d-8521-46be-a4c2-ba3257c42fef\",\"value\":\"- 2/10(월) ~ 2/12(수) 점검 전: 특수 융합핵 15개 제작 완료\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-561652e2-0e26-4c66-bef4-e63c79475825\",\"nodes\":[{\"id\":\"SE-513c64f9-39d7-4535-aa71-66c69ac41a38\",\"value\":\"- 2/12(수) 점검 후 ~ 2/17(일): 특수 융합핵 15개 제작 가능\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d071a353-d739-49c5-90ad-8fd6ba7fed53\",\"nodes\":[{\"id\":\"SE-0d01dac7-fd50-4634-82b8-e633350e18c9\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bfa57110-f10e-4a86-a271-2bb8e00a0d93\",\"nodes\":[{\"id\":\"SE-66abce35-a722-4901-9366-23a3d58fc366\",\"value\":\"※ 2/12(수) 정기 점검 전에 진행되지 않은 제작 횟수는 누적되지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f0812605-3531-41a6-988d-52f1e0683cfa\",\"nodes\":[{\"id\":\"SE-be7de5b9-7382-4067-94c2-338784b10381\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4c3253bc-ae28-42ed-a095-9630cf6f6987\",\"nodes\":[{\"id\":\"SE-f96beecd-a564-4993-a077-02666fea0020\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":1058,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5588724",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5588724"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 3,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 572,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 5588724
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 5588724,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-5588724",
+        "title": "특수융합핵 제작 횟수 누적 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 3,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/WTgq6p6.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20250207210017",
+        "updatedDate": "20250207210017",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-db46dbf0-85c0-4269-903c-c3d55de21c8e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-db46dbf0-85c0-4269-903c-c3d55de21c8e\", \"src\" : \"https://i.imgur.com/WTgq6p6.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/WTgq6p6.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-92538a07-80a0-49d3-979e-05ef78023637\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8301692f-d0ec-466c-9d76-e39458cbe28a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9a5982c7-bca1-4d8d-8e7b-436fa1b6d6f6\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ee6c8078-ebfe-40fe-98e0-b6cdf19ed4ac\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-bffa3699-78fa-43cb-8a2c-c1eb522dbdca\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-257e4d32-d4db-42bd-8b59-cd156627526e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4e9125db-ef4d-483f-baa6-b31e16f6ff8f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5478c284-2d20-4298-b5a4-890e15590cb3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5d401ebb-5752-47e8-9186-521b22cad218\">카운터사이드 오리진 2주년 Talk:Side를 통해 안내해 드린 [특수융합핵] 제작 횟수의 이월에 대해 추가로 안내해 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-81b4d348-1cdf-44a8-80b9-13238817fd14\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-93ad735c-bfe5-4187-aa7e-fd09b18118eb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7d58c459-a03e-4269-9c6e-004ddb680345\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c60c5fb0-434a-4870-a46a-c39464c36ad0\">2/12(수) 업데이트를 통해 [특수융합핵]의 제작 횟수 누적 기능이 추가되며, 기존 [특수융합핵] 금형 제작이 삭제되고, 누적 기능이 추가된 [특수융합핵] 금형 제작이 추가됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-46157282-ff71-486f-9e6d-5c45016fa153\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-01dfb89b-fa3c-40e3-86df-a685ae577791\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-85931add-9792-4be2-adfe-40f06ab2b646\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-85359f9d-ccf2-4b7d-ab26-b641da744228\">따라서, 2/10(월)부터 2/12(수) 정기 점검 전까지 기존의 [특수융합핵] 금형 제작을 완료하신 경우, 2/12(수) 업데이트 이후 새로운 [특수융합핵] 금형 제작이 가능하니 이용에 참고해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5b6e676e-8766-4cac-926d-0c13eb0989c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-df889866-2fcb-472e-84e0-f167b0b03cff\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f234c1f8-d28a-4014-a46d-e0707532e3b2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-42c163dc-9357-42eb-92dd-36a72a4af2ea\"><b>■ 예시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-53b2bef8-1f45-4485-8a6d-01ce8b0f790d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-895bab6d-8521-46be-a4c2-ba3257c42fef\">- 2/10(월) ~ 2/12(수) 점검 전: 특수 융합핵 15개 제작 완료</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-561652e2-0e26-4c66-bef4-e63c79475825\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-513c64f9-39d7-4535-aa71-66c69ac41a38\">- 2/12(수) 점검 후 ~ 2/17(일): 특수 융합핵 15개 제작 가능</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d071a353-d739-49c5-90ad-8fd6ba7fed53\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0d01dac7-fd50-4634-82b8-e633350e18c9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bfa57110-f10e-4a86-a271-2bb8e00a0d93\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-66abce35-a722-4901-9366-23a3d58fc366\">※ 2/12(수) 정기 점검 전에 진행되지 않은 제작 횟수는 누적되지 않습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f0812605-3531-41a6-988d-52f1e0683cfa\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-be7de5b9-7382-4067-94c2-338784b10381\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4c3253bc-ae28-42ed-a095-9630cf6f6987\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f96beecd-a564-4993-a077-02666fea0020\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5588724",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5588724"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 3,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 572,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 5579092,
+      "postFeedId": 5645269,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 5588724
+    }
+  }
+}

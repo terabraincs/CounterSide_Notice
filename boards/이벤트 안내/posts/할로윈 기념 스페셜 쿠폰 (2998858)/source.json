@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2998858,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2998858",
+      "title": "할로윈 기념 스페셜 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/VFxC7Rr.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20231031100039",
+      "updatedDate": "20231031100039",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-ef624daa-f63e-4060-ad93-2c1d5c5ebb76\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/VFxC7Rr.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/VFxC7Rr.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"VFxC7Rr.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-0ba7766e-86cd-4bf2-9ab0-11fef0f6cdc8\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-dd75c355-559e-46a5-8d05-e419f28e6963\",\"nodes\":[{\"id\":\"SE-06978ce9-3a71-405e-ab30-910a3f594f4a\",\"value\":\"트릭 오어 스페셜 쿠폰!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1ba1f44d-d5a7-459b-aa6d-a08d48095275\",\"nodes\":[{\"id\":\"SE-2af494dc-dd55-45dc-b2e8-cb410e422198\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7dcae1e3-609a-4998-b387-d2895a723e67\",\"nodes\":[{\"id\":\"SE-35ed866f-4f4d-4bb9-8688-797871a304cf\",\"value\":\"할로윈을 맞아 사장님을 위해 사탕 같이 달콤한 선물을 준비했어요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5df91bf8-8db2-4737-84d5-07eba16b499f\",\"nodes\":[{\"id\":\"SE-053b95a5-e60f-46a5-aaa3-d7255fff975b\",\"value\":\"스페셜 쿠폰과 함께 할로윈도 카운터사이드와 함께하세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3c9c8f6d-a17e-46b5-a755-18ebd5589cd5\",\"nodes\":[{\"id\":\"SE-356919df-081b-4678-929a-830e8c39d503\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c24a0468-3e02-4324-b836-70b9933ac368\",\"nodes\":[{\"id\":\"SE-6e3fc1fc-f1e6-4267-8b52-b05457625c6b\",\"value\":\"▼ 쿠폰 코드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cb5f5f27-8913-473e-8b1c-edd1dbd20349\",\"nodes\":[{\"id\":\"SE-09a17d7a-9d1e-4de1-bdc6-825a9b40a853\",\"value\":\"▷ 23HALLOWEEN1031\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0b160aac-b07d-44a9-b243-ddd74733a056\",\"nodes\":[{\"id\":\"SE-46d85a60-ee43-4b92-9dd2-901a54a5fba4\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aad856f5-6b7f-4a74-ba94-18abb3d389d1\",\"nodes\":[{\"id\":\"SE-e0ea9b0c-75b6-4400-a505-fcfc7816e926\",\"value\":\"▼ 쿠폰 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-845476cc-27c7-4d5d-bf64-da721824104b\",\"nodes\":[{\"id\":\"SE-8f1fc135-6422-48b7-bb2a-39fa3b88f42c\",\"value\":\"▷ 30,000 이터니움\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8bfb230a-c2de-4f43-810e-9f3514aec261\",\"nodes\":[{\"id\":\"SE-722fdd3c-724a-4cfd-8952-328a517ebab8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f78d53d0-e8fb-4d98-ad6a-576fe7912ee8\",\"nodes\":[{\"id\":\"SE-5619a56f-b6cd-4dac-813a-8950accb9904\",\"value\":\"▼ 유효 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aa576f76-145e-4dd5-83f5-3823de15a246\",\"nodes\":[{\"id\":\"SE-292aae3a-20f8-44a6-b76b-343df4b67ccb\",\"value\":\"▷ 2023.11.2(목) 23:59까지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 2,
+      "commentCount": 2,
+      "replyCount": 0,
+      "exposeCount": 2
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2998858",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2998858"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 5301,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2998858
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2998858,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2998858",
+        "title": "할로윈 기념 스페셜 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/VFxC7Rr.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20231031100039",
+        "updatedDate": "20231031100039",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-ef624daa-f63e-4060-ad93-2c1d5c5ebb76\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-ef624daa-f63e-4060-ad93-2c1d5c5ebb76\", \"src\" : \"https://i.imgur.com/VFxC7Rr.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/VFxC7Rr.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-0ba7766e-86cd-4bf2-9ab0-11fef0f6cdc8\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-dd75c355-559e-46a5-8d05-e419f28e6963\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-06978ce9-3a71-405e-ab30-910a3f594f4a\">트릭 오어 스페셜 쿠폰!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1ba1f44d-d5a7-459b-aa6d-a08d48095275\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2af494dc-dd55-45dc-b2e8-cb410e422198\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7dcae1e3-609a-4998-b387-d2895a723e67\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-35ed866f-4f4d-4bb9-8688-797871a304cf\">할로윈을 맞아 사장님을 위해 사탕 같이 달콤한 선물을 준비했어요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5df91bf8-8db2-4737-84d5-07eba16b499f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-053b95a5-e60f-46a5-aaa3-d7255fff975b\">스페셜 쿠폰과 함께 할로윈도 카운터사이드와 함께하세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3c9c8f6d-a17e-46b5-a755-18ebd5589cd5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-356919df-081b-4678-929a-830e8c39d503\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c24a0468-3e02-4324-b836-70b9933ac368\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6e3fc1fc-f1e6-4267-8b52-b05457625c6b\"><b>▼ 쿠폰 코드</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cb5f5f27-8913-473e-8b1c-edd1dbd20349\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-09a17d7a-9d1e-4de1-bdc6-825a9b40a853\">▷ 23HALLOWEEN1031</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0b160aac-b07d-44a9-b243-ddd74733a056\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-46d85a60-ee43-4b92-9dd2-901a54a5fba4\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aad856f5-6b7f-4a74-ba94-18abb3d389d1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e0ea9b0c-75b6-4400-a505-fcfc7816e926\"><b>▼ 쿠폰 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-845476cc-27c7-4d5d-bf64-da721824104b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8f1fc135-6422-48b7-bb2a-39fa3b88f42c\">▷ 30,000 이터니움</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8bfb230a-c2de-4f43-810e-9f3514aec261\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-722fdd3c-724a-4cfd-8952-328a517ebab8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f78d53d0-e8fb-4d98-ad6a-576fe7912ee8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5619a56f-b6cd-4dac-813a-8950accb9904\"><b>▼ 유효 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aa576f76-145e-4dd5-83f5-3823de15a246\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-292aae3a-20f8-44a6-b76b-343df4b67ccb\">▷ 2023.11.2(목) 23:59까지</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 2,
+        "commentCount": 2,
+        "replyCount": 0,
+        "exposeCount": 2
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2998858",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2998858"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 5301,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2987843,
+      "postFeedId": 3000820,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2998858
+    }
+  }
+}

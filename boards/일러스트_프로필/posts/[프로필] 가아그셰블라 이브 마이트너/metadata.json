@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3097591,
+  "folder": "[프로필] 가아그셰블라 이브 마이트너",
+  "local_url": "boards/일러스트_프로필/posts/[프로필] 가아그셰블라 이브 마이트너/index.html",
+  "title": "[프로필] 가아그셰블라 이브 마이트너",
+  "author": "GM 이수연",
+  "created_at": "2023-11-14T17:09:06",
+  "updated_at": "2023-11-14T17:09:06",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3097591",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/lcxXmOT.jpg",
+      "resolved_source_url": "https://i.imgur.com/lcxXmOT.jpg",
+      "asset_path": "assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "bytes": 516721,
+      "sha256": "cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "2f1b6cb45def55c0b8a57c2ae56946a23f16b9c1255e8f274c755d84f6a4c309",
+  "localized_body_sha256": "8dfd70a2081f7a86f75e931a05b670237da393897e3ef0c6897a2cc95e68d848"
+}

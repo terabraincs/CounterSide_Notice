@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576596,
+  "folder": "[웹툰] WINDY - 예스, 마이 로드",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 예스, 마이 로드/index.html",
+  "title": "[웹툰] WINDY - 예스, 마이 로드",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T17:35:16",
+  "updated_at": "2023-02-15T17:35:16",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576596",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzYg/MDAxNjc2NDUwMTA3MjM0.v3-eQaday5gjU7Q7zdoO07f8LgxxHbFyrQNVEaqG_nIg.cEWCcJd9Ne2AfXDxtnJV10cvAtCF6bdCWw88htJ3ZdIg.PNG/3%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzYg/MDAxNjc2NDUwMTA3MjM0.v3-eQaday5gjU7Q7zdoO07f8LgxxHbFyrQNVEaqG_nIg.cEWCcJd9Ne2AfXDxtnJV10cvAtCF6bdCWw88htJ3ZdIg.PNG/3%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1576596-1/c06e2e031c9da6dbfe544ffe8ae09063fe9b4766a3e80e9954735b979f315372.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576596-1/c06e2e031c9da6dbfe544ffe8ae09063fe9b4766a3e80e9954735b979f315372.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576596-1/c06e2e031c9da6dbfe544ffe8ae09063fe9b4766a3e80e9954735b979f315372.png",
+      "bytes": 1216769,
+      "sha256": "c06e2e031c9da6dbfe544ffe8ae09063fe9b4766a3e80e9954735b979f315372",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "0e9397c73a7ff5588c63dcd4957742a41814bbfda936da0b27ceb59fe4d1a33a",
+  "localized_body_sha256": "ca22098cc72ecfec5a19634fbfd873369e73d6f8bee6e680e957191bc5758e67"
+}

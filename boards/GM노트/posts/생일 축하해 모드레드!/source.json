@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 4489464,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-4489464",
+      "title": "생일 축하해 모드레드!",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 7,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/RhyzJ4b.png",
+      "attachCount": 3,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240722100036",
+      "updatedDate": "20240722100036",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J35KJP750AT0TAAA6CPBN9J8\",\"components\":[{\"id\":\"SE-bfced002-6f94-4f97-b65a-2a3f22ef5a90\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/RhyzJ4b.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/RhyzJ4b.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"RhyzJ4b.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-2470fb3c-dbaf-4f71-af82-7c5f6b2dea89\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-7bc17f3e-54ec-41ff-9a93-f5d4d3ba43c3\",\"nodes\":[{\"id\":\"SE-2e5e97ec-8d01-4419-aead-10d760a7d56f\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-74e459ec-021e-4c6e-916b-8b3a1dbf4d43\",\"nodes\":[{\"id\":\"SE-e87597b9-ea32-413c-be53-86ab3367e0fb\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-dcb41bfb-4d72-4f8d-8c01-e780960288e6\",\"nodes\":[{\"id\":\"SE-bba76220-9052-438b-9cf8-f61bab82333f\",\"value\":\"어제는 모르가나, 오늘은 모드레드의 생일입니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4dbd5488-748b-4af9-9a89-9cffc2454977\",\"nodes\":[{\"id\":\"SE-7d65b274-4c56-4f71-9286-037b4662ab59\",\"value\":\"모드레드와 모르가나의 생일 엽서에 축하 메시지를 적어보시는 건 어떨까요?\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4e2506be-ff28-4366-b526-42f6556606f0\",\"nodes\":[{\"id\":\"SE-d20bd2d2-ab36-4c0f-955d-790bbe59714e\",\"src\":\"https://i.imgur.com/gGpq0b8.png\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/gGpq0b8.png\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":559,\"fileName\":\"gGpq0b8.png\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-89b6b1ca-afac-49ac-9942-966319e1080a\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-290adcfc-f6a8-47f3-95dc-aa346f506a13\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/CyL4jEI.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/CyL4jEI.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":557,\"originalWidth\":1814,\"originalHeight\":1205,\"fileName\":\"CyL4jEI.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-6112102f-9b95-42c1-a8ba-8db196c5c43e\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-9e8d7b2d-a8af-4c01-b79a-0f305f15e3db\",\"nodes\":[{\"id\":\"SE-4359295e-f273-480f-bb3b-345005167653\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":252,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 4,
+      "commentCount": 4,
+      "replyCount": 0,
+      "exposeCount": 4
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4489464",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4489464"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 7,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 459,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 4489464
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 4489464,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-4489464",
+        "title": "생일 축하해 모드레드!",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 7,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/RhyzJ4b.png",
+        "attachCount": 3,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240722100036",
+        "updatedDate": "20240722100036",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-bfced002-6f94-4f97-b65a-2a3f22ef5a90\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-bfced002-6f94-4f97-b65a-2a3f22ef5a90\", \"src\" : \"https://i.imgur.com/RhyzJ4b.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/RhyzJ4b.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2470fb3c-dbaf-4f71-af82-7c5f6b2dea89\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7bc17f3e-54ec-41ff-9a93-f5d4d3ba43c3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2e5e97ec-8d01-4419-aead-10d760a7d56f\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-74e459ec-021e-4c6e-916b-8b3a1dbf4d43\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e87597b9-ea32-413c-be53-86ab3367e0fb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-dcb41bfb-4d72-4f8d-8c01-e780960288e6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-bba76220-9052-438b-9cf8-f61bab82333f\">어제는 모르가나, 오늘은 모드레드의 생일입니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4dbd5488-748b-4af9-9a89-9cffc2454977\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7d65b274-4c56-4f71-9286-037b4662ab59\">모드레드와 모르가나의 생일 엽서에 축하 메시지를 적어보시는 건 어떨까요?</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4e2506be-ff28-4366-b526-42f6556606f0\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-d20bd2d2-ab36-4c0f-955d-790bbe59714e\", \"src\" : \"https://i.imgur.com/gGpq0b8.png\", \"originalWidth\" : \"840\", \"originalHeight\" : \"559\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/gGpq0b8.png\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-  se-style-unset \" id=\"SE-89b6b1ca-afac-49ac-9942-966319e1080a\"> </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-290adcfc-f6a8-47f3-95dc-aa346f506a13\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-290adcfc-f6a8-47f3-95dc-aa346f506a13\", \"src\" : \"https://i.imgur.com/CyL4jEI.png\", \"originalWidth\" : \"1814\", \"originalHeight\" : \"1205\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/CyL4jEI.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6112102f-9b95-42c1-a8ba-8db196c5c43e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9e8d7b2d-a8af-4c01-b79a-0f305f15e3db\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-  se-style-unset \" id=\"SE-4359295e-f273-480f-bb3b-345005167653\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 4,
+        "commentCount": 4,
+        "replyCount": 0,
+        "exposeCount": 4
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4489464",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/4489464"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 7,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 459,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 4467915,
+      "postFeedId": 4532913,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 4489464
+    }
+  }
+}

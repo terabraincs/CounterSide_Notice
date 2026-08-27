@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576905,
+  "folder": "[웹툰] 네모가 - 폐허에서 시작하는 이세계 카페생활",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 폐허에서 시작하는 이세계 카페생활/index.html",
+  "title": "[웹툰] 네모가 - 폐허에서 시작하는 이세계 카페생활",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:21:42",
+  "updated_at": "2023-02-15T18:21:42",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576905",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjg1/MDAxNjc2NDUyODY2MzU1.K3H5LrzB_wvlfnJjYXprbtoQ5zRhI2grTViT7LncVDQg.0mh6iACNkwy7eKaSU_yyqVPKfWGCBa_MRGCcoSgG76cg.PNG/11%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjg1/MDAxNjc2NDUyODY2MzU1.K3H5LrzB_wvlfnJjYXprbtoQ5zRhI2grTViT7LncVDQg.0mh6iACNkwy7eKaSU_yyqVPKfWGCBa_MRGCcoSgG76cg.PNG/11%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1576905-1/00de642def0d80818e7c972cc808b8952c36bfce9aa7b24bfb613dfd7cafc8f3.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576905-1/00de642def0d80818e7c972cc808b8952c36bfce9aa7b24bfb613dfd7cafc8f3.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576905-1/00de642def0d80818e7c972cc808b8952c36bfce9aa7b24bfb613dfd7cafc8f3.png",
+      "bytes": 1342079,
+      "sha256": "00de642def0d80818e7c972cc808b8952c36bfce9aa7b24bfb613dfd7cafc8f3",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjU0/MDAxNjc2NDUyODY4MTI2.uCgy_Lyw9PpPb3A05wq3AfZJJGJRJ5QU5Cod-q2mYGUg.2ruVTDbMMhJOrKf9blWbsbJOpmAl19fUbYvs3yzMDQIg.PNG/11%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjU0/MDAxNjc2NDUyODY4MTI2.uCgy_Lyw9PpPb3A05wq3AfZJJGJRJ5QU5Cod-q2mYGUg.2ruVTDbMMhJOrKf9blWbsbJOpmAl19fUbYvs3yzMDQIg.PNG/11%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1576905-2/6e9d505191530cb4aaae94a7d2d05f052548ba28a5b651fbd03711cdbd461c46.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576905-2/6e9d505191530cb4aaae94a7d2d05f052548ba28a5b651fbd03711cdbd461c46.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576905-2/6e9d505191530cb4aaae94a7d2d05f052548ba28a5b651fbd03711cdbd461c46.png",
+      "bytes": 651303,
+      "sha256": "6e9d505191530cb4aaae94a7d2d05f052548ba28a5b651fbd03711cdbd461c46",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "8759807124ce36789deff7d783e462c39d29a89c874c52df34d9b78dc6646a63",
+  "localized_body_sha256": "71299df16121788d974dc262429e5fb70746dbc03ca0a6ae1b47b453c227bf2f"
+}

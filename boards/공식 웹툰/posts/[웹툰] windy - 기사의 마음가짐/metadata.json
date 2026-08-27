@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3343643,
+  "folder": "[웹툰] windy - 기사의 마음가짐",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 기사의 마음가짐/index.html",
+  "title": "[웹툰] windy - 기사의 마음가짐",
+  "author": "GM 이수연",
+  "created_at": "2023-12-27T15:00:50",
+  "updated_at": "2023-12-27T15:00:50",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3343643",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzEyMjdfMjEg/MDAxNzAzNjU2NzIwOTUw.5L0_O_6iEZ04xXxFQdpL2qaxu_KjDjb_3oV-2OFuWcIg.gN8gHgNSDgtirX0jha48SOrBD_Nl_-FHoS_BaC4WT2Mg.PNG/37%ED%99%94_%EC%88%98%EC%A0%95_231031_PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzEyMjdfMjEg/MDAxNzAzNjU2NzIwOTUw.5L0_O_6iEZ04xXxFQdpL2qaxu_KjDjb_3oV-2OFuWcIg.gN8gHgNSDgtirX0jha48SOrBD_Nl_-FHoS_BaC4WT2Mg.PNG/37%ED%99%94_%EC%88%98%EC%A0%95_231031_PNG.png",
+      "asset_path": "assets/24-official-webtoon/3343643-1/f6c5d7ba8134f0aa6b18feaf94b625f63d44edf3fccaa7a9e828ef0d7902db8e.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3343643-1/f6c5d7ba8134f0aa6b18feaf94b625f63d44edf3fccaa7a9e828ef0d7902db8e.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3343643-1/f6c5d7ba8134f0aa6b18feaf94b625f63d44edf3fccaa7a9e828ef0d7902db8e.png",
+      "bytes": 5979330,
+      "sha256": "f6c5d7ba8134f0aa6b18feaf94b625f63d44edf3fccaa7a9e828ef0d7902db8e",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "96d42ba1ac4cc9fc508e769c2d2d3de6f4817b48083e39fa164638989b518e8f",
+  "localized_body_sha256": "270ee719cf749f9594b39941200731a0dd69058c04d401bca029b6927eec07e1"
+}

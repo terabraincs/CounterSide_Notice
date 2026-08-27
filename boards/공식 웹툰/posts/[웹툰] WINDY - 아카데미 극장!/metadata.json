@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576926,
+  "folder": "[웹툰] WINDY - 아카데미 극장!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 아카데미 극장!/index.html",
+  "title": "[웹툰] WINDY - 아카데미 극장!",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:23:38",
+  "updated_at": "2023-02-15T18:23:38",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576926",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTM3/MDAxNjc2NDUzMDA3OTM0.s836H8aV04ZfXBpQuQdC2Jk1Mgkrll1RaT5znr0wF2wg.DjLUyXLpT4FPk2qJDUgGcSIjL0aNBi-A1T8Wv1cykLYg.PNG/10%ED%99%94%EC%99%84%EC%84%B1220827PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTM3/MDAxNjc2NDUzMDA3OTM0.s836H8aV04ZfXBpQuQdC2Jk1Mgkrll1RaT5znr0wF2wg.DjLUyXLpT4FPk2qJDUgGcSIjL0aNBi-A1T8Wv1cykLYg.PNG/10%ED%99%94%EC%99%84%EC%84%B1220827PNG.png",
+      "asset_path": "assets/24-official-webtoon/1576926-1/9452ba20dba9271536fc7c92586f946bf96f76a1e8b638706f2e7a535243eb93.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576926-1/9452ba20dba9271536fc7c92586f946bf96f76a1e8b638706f2e7a535243eb93.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576926-1/9452ba20dba9271536fc7c92586f946bf96f76a1e8b638706f2e7a535243eb93.png",
+      "bytes": 1869657,
+      "sha256": "9452ba20dba9271536fc7c92586f946bf96f76a1e8b638706f2e7a535243eb93",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "2f7b54bc0d68bfc8443af171c64b2ededca4a4bfdae97f7b9f3ae10e69408739",
+  "localized_body_sha256": "0e559c7c4bf8a90ccc8a533bbe0541fa680c2eab7dd4be042083c47c38efa7bc"
+}

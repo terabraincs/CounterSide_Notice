@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544139,
+  "folder": "[웹툰] 순수한 불순물 – 레이드",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 – 레이드/index.html",
+  "title": "[웹툰] 순수한 불순물 – 레이드",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:33:00",
+  "updated_at": "2023-02-08T18:33:00",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544139",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjg4/MDAxNjc1ODQ4NzM4OTUw.EhluRN1CBgbEUceyJ9EHpXgSs3eDLb7qCcrTz5eexRAg.eNuDhzcXBBRmQGxUeh6I75pxX1560vAz4CVyzqq1v8Eg.JPEG/17%ED%99%94%EB%A0%88%EC%9D%B4%EB%93%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjg4/MDAxNjc1ODQ4NzM4OTUw.EhluRN1CBgbEUceyJ9EHpXgSs3eDLb7qCcrTz5eexRAg.eNuDhzcXBBRmQGxUeh6I75pxX1560vAz4CVyzqq1v8Eg.JPEG/17%ED%99%94%EB%A0%88%EC%9D%B4%EB%93%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544139-1/58ecbb5b6ae557e90717979fa0b03382995f805a6190da403bc128eb11c93ac0.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544139-1/58ecbb5b6ae557e90717979fa0b03382995f805a6190da403bc128eb11c93ac0.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544139-1/58ecbb5b6ae557e90717979fa0b03382995f805a6190da403bc128eb11c93ac0.jpg",
+      "bytes": 246065,
+      "sha256": "58ecbb5b6ae557e90717979fa0b03382995f805a6190da403bc128eb11c93ac0",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "b29004b8e92bf75dc1e67a9fbf796a3f0ec5392d79b5dcedf44f8a68d03a79fc",
+  "localized_body_sha256": "afb1c9a8fc643d2363ed96f12968a91cf605ae67865d94349e413b8b1a89fc11"
+}

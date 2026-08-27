@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576731,
+  "folder": "[웹툰] 순수한 불순물 - 포커페이스",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 포커페이스/index.html",
+  "title": "[웹툰] 순수한 불순물 - 포커페이스",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T17:54:59",
+  "updated_at": "2023-02-15T17:54:59",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576731",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQ0/MDAxNjc2NDUxMjg2MjY3.-k1etnhTikkyAbc7iw0__HWGO9PSJGzn6xn_tWQn0lAg.D4W0laZkTFCWz08HnySraf2jkbB9I7AQe089oDTsrwog.JPEG/size171.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQ0/MDAxNjc2NDUxMjg2MjY3.-k1etnhTikkyAbc7iw0__HWGO9PSJGzn6xn_tWQn0lAg.D4W0laZkTFCWz08HnySraf2jkbB9I7AQe089oDTsrwog.JPEG/size171.jpg",
+      "asset_path": "assets/24-official-webtoon/1576731-1/a8a81cc58d3cb5729410be7f03a99ac1f7a07af40275649b176b95e770b9b0a1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576731-1/a8a81cc58d3cb5729410be7f03a99ac1f7a07af40275649b176b95e770b9b0a1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576731-1/a8a81cc58d3cb5729410be7f03a99ac1f7a07af40275649b176b95e770b9b0a1.jpg",
+      "bytes": 163670,
+      "sha256": "a8a81cc58d3cb5729410be7f03a99ac1f7a07af40275649b176b95e770b9b0a1",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "586049f7b6f07e2abacc46ec9e1e20ee44656eb719a00ff310c63b0f62fa99fb",
+  "localized_body_sha256": "9ee5ae6fe4d6cd4d7f4ec3541d120c31567933bfa395608ab42fb6d335b5de8c"
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3061040,
+  "folder": "[웹툰] ZL100 - 감당할 수 있나, 볼까_",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 감당할 수 있나, 볼까_/index.html",
+  "title": "[웹툰] ZL100 - 감당할 수 있나, 볼까?",
+  "author": "GM 이수연",
+  "created_at": "2023-11-08T14:00:33",
+  "updated_at": "2023-11-08T18:21:19",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3061040",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzExMDhfMjY0/MDAxNjk5NDA5MDk5MzEw.JEI0-SqSMJgEYxGSl5qa0WnRH9fcxu-h_HM6NTnTrJgg.VVWf_wevZfqDKk7FuRzMjgLsrNBy5pj6Orv5v86zvSMg.PNG/ZL100_cswebtoon1.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzExMDhfMjY0/MDAxNjk5NDA5MDk5MzEw.JEI0-SqSMJgEYxGSl5qa0WnRH9fcxu-h_HM6NTnTrJgg.VVWf_wevZfqDKk7FuRzMjgLsrNBy5pj6Orv5v86zvSMg.PNG/ZL100_cswebtoon1.png",
+      "asset_path": "assets/24-official-webtoon/3061040-1/08b925ee7fbdeac185fb862e7438eeb35689e31fe55fb68683f5b22c879ec3de.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3061040-1/08b925ee7fbdeac185fb862e7438eeb35689e31fe55fb68683f5b22c879ec3de.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3061040-1/08b925ee7fbdeac185fb862e7438eeb35689e31fe55fb68683f5b22c879ec3de.png",
+      "bytes": 7956105,
+      "sha256": "08b925ee7fbdeac185fb862e7438eeb35689e31fe55fb68683f5b22c879ec3de",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzExMDhfMjI2/MDAxNjk5NDA5MDk3MDc2.sGxbrwreVG2qSy-AHTYTsqRphCTdSWRPiNI_7pKyjJsg.Gf-WhEpDhE0twfWbJCk7a65lgfsUBGk-vcPB6Q8ajg0g.PNG/ZL100_cswebtoon1-2.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzExMDhfMjI2/MDAxNjk5NDA5MDk3MDc2.sGxbrwreVG2qSy-AHTYTsqRphCTdSWRPiNI_7pKyjJsg.Gf-WhEpDhE0twfWbJCk7a65lgfsUBGk-vcPB6Q8ajg0g.PNG/ZL100_cswebtoon1-2.png",
+      "asset_path": "assets/24-official-webtoon/3061040-2/6d47631ec80b49da90b139d37f1eba1b734b62a6cf493b3d4639bf4525daecd8.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3061040-2/6d47631ec80b49da90b139d37f1eba1b734b62a6cf493b3d4639bf4525daecd8.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3061040-2/6d47631ec80b49da90b139d37f1eba1b734b62a6cf493b3d4639bf4525daecd8.png",
+      "bytes": 1241747,
+      "sha256": "6d47631ec80b49da90b139d37f1eba1b734b62a6cf493b3d4639bf4525daecd8",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7e52e0525d2bfdad5fb333d6ce0f66df327237f7dd4f3d46a9ecd291e61cf848",
+  "localized_body_sha256": "53bbf1d080b891b82089235a356556c091877ef5d9bffb0c62668d7a8792d7dc"
+}

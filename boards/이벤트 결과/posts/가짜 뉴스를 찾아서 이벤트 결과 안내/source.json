@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3964745,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3964745",
+      "title": "가짜 뉴스를 찾아서 이벤트 결과 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 2,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/mLZPpZ2.png",
+      "attachCount": 2,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240424150038",
+      "updatedDate": "20240424150038",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HW5671STFFKAK67C71EKZZTN\",\"components\":[{\"id\":\"SE-44a467f8-23b7-4219-902b-eae5d7888a3b\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/mLZPpZ2.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/mLZPpZ2.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"mLZPpZ2.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-6cbe474b-83ff-4c79-85c7-c032f20bf785\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-2347247c-adc7-4d37-a9a9-076a4d749095\",\"nodes\":[{\"id\":\"SE-a10804d6-c6fc-4fcf-870b-77478e8d44b5\",\"value\":\"안녕하세요 사장님!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8222ff2c-5e27-4d5a-bfef-a0c203c0d6ec\",\"nodes\":[{\"id\":\"SE-67691af1-9ccc-4160-ac0c-4e10c31aea6b\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4192eded-65c6-4106-a0e4-0b0f4ddc3982\",\"nodes\":[{\"id\":\"SE-74d489c7-c582-499a-a9b2-38aa75a559c9\",\"value\":\"사장님들께서 도와주신 덕분에 제 4특별 기동수사대가 무사히 임무를 완수할 수 있었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e20cd1c1-deb6-4b35-acae-8bee0bfa691e\",\"nodes\":[{\"id\":\"SE-27198e0e-881b-4027-b32b-d087f2c1989d\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-98e680d7-e19e-4997-b717-4c4943cee071\",\"nodes\":[{\"id\":\"SE-b9aa4688-dad7-4d44-b059-9fefbd42afb5\",\"value\":\"가짜 뉴스 조사를 도와주신 사장님들께 이유미 경정과 강소영 경위를 대신하여 감사 인사드리며, 두 사원이 준비한 선물을 전달해 드립니다\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-16d2e686-f2d6-4561-867a-a85ba9403bfe\",\"nodes\":[{\"id\":\"SE-41830eec-ce6a-4a70-b15e-294c5cc12be0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7cacfe73-992e-4ef0-bc46-c07b6d76b5a1\",\"nodes\":[{\"id\":\"SE-55e53ccf-8cd4-4ab7-bcf8-07b33894c51b\",\"value\":\"도와주신 사장님들 중 14분에게는 특별한 보상도 함께 드리니 참고해 주세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-978e7f14-9987-41b2-a4c6-12605602f569\",\"nodes\":[{\"id\":\"SE-30c713e4-9c06-4b12-9604-252ebf5f7d54\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5414d637-62c1-4786-a4c8-0cf8f68caf09\",\"nodes\":[{\"id\":\"SE-39aba924-37ac-4d57-816c-8ef3e2c37803\",\"value\":\"▣ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs19\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-42e280cd-8479-43ec-8b92-7cdeb3ccee20\",\"value\":\"가짜 뉴스를 찾아서 \",\"style\":{\"fontColor\":\"#222222\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs19\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-8c6eff29-8e13-4ac6-ae66-dc904ca2c932\",\"value\":\"이벤트 결과\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs19\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-dd3a154a-8951-431f-9487-a9be32850144\",\"nodes\":[{\"id\":\"SE-567de1da-cfa5-4e60-b93f-42d4466ef2ef\",\"value\":\"◈ 당첨 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8dcd4764-9ea9-408f-a421-6d9ac3179c9e\",\"nodes\":[{\"id\":\"SE-f1467600-4b13-4ad1-bbf2-5cbff653c17b\",\"value\":\"- 500 쿼츠(14명)\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-6236705c-dd67-4ae1-b74c-f0e459a1eea0\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/OqpbMD4.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/OqpbMD4.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":78,\"originalWidth\":958,\"originalHeight\":89,\"fileName\":\"OqpbMD4.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8f785ad7-3ed5-45ee-b4a6-be9636ca741b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-af8eadbe-c221-4c49-8634-24e614a50082\",\"nodes\":[{\"id\":\"SE-4bdefcea-5801-4833-b9e1-8457fa000123\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0098efea-a7f8-44dc-858a-c709492fd557\",\"nodes\":[{\"id\":\"SE-1a07ce1f-78f9-4023-9f15-4b0f3efaa5b4\",\"value\":\"◈ 참여 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-64d793b3-ac5f-4f33-bb43-1156eb0d307f\",\"nodes\":[{\"id\":\"SE-4cc67d9a-fb19-4822-84fb-931a71e4dc6e\",\"value\":\"- 5,000 이터니움\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-896db996-90bd-43e7-9b55-9588a8ebe5f6\",\"nodes\":[{\"id\":\"SE-c2cec0bf-b61e-4ce9-8a87-3623544be59f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d4d70582-6b9a-40e1-abbb-136681cd4d29\",\"nodes\":[{\"id\":\"SE-6e11973c-839e-4151-b91d-3b5263e671c5\",\"value\":\"◈ 보상 지급 일시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3d2394da-18b6-452c-a8f5-84b1a3f93473\",\"nodes\":[{\"id\":\"SE-aceaa617-ccca-4094-9a24-9671d2234930\",\"value\":\"- 4/24(수) 정기 점검 시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8dcb7959-aa8a-41a7-85d6-2b887ebb5277\",\"nodes\":[{\"id\":\"SE-5952fc1c-3edf-4a7c-91cb-bc586868de8a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3aba00c1-036d-4fe0-bcf7-2c573189dec0\",\"nodes\":[{\"id\":\"SE-97b68eda-86df-4042-8b85-7a7cb856da76\",\"value\":\"* 이벤트 보상은 5/1 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-eee16302-09ab-404d-a7cb-a706bea5f745\",\"nodes\":[{\"id\":\"SE-ac148141-0f53-43a0-8d5f-35ba71256448\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b5e7c236-6671-408b-b598-9a98850bcb13\",\"nodes\":[{\"id\":\"SE-1c277e27-d77a-45ea-8827-fe4cfa58ff68\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b15d5f25-43e1-4a67-9ecd-702b6c4d5f18\",\"nodes\":[{\"id\":\"SE-da4d09b3-379f-4986-b5cc-aed9b6a50a68\",\"value\":\"※ 이벤트 보상은 4/24 (수) 점검 시 지급됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ffc345b0-abab-4a08-819e-200c8a8a4696\",\"nodes\":[{\"id\":\"SE-87722d94-64c8-45e0-8803-71f03fa27b73\",\"value\":\"※ 이벤트 보상은 5/1 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-be153174-6853-419c-af2f-240b05fee91f\",\"nodes\":[{\"id\":\"SE-a38ae5a6-e5ca-4db9-8da6-c3290622d0d9\",\"value\":\"※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6cea2f6c-dd0f-4d9f-ba87-a1d785b15f46\",\"nodes\":[{\"id\":\"SE-e852558a-28a1-416a-8950-0afa7dd078cb\",\"value\":\"※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4eb30f7d-420a-4245-ac50-3b2b539ce6e4\",\"nodes\":[{\"id\":\"SE-354eb448-67ba-44a9-a319-7d19f58ef59a\",\"value\":\"※ 본 이벤트에 명시되지 않은 사항에 대해서는 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-fd8d1035-e0ef-4059-8e44-26040bc40777\",\"value\":\"[카운터사이드 이벤트 정책]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.counterside.com/terms/item/ct/kr/chk/event\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-fc792079-a410-4c95-ba62-d7e480d5a284\",\"value\":\"에 따릅니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-04366b0b-23e8-4914-b615-1768730ad15c\",\"nodes\":[{\"id\":\"SE-283d06dd-22dd-4449-982b-2dd4c2a3b469\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b8f3d1d5-8888-46ac-a9b8-8c1268c3a3b7\",\"nodes\":[{\"id\":\"SE-df859357-8180-46c7-b6c6-8d64a55a7750\",\"value\":\"앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-123fe4af-0eb8-475d-9544-1ac702be9bbf\",\"nodes\":[{\"id\":\"SE-232d3724-612c-4992-a66a-1b1922f5479e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a9782327-e768-4d7b-9239-dd4d87ef7443\",\"nodes\":[{\"id\":\"SE-5fe180c5-ce61-44f8-b906-e8b5b00c5b5d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":87,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3964745",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3964745"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 17,
+      "boardName": "이벤트 결과",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 2,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 201,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3964745
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3964745,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3964745",
+        "title": "가짜 뉴스를 찾아서 이벤트 결과 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 2,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/mLZPpZ2.png",
+        "attachCount": 2,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240424150038",
+        "updatedDate": "20240424150038",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-44a467f8-23b7-4219-902b-eae5d7888a3b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-44a467f8-23b7-4219-902b-eae5d7888a3b\", \"src\" : \"https://i.imgur.com/mLZPpZ2.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/mLZPpZ2.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6cbe474b-83ff-4c79-85c7-c032f20bf785\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2347247c-adc7-4d37-a9a9-076a4d749095\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a10804d6-c6fc-4fcf-870b-77478e8d44b5\">안녕하세요 사장님!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8222ff2c-5e27-4d5a-bfef-a0c203c0d6ec\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-67691af1-9ccc-4160-ac0c-4e10c31aea6b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4192eded-65c6-4106-a0e4-0b0f4ddc3982\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-74d489c7-c582-499a-a9b2-38aa75a559c9\">사장님들께서 도와주신 덕분에 제 4특별 기동수사대가 무사히 임무를 완수할 수 있었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e20cd1c1-deb6-4b35-acae-8bee0bfa691e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-27198e0e-881b-4027-b32b-d087f2c1989d\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-98e680d7-e19e-4997-b717-4c4943cee071\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b9aa4688-dad7-4d44-b059-9fefbd42afb5\">가짜 뉴스 조사를 도와주신 사장님들께 이유미 경정과 강소영 경위를 대신하여 감사 인사드리며, 두 사원이 준비한 선물을 전달해 드립니다</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-16d2e686-f2d6-4561-867a-a85ba9403bfe\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-41830eec-ce6a-4a70-b15e-294c5cc12be0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7cacfe73-992e-4ef0-bc46-c07b6d76b5a1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-55e53ccf-8cd4-4ab7-bcf8-07b33894c51b\">도와주신 사장님들 중 14분에게는 특별한 보상도 함께 드리니 참고해 주세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-978e7f14-9987-41b2-a4c6-12605602f569\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-30c713e4-9c06-4b12-9604-252ebf5f7d54\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5414d637-62c1-4786-a4c8-0cf8f68caf09\"><span style=\"color:#000000;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-39aba924-37ac-4d57-816c-8ef3e2c37803\"><b>▣ </b></span><span style=\"color:#222222;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-42e280cd-8479-43ec-8b92-7cdeb3ccee20\"><b>가짜 뉴스를 찾아서 </b></span><span style=\"color:#000000;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-8c6eff29-8e13-4ac6-ae66-dc904ca2c932\"><b>이벤트 결과</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-dd3a154a-8951-431f-9487-a9be32850144\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-567de1da-cfa5-4e60-b93f-42d4466ef2ef\"><b>◈ 당첨 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8dcd4764-9ea9-408f-a421-6d9ac3179c9e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f1467600-4b13-4ad1-bbf2-5cbff653c17b\">- 500 쿼츠(14명)</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-6236705c-dd67-4ae1-b74c-f0e459a1eea0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-6236705c-dd67-4ae1-b74c-f0e459a1eea0\", \"src\" : \"https://i.imgur.com/OqpbMD4.jpeg\", \"originalWidth\" : \"958\", \"originalHeight\" : \"89\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/OqpbMD4.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8f785ad7-3ed5-45ee-b4a6-be9636ca741b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-af8eadbe-c221-4c49-8634-24e614a50082\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4bdefcea-5801-4833-b9e1-8457fa000123\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0098efea-a7f8-44dc-858a-c709492fd557\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1a07ce1f-78f9-4023-9f15-4b0f3efaa5b4\"><b>◈ 참여 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-64d793b3-ac5f-4f33-bb43-1156eb0d307f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4cc67d9a-fb19-4822-84fb-931a71e4dc6e\">- 5,000 이터니움</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-896db996-90bd-43e7-9b55-9588a8ebe5f6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c2cec0bf-b61e-4ce9-8a87-3623544be59f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d4d70582-6b9a-40e1-abbb-136681cd4d29\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6e11973c-839e-4151-b91d-3b5263e671c5\"><b>◈ 보상 지급 일시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3d2394da-18b6-452c-a8f5-84b1a3f93473\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-aceaa617-ccca-4094-9a24-9671d2234930\">- 4/24(수) 정기 점검 시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8dcb7959-aa8a-41a7-85d6-2b887ebb5277\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5952fc1c-3edf-4a7c-91cb-bc586868de8a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3aba00c1-036d-4fe0-bcf7-2c573189dec0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-97b68eda-86df-4042-8b85-7a7cb856da76\">* 이벤트 보상은 5/1 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-eee16302-09ab-404d-a7cb-a706bea5f745\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ac148141-0f53-43a0-8d5f-35ba71256448\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b5e7c236-6671-408b-b598-9a98850bcb13\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1c277e27-d77a-45ea-8827-fe4cfa58ff68\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b15d5f25-43e1-4a67-9ecd-702b6c4d5f18\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-da4d09b3-379f-4986-b5cc-aed9b6a50a68\">※ 이벤트 보상은 4/24 (수) 점검 시 지급됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ffc345b0-abab-4a08-819e-200c8a8a4696\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-87722d94-64c8-45e0-8803-71f03fa27b73\">※ 이벤트 보상은 5/1 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-be153174-6853-419c-af2f-240b05fee91f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a38ae5a6-e5ca-4db9-8da6-c3290622d0d9\">※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6cea2f6c-dd0f-4d9f-ba87-a1d785b15f46\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e852558a-28a1-416a-8950-0afa7dd078cb\">※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4eb30f7d-420a-4245-ac50-3b2b539ce6e4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-354eb448-67ba-44a9-a319-7d19f58ef59a\">※ 본 이벤트에 명시되지 않은 사항에 대해서는 </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fd8d1035-e0ef-4059-8e44-26040bc40777\"><a href=\"https://www.counterside.com/terms/item/ct/kr/chk/event\" class=\"se-link\" target=\"_blank\"><b>[카운터사이드 이벤트 정책]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fc792079-a410-4c95-ba62-d7e480d5a284\">에 따릅니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-04366b0b-23e8-4914-b615-1768730ad15c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-283d06dd-22dd-4449-982b-2dd4c2a3b469\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b8f3d1d5-8888-46ac-a9b8-8c1268c3a3b7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-df859357-8180-46c7-b6c6-8d64a55a7750\">앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-123fe4af-0eb8-475d-9544-1ac702be9bbf\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-232d3724-612c-4992-a66a-1b1922f5479e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a9782327-e768-4d7b-9239-dd4d87ef7443\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5fe180c5-ce61-44f8-b906-e8b5b00c5b5d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3964745",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3964745"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 17,
+        "boardName": "이벤트 결과",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 2,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 201,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3862952,
+      "postFeedId": 4068219,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3964745
+    }
+  }
+}

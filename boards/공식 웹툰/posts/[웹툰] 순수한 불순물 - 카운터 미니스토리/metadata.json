@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575769,
+  "folder": "[웹툰] 순수한 불순물 - 카운터 미니스토리",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 카운터 미니스토리/index.html",
+  "title": "[웹툰] 순수한 불순물 - 카운터 미니스토리",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T14:58:09",
+  "updated_at": "2023-02-15T14:58:09",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575769",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjk2/MDAxNjc2NDQwNjY1NDg1.EMVBVU0gpgNaJsZ-05tQ7RlmLE17OLVPkkrv5oRKYy0g.ybU2bo5_9X84Fq5iVI7Hw3Gg4n7Yi24_I5bLvOvr_2Ug.JPEG/200401_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_3%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjk2/MDAxNjc2NDQwNjY1NDg1.EMVBVU0gpgNaJsZ-05tQ7RlmLE17OLVPkkrv5oRKYy0g.ybU2bo5_9X84Fq5iVI7Hw3Gg4n7Yi24_I5bLvOvr_2Ug.JPEG/200401_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_3%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575769-1/8669ffaa38cd23025411e3db42f2522a662e6a069c7adf467d9760b117af148a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575769-1/8669ffaa38cd23025411e3db42f2522a662e6a069c7adf467d9760b117af148a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575769-1/8669ffaa38cd23025411e3db42f2522a662e6a069c7adf467d9760b117af148a.jpg",
+      "bytes": 2110515,
+      "sha256": "8669ffaa38cd23025411e3db42f2522a662e6a069c7adf467d9760b117af148a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "5b49418165ecdf3f1c5f0886c500695c247a7c9bf68fcce43d8b2bcaa1805210",
+  "localized_body_sha256": "646058f9545280cb199ef9025ae46e4a4897665052baf793d79ba47408136cf6"
+}

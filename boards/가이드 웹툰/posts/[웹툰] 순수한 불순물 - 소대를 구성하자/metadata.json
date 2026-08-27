@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544071,
+  "folder": "[웹툰] 순수한 불순물 - 소대를 구성하자",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 소대를 구성하자/index.html",
+  "title": "[웹툰] 순수한 불순물 - 소대를 구성하자",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:18:36",
+  "updated_at": "2023-02-08T18:18:36",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544071",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjI2/MDAxNjc1ODQ3ODkzOTYy.uVT4THgkXrci5jvvFn-yhf02xhveXoRGR5qzjSeMz2Ug.MBRj6807OGaFcQd3foa6eJ7i_W0ZrpA9igTK4AmvhUIg.JPEG/%EC%86%8C%EB%8C%80%EB%A5%BC_%EA%B5%AC%EC%84%B1%ED%95%98%EC%9E%90.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjI2/MDAxNjc1ODQ3ODkzOTYy.uVT4THgkXrci5jvvFn-yhf02xhveXoRGR5qzjSeMz2Ug.MBRj6807OGaFcQd3foa6eJ7i_W0ZrpA9igTK4AmvhUIg.JPEG/%EC%86%8C%EB%8C%80%EB%A5%BC_%EA%B5%AC%EC%84%B1%ED%95%98%EC%9E%90.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544071-1/81b1b2f94e41ac82dc01340ff9b00fceb19dd0bd614976b021c1f5cf02a891f7.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544071-1/81b1b2f94e41ac82dc01340ff9b00fceb19dd0bd614976b021c1f5cf02a891f7.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544071-1/81b1b2f94e41ac82dc01340ff9b00fceb19dd0bd614976b021c1f5cf02a891f7.jpg",
+      "bytes": 202727,
+      "sha256": "81b1b2f94e41ac82dc01340ff9b00fceb19dd0bd614976b021c1f5cf02a891f7",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f04a0aa62d23f80b463f42799965347ecc23ca792554d3e4a25311473d98f6c0",
+  "localized_body_sha256": "ec689e1d9b9362e79be5ef8aa03b4c67fc1415cbb5fdf0050be3304b03a13480"
+}

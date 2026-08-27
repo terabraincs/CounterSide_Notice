@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575819,
+  "folder": "[웹툰] MMM - 시험왕 힐데",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] MMM - 시험왕 힐데/index.html",
+  "title": "[웹툰] MMM - 시험왕 힐데",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:06:32",
+  "updated_at": "2023-02-15T15:06:32",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575819",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDEg/MDAxNjc2NDQxMTY5MDgw.GeUiq4wTUwJZpdjhnDw7fHdcO1X2bxhRuwkZbBfv5csg.n5ShbIlXiRDMKK9sM_Zsce2_Yg3bOnCWeSWP9EaQxOsg.JPEG/200422_MMM_%EC%9B%B9%ED%88%B0_1%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDEg/MDAxNjc2NDQxMTY5MDgw.GeUiq4wTUwJZpdjhnDw7fHdcO1X2bxhRuwkZbBfv5csg.n5ShbIlXiRDMKK9sM_Zsce2_Yg3bOnCWeSWP9EaQxOsg.JPEG/200422_MMM_%EC%9B%B9%ED%88%B0_1%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575819-1/da5dd9d9f0d00e2432027b9f9e29fd7a7b50c284f99eb7104b4a9f369477877c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575819-1/da5dd9d9f0d00e2432027b9f9e29fd7a7b50c284f99eb7104b4a9f369477877c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575819-1/da5dd9d9f0d00e2432027b9f9e29fd7a7b50c284f99eb7104b4a9f369477877c.jpg",
+      "bytes": 6926916,
+      "sha256": "da5dd9d9f0d00e2432027b9f9e29fd7a7b50c284f99eb7104b4a9f369477877c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "79def73bb3213ff5c34d367c25c910a9e78f7c7889f80567ebfce1a0a52dea24",
+  "localized_body_sha256": "5677740eb3519c3179773d708c019fd1ffa9e090a146be5c280bfddfadc16b81"
+}

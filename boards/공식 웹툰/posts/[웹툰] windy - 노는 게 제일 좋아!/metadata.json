@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3104042,
+  "folder": "[웹툰] windy - 노는 게 제일 좋아!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 노는 게 제일 좋아!/index.html",
+  "title": "[웹툰] windy - 노는 게 제일 좋아!",
+  "author": "GM 이수연",
+  "created_at": "2023-11-15T14:00:34",
+  "updated_at": "2023-11-15T14:00:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3104042",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/3bC3xU6.jpg",
+      "resolved_source_url": "https://i.imgur.com/3bC3xU6.jpg",
+      "asset_path": "assets/24-official-webtoon/3104042-1/c1c6ec6d9640181e31f8ed90f99c0476a1dcf4633f8c6c645917bd1ccc105c55.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3104042-1/c1c6ec6d9640181e31f8ed90f99c0476a1dcf4633f8c6c645917bd1ccc105c55.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3104042-1/c1c6ec6d9640181e31f8ed90f99c0476a1dcf4633f8c6c645917bd1ccc105c55.jpg",
+      "bytes": 969478,
+      "sha256": "c1c6ec6d9640181e31f8ed90f99c0476a1dcf4633f8c6c645917bd1ccc105c55",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "057f6d7b4b10b47a4a2298e88442cb80bb06dd05c7f2c45f8ab818b65b47121f",
+  "localized_body_sha256": "03e77f1103fe7c70fb8c3d4365aab7670b90ec0e76ecd0cc67b7e3c9b7b325f2"
+}

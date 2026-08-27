@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3987050,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3987050",
+      "title": "4/30(화) 서버 안정화 작업 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 9,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/lNQkaf8.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240429180052",
+      "updatedDate": "20240429180052",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HWMFAYQRCW8P4C6KFAYBA1JJ\",\"components\":[{\"id\":\"SE-a4cd89cf-1d8b-435d-a3b4-1c07eda746b6\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/lNQkaf8.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/lNQkaf8.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"lNQkaf8.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-6a583777-57e9-4c03-9c2f-2a000615cc08\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-dce03de7-81e4-4b37-9070-aec26f2ff4d7\",\"nodes\":[{\"id\":\"SE-4ecb584c-17e7-4185-82bd-f746f0373cdc\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1743d832-edc4-45b2-b43b-fb13e08a81d6\",\"nodes\":[{\"id\":\"SE-409fd5d4-1454-4188-9e0f-3fc4190beaf2\",\"value\":\"카운터사이드 라이브서비스팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-995e8977-02b4-4862-ab9a-242e8eb39734\",\"nodes\":[{\"id\":\"SE-0c2f6bc8-f8eb-4f46-90ac-3a8069677376\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3f573125-f5c1-4a2b-a8c5-b370c8e8dacd\",\"nodes\":[{\"id\":\"SE-51a81c56-a8ce-41e6-914b-c22a32be3a81\",\"value\":\"2024년 4월 30일(화), 더 안정적인 서비스를 제공해 드리기 위한 서버 안정화 작업이 진행될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0a2fcaec-2b35-4305-a98f-6648a762214e\",\"nodes\":[{\"id\":\"SE-a6e1a5ee-66c2-45b2-9761-f014870d2721\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3fb4c333-ea2e-427f-8ebc-97614f571c5e\",\"nodes\":[{\"id\":\"SE-0be6a3df-ab65-46c2-b325-bbb71848a83b\",\"value\":\"서버 안정화 작업 진행 중 일시적인 순단 현상이 발생할 수 있는 점 양해 부탁드리며, 자세한 사항은 아래 내용을 참고해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-869648da-9cd4-4410-b367-60e574f18fc6\",\"nodes\":[{\"id\":\"SE-dbd00d27-ab32-4dc8-b141-c32cbbef622b\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ef800a1c-2c43-4b9a-b1ec-c94d1059b1f5\",\"nodes\":[{\"id\":\"SE-5bb68afb-d410-45a9-b56f-26a18014892c\",\"value\":\"[4/30(화) 서버 안정화 작업 안내]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6e877119-fc58-4579-8400-e15fcaa88e4d\",\"nodes\":[{\"id\":\"SE-18035559-c9b3-46f8-9ac2-d3546418d075\",\"value\":\"▣ 시간:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-b5f332a5-f3f6-447b-afb6-53f00c9972e4\",\"value\":\" 4/30(화) 11시 ~ 14시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-828beed9-0fd4-4209-993b-c3e1020eefd9\",\"nodes\":[{\"id\":\"SE-6a20ab8d-d01b-49dd-85e3-77208fc0c360\",\"value\":\"▣ 영향:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-ab797039-0303-4285-9dca-2e534629dce3\",\"value\":\" 작업 진행 중 일시적인 순단 현상이 발생할 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ba040113-e28e-4661-a121-bea2f4613ec4\",\"nodes\":[{\"id\":\"SE-3cc9f080-83ae-45ae-8493-42e5921970f2\",\"value\":\"▣ 내용: \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-9e3ae5a1-f08c-4344-ac9a-bc534560ae49\",\"value\":\"서버 안정화\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-29b55d0c-f8d8-46e4-98da-d8932716d8ad\",\"nodes\":[{\"id\":\"SE-87a9ab40-79ee-4981-a746-7e77855df3a5\",\"value\":\"▣ 보상: \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-4c76e1c1-2a8c-4def-92c2-908367911d5a\",\"value\":\"20,000 크레딧, 채용계약서 3개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-098d4060-0a50-4340-9856-49c2fa77927e\",\"nodes\":[{\"id\":\"SE-bfcb7153-af68-4d1c-8e2c-f38b355957d4\",\"value\":\"▣ 보상 지급 일시: \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-3aada09b-86ef-4154-addc-dacd33d25446\",\"value\":\"서버 안정화 작업 완료 시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3dd03f5f-72de-44f9-bf04-325b724ddfa0\",\"nodes\":[{\"id\":\"SE-fc863784-1542-4247-81ea-277ce20fce29\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d87db131-2394-405e-ac8e-2b94e4e831d3\",\"nodes\":[{\"id\":\"SE-255a6c23-7797-4613-b4d3-5a22c8c17a71\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1f3d9609-9309-4edf-8fd5-98be2b70372e\",\"nodes\":[{\"id\":\"SE-ef71ec93-3778-4f6b-83b5-d3f847b6b79b\",\"value\":\"- 작업 상황에 따라 일정이 변경될 수 있으며, 변동 사항이 있는 경우 해당 공지로 추가 안내를 드리겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8a2ca0f7-3fe2-4fa5-8e09-c41ec708be6c\",\"nodes\":[{\"id\":\"SE-beae0cbd-9a3a-4027-a23a-9ae7b819065d\",\"value\":\"- 작업 시간은 내부 사정에 따라 변경될 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ca9676b3-97c1-4b89-bb65-826db2927c5d\",\"nodes\":[{\"id\":\"SE-5af5c2fd-75bd-4977-a559-215a395d846d\",\"value\":\"- 보상은 2024.5.2(목) 23:59까지 접속 시 우편함으로 지급됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":10,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3987050",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3987050"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 9,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 373,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3987050
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3987050,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3987050",
+        "title": "4/30(화) 서버 안정화 작업 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 9,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/lNQkaf8.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240429180052",
+        "updatedDate": "20240429180052",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a4cd89cf-1d8b-435d-a3b4-1c07eda746b6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a4cd89cf-1d8b-435d-a3b4-1c07eda746b6\", \"src\" : \"https://i.imgur.com/lNQkaf8.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/lNQkaf8.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6a583777-57e9-4c03-9c2f-2a000615cc08\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-dce03de7-81e4-4b37-9070-aec26f2ff4d7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4ecb584c-17e7-4185-82bd-f746f0373cdc\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1743d832-edc4-45b2-b43b-fb13e08a81d6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-409fd5d4-1454-4188-9e0f-3fc4190beaf2\">카운터사이드 라이브서비스팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-995e8977-02b4-4862-ab9a-242e8eb39734\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0c2f6bc8-f8eb-4f46-90ac-3a8069677376\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3f573125-f5c1-4a2b-a8c5-b370c8e8dacd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-51a81c56-a8ce-41e6-914b-c22a32be3a81\">2024년 4월 30일(화), 더 안정적인 서비스를 제공해 드리기 위한 서버 안정화 작업이 진행될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0a2fcaec-2b35-4305-a98f-6648a762214e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a6e1a5ee-66c2-45b2-9761-f014870d2721\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3fb4c333-ea2e-427f-8ebc-97614f571c5e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0be6a3df-ab65-46c2-b325-bbb71848a83b\">서버 안정화 작업 진행 중 일시적인 순단 현상이 발생할 수 있는 점 양해 부탁드리며, 자세한 사항은 아래 내용을 참고해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-869648da-9cd4-4410-b367-60e574f18fc6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-dbd00d27-ab32-4dc8-b141-c32cbbef622b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ef800a1c-2c43-4b9a-b1ec-c94d1059b1f5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5bb68afb-d410-45a9-b56f-26a18014892c\"><b>[4/30(화) 서버 안정화 작업 안내]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6e877119-fc58-4579-8400-e15fcaa88e4d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-18035559-c9b3-46f8-9ac2-d3546418d075\"><b>▣ 시간:</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b5f332a5-f3f6-447b-afb6-53f00c9972e4\"> 4/30(화) 11시 ~ 14시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-828beed9-0fd4-4209-993b-c3e1020eefd9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6a20ab8d-d01b-49dd-85e3-77208fc0c360\"><b>▣ 영향:</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ab797039-0303-4285-9dca-2e534629dce3\"> 작업 진행 중 일시적인 순단 현상이 발생할 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ba040113-e28e-4661-a121-bea2f4613ec4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3cc9f080-83ae-45ae-8493-42e5921970f2\"><b>▣ 내용: </b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9e3ae5a1-f08c-4344-ac9a-bc534560ae49\">서버 안정화</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-29b55d0c-f8d8-46e4-98da-d8932716d8ad\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-87a9ab40-79ee-4981-a746-7e77855df3a5\"><b>▣ 보상: </b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4c76e1c1-2a8c-4def-92c2-908367911d5a\">20,000 크레딧, 채용계약서 3개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-098d4060-0a50-4340-9856-49c2fa77927e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-bfcb7153-af68-4d1c-8e2c-f38b355957d4\"><b>▣ 보상 지급 일시: </b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3aada09b-86ef-4154-addc-dacd33d25446\">서버 안정화 작업 완료 시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3dd03f5f-72de-44f9-bf04-325b724ddfa0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-fc863784-1542-4247-81ea-277ce20fce29\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d87db131-2394-405e-ac8e-2b94e4e831d3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-255a6c23-7797-4613-b4d3-5a22c8c17a71\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1f3d9609-9309-4edf-8fd5-98be2b70372e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ef71ec93-3778-4f6b-83b5-d3f847b6b79b\">- 작업 상황에 따라 일정이 변경될 수 있으며, 변동 사항이 있는 경우 해당 공지로 추가 안내를 드리겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8a2ca0f7-3fe2-4fa5-8e09-c41ec708be6c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-beae0cbd-9a3a-4027-a23a-9ae7b819065d\">- 작업 시간은 내부 사정에 따라 변경될 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ca9676b3-97c1-4b89-bb65-826db2927c5d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5af5c2fd-75bd-4977-a559-215a395d846d\">- 보상은 2024.5.2(목) 23:59까지 접속 시 우편함으로 지급됩니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3987050",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3987050"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 9,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 373,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3987048,
+      "postFeedId": 4029116,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3987050
+    }
+  }
+}

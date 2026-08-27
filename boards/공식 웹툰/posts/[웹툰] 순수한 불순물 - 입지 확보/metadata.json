@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576822,
+  "folder": "[웹툰] 순수한 불순물 - 입지 확보",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 입지 확보/index.html",
+  "title": "[웹툰] 순수한 불순물 - 입지 확보",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:08:29",
+  "updated_at": "2023-02-15T18:08:29",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576822",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI3/MDAxNjc2NDUyMTAzMjg4.-I0THYuVd2UwT7HaOc6qWXesi-qkT1Z_zj9GrI7Vf9Mg.WfdwXbeIfoxnlkTYc_rksbkbIMpV76yT3_CDfZhuDTYg.JPEG/size18.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI3/MDAxNjc2NDUyMTAzMjg4.-I0THYuVd2UwT7HaOc6qWXesi-qkT1Z_zj9GrI7Vf9Mg.WfdwXbeIfoxnlkTYc_rksbkbIMpV76yT3_CDfZhuDTYg.JPEG/size18.jpg",
+      "asset_path": "assets/24-official-webtoon/1576822-1/114f090c0ebecf46e1e964c4d48df1a60f53a083736af7e2c6215565456094f6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576822-1/114f090c0ebecf46e1e964c4d48df1a60f53a083736af7e2c6215565456094f6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576822-1/114f090c0ebecf46e1e964c4d48df1a60f53a083736af7e2c6215565456094f6.jpg",
+      "bytes": 162186,
+      "sha256": "114f090c0ebecf46e1e964c4d48df1a60f53a083736af7e2c6215565456094f6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f4f919c635ba9984a73475d72f3fc3af03902cedde5d51f5fef9aff5017fdebe",
+  "localized_body_sha256": "8c999e44210e948a3bd63c024f5a0410db1202a4fbaf4ef63bfeecea227ac898"
+}

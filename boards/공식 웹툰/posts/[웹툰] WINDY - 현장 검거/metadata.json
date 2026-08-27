@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1761601,
+  "folder": "[웹툰] WINDY - 현장 검거",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 현장 검거/index.html",
+  "title": "[웹툰] WINDY - 현장 검거",
+  "author": "GM 이수연",
+  "created_at": "2023-04-02T16:00:34",
+  "updated_at": "2023-04-02T16:00:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1761601",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMzBfMTk2/MDAxNjgwMTg1MzQ5Mjgw.ljywGlx42BRLadpBvI8GEKJEH5AjxB8rxUj6__4jpGYg.ZPpBg4wMOIPwTZCjsQA8F9vHDNAGibCHUH4i69DdNZQg.JPEG/%ED%98%84%EC%9E%A5_%EA%B2%80%EA%B1%B0.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMzBfMTk2/MDAxNjgwMTg1MzQ5Mjgw.ljywGlx42BRLadpBvI8GEKJEH5AjxB8rxUj6__4jpGYg.ZPpBg4wMOIPwTZCjsQA8F9vHDNAGibCHUH4i69DdNZQg.JPEG/%ED%98%84%EC%9E%A5_%EA%B2%80%EA%B1%B0.jpg",
+      "asset_path": "assets/24-official-webtoon/1761601-1/93d9a40a377d82732f705d3633eaf9ec79426df0fb24e0a37b9a3f05a2ee2da6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1761601-1/93d9a40a377d82732f705d3633eaf9ec79426df0fb24e0a37b9a3f05a2ee2da6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1761601-1/93d9a40a377d82732f705d3633eaf9ec79426df0fb24e0a37b9a3f05a2ee2da6.jpg",
+      "bytes": 4090930,
+      "sha256": "93d9a40a377d82732f705d3633eaf9ec79426df0fb24e0a37b9a3f05a2ee2da6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "41ac6725b7e8d108fc1058e1f172579395ceb73380f67e1e1a302c209a5654eb",
+  "localized_body_sha256": "26287d5231f84605eb77881c291ee29a7b3bddebd1b5286c3161ed647cc4f136"
+}

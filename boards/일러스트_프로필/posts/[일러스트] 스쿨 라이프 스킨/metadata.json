@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675486,
+  "folder": "[일러스트] 스쿨 라이프 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 스쿨 라이프 스킨/index.html",
+  "title": "[일러스트] 스쿨 라이프 스킨",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:42:31",
+  "updated_at": "2023-03-10T14:42:31",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675486",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTgw/MDAxNjc4MzcwNjE5NzQ5._cIDSK41eOBlKmT303mRc9HZTznxX-3taY5Ns8qikz4g.RfrJ0EQbQ-eOEVkox5dGMrDdupKTgT7hE0azDVuGTE4g.PNG/%EC%9D%B4%EC%88%98%EC%97%B0_%EC%8A%A4%EC%BF%A8_%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%8A%A4%ED%82%A8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTgw/MDAxNjc4MzcwNjE5NzQ5._cIDSK41eOBlKmT303mRc9HZTznxX-3taY5Ns8qikz4g.RfrJ0EQbQ-eOEVkox5dGMrDdupKTgT7hE0azDVuGTE4g.PNG/%EC%9D%B4%EC%88%98%EC%97%B0_%EC%8A%A4%EC%BF%A8_%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%8A%A4%ED%82%A8.png",
+      "asset_path": "assets/30-illustration-profile/1675486-1/f10013ba13ae8fc0d38e7ae2846cbb499b91df26b580295638fa184e5b4f9241.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675486-1/f10013ba13ae8fc0d38e7ae2846cbb499b91df26b580295638fa184e5b4f9241.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675486-1/f10013ba13ae8fc0d38e7ae2846cbb499b91df26b580295638fa184e5b4f9241.png",
+      "bytes": 3598288,
+      "sha256": "f10013ba13ae8fc0d38e7ae2846cbb499b91df26b580295638fa184e5b4f9241",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfNzMg/MDAxNjc4MzcwNjI5MjA2.THKIXx-Bh-srclbAK9WM1UvFNqSpaQl0f67z_fal2wgg.dsC-JXxE5pZN3WQlZlfFq2LE4SXtIqPkbX0fui5w1CUg.PNG/%EC%83%AC%EB%A1%AF_%EC%8A%A4%EC%BF%A8_%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%8A%A4%ED%82%A8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfNzMg/MDAxNjc4MzcwNjI5MjA2.THKIXx-Bh-srclbAK9WM1UvFNqSpaQl0f67z_fal2wgg.dsC-JXxE5pZN3WQlZlfFq2LE4SXtIqPkbX0fui5w1CUg.PNG/%EC%83%AC%EB%A1%AF_%EC%8A%A4%EC%BF%A8_%EB%9D%BC%EC%9D%B4%ED%94%84_%EC%8A%A4%ED%82%A8.png",
+      "asset_path": "assets/30-illustration-profile/1675486-2/dbdcec439f3e8ecf317c5f1212ae86f59e03ed92ddc50681f2e97c3adcf70036.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675486-2/dbdcec439f3e8ecf317c5f1212ae86f59e03ed92ddc50681f2e97c3adcf70036.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675486-2/dbdcec439f3e8ecf317c5f1212ae86f59e03ed92ddc50681f2e97c3adcf70036.png",
+      "bytes": 1738608,
+      "sha256": "dbdcec439f3e8ecf317c5f1212ae86f59e03ed92ddc50681f2e97c3adcf70036",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "16cdb5cb3e25bc0ed80acf6260136cd1da49558b80147540e1fa248ba413077e",
+  "localized_body_sha256": "5fa1589721e96ea49f20d5023c6d08b6b36c620d48de469468e7ca729a5a261f"
+}

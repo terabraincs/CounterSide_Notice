@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1577696,
+  "folder": "[웹툰] 네모가 - 햄버거를 뿌려라",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 햄버거를 뿌려라/index.html",
+  "title": "[웹툰] 네모가 - 햄버거를 뿌려라",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T20:21:42",
+  "updated_at": "2023-02-15T20:21:42",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577696",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQz/MDAxNjc2NDYwMDc5NTcx.ynW5oRpykOlEYuNvfHHWgtI_c7jmP7nUi14aUScVv08g.MDK0TfL94QckzIyDCxbXMNVAyqwGRhYwel5KhsoiaUog.PNG/16%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQz/MDAxNjc2NDYwMDc5NTcx.ynW5oRpykOlEYuNvfHHWgtI_c7jmP7nUi14aUScVv08g.MDK0TfL94QckzIyDCxbXMNVAyqwGRhYwel5KhsoiaUog.PNG/16%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1577696-1/c9b7ac0808f84580d4fe31e372d2b6cc8608ce384e4e212b94fca59015215f60.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577696-1/c9b7ac0808f84580d4fe31e372d2b6cc8608ce384e4e212b94fca59015215f60.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577696-1/c9b7ac0808f84580d4fe31e372d2b6cc8608ce384e4e212b94fca59015215f60.png",
+      "bytes": 1393620,
+      "sha256": "c9b7ac0808f84580d4fe31e372d2b6cc8608ce384e4e212b94fca59015215f60",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjAz/MDAxNjc2NDYwMDgyMzA1.c01mnX-SEugFDCNJSAbd0ck33YmZ2MFTJhRdD4WriKQg.L1DzVaxsMj7RXsAVwt1fWbdPkMg0v7Os_3N2qyV_qyMg.PNG/16%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjAz/MDAxNjc2NDYwMDgyMzA1.c01mnX-SEugFDCNJSAbd0ck33YmZ2MFTJhRdD4WriKQg.L1DzVaxsMj7RXsAVwt1fWbdPkMg0v7Os_3N2qyV_qyMg.PNG/16%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1577696-2/fa55d90efc8e6705cf2b2ece340a2f85670403126a4a78214f91e092bbe1a9b2.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577696-2/fa55d90efc8e6705cf2b2ece340a2f85670403126a4a78214f91e092bbe1a9b2.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577696-2/fa55d90efc8e6705cf2b2ece340a2f85670403126a4a78214f91e092bbe1a9b2.png",
+      "bytes": 372248,
+      "sha256": "fa55d90efc8e6705cf2b2ece340a2f85670403126a4a78214f91e092bbe1a9b2",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7c0886fb2b516d73b57c3a03b41a01b962a448855570c784a812d3d1e894a20f",
+  "localized_body_sha256": "f72636e6a7e1ea03885b2df10b14cbcb2b777bdb209844bba2ffd1d18f13e829"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 5383455,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-5383455",
+      "title": "성야의 쇼콜라 무스 케이크 사건 기념 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 10,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/Qmd0uMM.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20241229100056",
+      "updatedDate": "20241229100056",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JG3BKA66HD2CE42HK40C8M85\",\"components\":[{\"id\":\"SE-5d47ed53-76ce-4ded-94f5-55bdc6e4547a\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/Qmd0uMM.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/Qmd0uMM.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"Qmd0uMM.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-687753e5-ac15-40d9-b9cc-666023fba1e2\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-92670119-b486-40d1-94c0-d2054913ceec\",\"nodes\":[{\"id\":\"SE-e384bd16-adf1-4e85-8b21-115436238ba6\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2646de6d-a4e5-4cec-919a-c0627ab37614\",\"nodes\":[{\"id\":\"SE-f7e9781c-7de4-4a9f-ba94-aa5135731917\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4bb0f21f-adee-4363-a3f5-860540a29646\",\"nodes\":[{\"id\":\"SE-82d50e87-58d1-4a16-899c-cd0e5bb915aa\",\"value\":\"[성야의 쇼콜라 무스 케이크 사건] 업데이트를 기념하여 특별한 선물을 준비했어요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ee583c57-9d4f-4c3e-a47c-b3bc5a474ad4\",\"nodes\":[{\"id\":\"SE-2a464484-781b-4341-a2d6-f19553d97839\",\"value\":\"꼭 유효기간 안에 사용해 주세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5da4d454-4360-46ad-bcce-af96547f4f8f\",\"nodes\":[{\"id\":\"SE-f16bbe5c-4e8e-4c5c-89d7-8cafd56eb348\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ba6de83f-433d-4a22-be01-32c7e67daaf2\",\"nodes\":[{\"id\":\"SE-1528da7a-c39e-4d0b-8de0-48dc30bb6b2d\",\"value\":\"▼ 쿠폰 코드\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-34f8a41f-3fa8-4273-9cc0-4480825c9d82\",\"nodes\":[{\"id\":\"SE-5006f226-cb9f-41d9-ba11-af1d9f24cde0\",\"value\":\"▷ LAST24CPNSPTCS\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6b1a51a2-2956-459e-a93d-7063236876ec\",\"nodes\":[{\"id\":\"SE-12ab2a44-39df-400e-91f4-65de5adae7e1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-117952cc-6eb1-4154-8b18-5b70f7007953\",\"nodes\":[{\"id\":\"SE-1f3c244e-f2dd-4e1d-bffd-535a2bb042eb\",\"value\":\"▼ 쿠폰 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-104c4ca1-4aab-4e95-a361-1f6124115c96\",\"nodes\":[{\"id\":\"SE-6de2d54f-6b5b-4fca-bbab-ece05707eebc\",\"value\":\"▷ 초정밀 강화 모듈 75개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fd32d88b-b0a1-4c72-9601-b18676663f9c\",\"nodes\":[{\"id\":\"SE-fbc327e6-7b0e-44b7-9cdf-891d9c5f1d47\",\"value\":\"▷ 하이 테크 보드 150개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d8a355e4-d530-4669-832d-f80ffe712d41\",\"nodes\":[{\"id\":\"SE-580771b6-4370-44b7-a9f8-1d46fbbcdf5c\",\"value\":\"▷ 정예 장비 소재 200개\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-43e695a3-4bcc-47a8-a607-ae0ac19e82ff\",\"nodes\":[{\"id\":\"SE-ce23307e-99eb-4b9c-9cc0-1dd1a13d2a85\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e7841198-c89f-4624-b6c3-ea669b5d6bd3\",\"nodes\":[{\"id\":\"SE-f18f33d5-2306-43ba-8450-ae7530c70d5a\",\"value\":\"▼ 유효 기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cc5246ef-8028-4336-815b-723d452db290\",\"nodes\":[{\"id\":\"SE-8c85d7c0-d48a-4eef-8891-190d75eaeee5\",\"value\":\"▷ 2025.1.7(화) 23:59까지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":22,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5383455",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5383455"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 10,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1079,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 5383455
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 5383455,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-5383455",
+        "title": "성야의 쇼콜라 무스 케이크 사건 기념 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 10,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/Qmd0uMM.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20241229100056",
+        "updatedDate": "20241229100056",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5d47ed53-76ce-4ded-94f5-55bdc6e4547a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-5d47ed53-76ce-4ded-94f5-55bdc6e4547a\", \"src\" : \"https://i.imgur.com/Qmd0uMM.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/Qmd0uMM.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-687753e5-ac15-40d9-b9cc-666023fba1e2\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-92670119-b486-40d1-94c0-d2054913ceec\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e384bd16-adf1-4e85-8b21-115436238ba6\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2646de6d-a4e5-4cec-919a-c0627ab37614\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f7e9781c-7de4-4a9f-ba94-aa5135731917\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4bb0f21f-adee-4363-a3f5-860540a29646\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-82d50e87-58d1-4a16-899c-cd0e5bb915aa\">[성야의 쇼콜라 무스 케이크 사건] 업데이트를 기념하여 특별한 선물을 준비했어요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ee583c57-9d4f-4c3e-a47c-b3bc5a474ad4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2a464484-781b-4341-a2d6-f19553d97839\">꼭 유효기간 안에 사용해 주세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5da4d454-4360-46ad-bcce-af96547f4f8f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f16bbe5c-4e8e-4c5c-89d7-8cafd56eb348\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ba6de83f-433d-4a22-be01-32c7e67daaf2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1528da7a-c39e-4d0b-8de0-48dc30bb6b2d\"><b>▼ 쿠폰 코드</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-34f8a41f-3fa8-4273-9cc0-4480825c9d82\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5006f226-cb9f-41d9-ba11-af1d9f24cde0\">▷ LAST24CPNSPTCS</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6b1a51a2-2956-459e-a93d-7063236876ec\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-12ab2a44-39df-400e-91f4-65de5adae7e1\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-117952cc-6eb1-4154-8b18-5b70f7007953\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1f3c244e-f2dd-4e1d-bffd-535a2bb042eb\"><b>▼ 쿠폰 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-104c4ca1-4aab-4e95-a361-1f6124115c96\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6de2d54f-6b5b-4fca-bbab-ece05707eebc\">▷ 초정밀 강화 모듈 75개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fd32d88b-b0a1-4c72-9601-b18676663f9c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fbc327e6-7b0e-44b7-9cdf-891d9c5f1d47\">▷ 하이 테크 보드 150개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d8a355e4-d530-4669-832d-f80ffe712d41\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-580771b6-4370-44b7-a9f8-1d46fbbcdf5c\">▷ 정예 장비 소재 200개</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-43e695a3-4bcc-47a8-a607-ae0ac19e82ff\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ce23307e-99eb-4b9c-9cc0-1dd1a13d2a85\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e7841198-c89f-4624-b6c3-ea669b5d6bd3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f18f33d5-2306-43ba-8450-ae7530c70d5a\"><b>▼ 유효 기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cc5246ef-8028-4336-815b-723d452db290\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8c85d7c0-d48a-4eef-8891-190d75eaeee5\">▷ 2025.1.7(화) 23:59까지</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5383455",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5383455"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 10,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1079,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 5369602,
+      "postFeedId": 5395979,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 5383455
+    }
+  }
+}

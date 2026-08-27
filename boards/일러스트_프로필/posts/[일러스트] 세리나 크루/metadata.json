@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1674985,
+  "folder": "[일러스트] 세리나 크루",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 세리나 크루/index.html",
+  "title": "[일러스트] 세리나 크루",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T12:12:49",
+  "updated_at": "2023-03-10T12:12:49",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1674985",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjk1/MDAxNjc4MzY2OTgxODcw.GxzX87dKBUCUjNu0wydRqU0W8LDF4dRpKHAeVImmSQkg.55BBV89XC9zmaxtgT1uzDnPIgP-r0QimpH1yEEK-DDAg.PNG/%EC%84%B8%EB%A6%AC%EB%82%98_%ED%81%AC%EB%A3%A8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjk1/MDAxNjc4MzY2OTgxODcw.GxzX87dKBUCUjNu0wydRqU0W8LDF4dRpKHAeVImmSQkg.55BBV89XC9zmaxtgT1uzDnPIgP-r0QimpH1yEEK-DDAg.PNG/%EC%84%B8%EB%A6%AC%EB%82%98_%ED%81%AC%EB%A3%A8.png",
+      "asset_path": "assets/30-illustration-profile/1674985-1/c040cae0e1adc0478deed6341a72864402ea4903697c6ae1ab5532fa5a49981e.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674985-1/c040cae0e1adc0478deed6341a72864402ea4903697c6ae1ab5532fa5a49981e.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674985-1/c040cae0e1adc0478deed6341a72864402ea4903697c6ae1ab5532fa5a49981e.png",
+      "bytes": 2780998,
+      "sha256": "c040cae0e1adc0478deed6341a72864402ea4903697c6ae1ab5532fa5a49981e",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "950754192ffc19eff3942115dde82caf9b26b1510a86ef74eddef2dd253e8024",
+  "localized_body_sha256": "b155f329f27c191ec3264ebf225fbc57c103b16cbed320465c707c86937cb92d"
+}

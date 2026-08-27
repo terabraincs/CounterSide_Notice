@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576818,
+  "folder": "[웹툰] 네모가 - 엘리시움의 여름휴가",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 엘리시움의 여름휴가/index.html",
+  "title": "[웹툰] 네모가 - 엘리시움의 여름휴가",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:07:54",
+  "updated_at": "2023-02-15T18:07:54",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576818",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTky/MDAxNjc2NDUyMDUwNzE2.ZfytgffKhCT1_lM-F18hKPPCF_n3KkvxXRA0dUZoEEEg.jwgxowLywlFAmJf1nOrcW7HUuPbHLhTZsf15i6zjkG0g.PNG/8%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTky/MDAxNjc2NDUyMDUwNzE2.ZfytgffKhCT1_lM-F18hKPPCF_n3KkvxXRA0dUZoEEEg.jwgxowLywlFAmJf1nOrcW7HUuPbHLhTZsf15i6zjkG0g.PNG/8%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1576818-1/af137db41ea931acad757c19d1272bff6c2679509ea1e35daf0a3b1a39d03be1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576818-1/af137db41ea931acad757c19d1272bff6c2679509ea1e35daf0a3b1a39d03be1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576818-1/af137db41ea931acad757c19d1272bff6c2679509ea1e35daf0a3b1a39d03be1.png",
+      "bytes": 1005708,
+      "sha256": "af137db41ea931acad757c19d1272bff6c2679509ea1e35daf0a3b1a39d03be1",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk3/MDAxNjc2NDUyMDUzMDkw.plBHNOUL39A4tVQ8ji36_yZO06Dom9fLTuyCVjkevKIg.aem8haHBi2d4CEWr1KvYi0nv6kJL2T_JL-jv9Jk4NQAg.PNG/8%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk3/MDAxNjc2NDUyMDUzMDkw.plBHNOUL39A4tVQ8ji36_yZO06Dom9fLTuyCVjkevKIg.aem8haHBi2d4CEWr1KvYi0nv6kJL2T_JL-jv9Jk4NQAg.PNG/8%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1576818-2/ae11bccd3180f20c39c0cf9df86e43de150c4e761d49727b3e3283ea244c3f04.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576818-2/ae11bccd3180f20c39c0cf9df86e43de150c4e761d49727b3e3283ea244c3f04.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576818-2/ae11bccd3180f20c39c0cf9df86e43de150c4e761d49727b3e3283ea244c3f04.png",
+      "bytes": 264103,
+      "sha256": "ae11bccd3180f20c39c0cf9df86e43de150c4e761d49727b3e3283ea244c3f04",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "67fb5cc53b6450a7c5da8387771fad38114dcf46804ae6c16b907f2b4b72eb13",
+  "localized_body_sha256": "a2e56263e2969c32f861d170b725b49a2e2318eefbb0efdd574355bad77fd580"
+}

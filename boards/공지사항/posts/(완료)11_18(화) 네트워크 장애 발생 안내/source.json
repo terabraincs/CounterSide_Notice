@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 6971245,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-6971245",
+      "title": "(완료)11/18(화) 네트워크 장애 발생 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 2,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20251118213455",
+      "updatedDate": "20251119104626",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01KABETN0EK32K357HYYJQ3GRM\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":587,\"sk\":0}}]},\"components\":[{\"id\":\"SE-3ec89206-89ab-4fcc-92d3-d956790c7a8c\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":436343,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"KR일반공지_본문_썸넬_공지사항_960X540.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8ef7e554-c794-407f-ba9e-e3fbec220497\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-9dc28532-d930-4ef6-be08-f6174f6092a9\",\"nodes\":[{\"id\":\"SE-0faba681-91c6-4f44-aab8-d36766f3de1c\",\"value\":\"안녕하세요. 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7bc671fa-c12f-448c-94bd-789dd17a3073\",\"nodes\":[{\"id\":\"SE-85298ad4-0309-4a93-9f45-9651fa82e0b8\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d55addfc-4d40-4379-9bbd-0f958d53af0c\",\"nodes\":[{\"id\":\"SE-bc9ce31c-f174-4e89-8c0a-12ca55b09260\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-dd7464ca-ab78-44e2-a385-698cca362c09\",\"nodes\":[{\"id\":\"SE-961072f0-d522-4ac5-815a-37b64ce28217\",\"value\":\"현재 호스팅 서버 오류로 카운터사이드 클라이언트 및 공식 홈페이지 접속 오류 또는 지연 등의 장애가 발생하고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9fd3b6ea-778a-47af-93ba-9ccc76d7e998\",\"nodes\":[{\"id\":\"SE-b824fc15-64cf-42e6-9a44-86e57871dc4a\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-3b5a8b43-c8c5-4e09-ab16-2802dd518461\",\"nodes\":[{\"id\":\"SE-e572b446-0610-4fca-98f1-d626645b8b7b\",\"value\":\"이용에 불편을 드린 점 진심으로 사과드리며, 최대한 빠르게 문제를 해결할 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8006c352-1b8f-48c5-b859-75297b8eaf35\",\"nodes\":[{\"id\":\"SE-9a138ef7-29e9-4907-a6ee-1061eab63ff7\",\"value\":\"\",\"style\":{\"bold\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-c69521fd-212c-4395-b9cc-0e59c9e4eb8b\",\"nodes\":[{\"id\":\"SE-99e0fb8b-cae7-4fe1-8a7e-c7c29f6270fe\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":false,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 2,
+      "commentCount": 2,
+      "replyCount": 0,
+      "exposeCount": 2
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6971245",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/6971245"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 2,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 388,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 6971245
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 6971245,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-6971245",
+        "title": "(완료)11/18(화) 네트워크 장애 발생 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 2,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20251118213455",
+        "updatedDate": "20251119104626",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-3ec89206-89ab-4fcc-92d3-d956790c7a8c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-3ec89206-89ab-4fcc-92d3-d956790c7a8c\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"436343\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTExMThfMjg1/MDAxNzYzNDY4NzYxODk0.MvyjbKWcObktM3-oHLYPRac-t-G-7GBJXoMSZVb54x4g.0HJw3TodTOOaeQuIHOzCZokef0Ab_gm0R5dJzo_i5Dcg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-3ec89206-89ab-4fcc-92d3-d956790c7a8c\", \"data\": {\"ctype\": \"image\", \"fileSize\": \"436343\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8ef7e554-c794-407f-ba9e-e3fbec220497\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9dc28532-d930-4ef6-be08-f6174f6092a9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-0faba681-91c6-4f44-aab8-d36766f3de1c\">안녕하세요. 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7bc671fa-c12f-448c-94bd-789dd17a3073\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-85298ad4-0309-4a93-9f45-9651fa82e0b8\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-d55addfc-4d40-4379-9bbd-0f958d53af0c\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-bc9ce31c-f174-4e89-8c0a-12ca55b09260\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-dd7464ca-ab78-44e2-a385-698cca362c09\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-961072f0-d522-4ac5-815a-37b64ce28217\">현재 호스팅 서버 오류로 카운터사이드 클라이언트 및 공식 홈페이지 접속 오류 또는 지연 등의 장애가 발생하고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9fd3b6ea-778a-47af-93ba-9ccc76d7e998\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-b824fc15-64cf-42e6-9a44-86e57871dc4a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3b5a8b43-c8c5-4e09-ab16-2802dd518461\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-e572b446-0610-4fca-98f1-d626645b8b7b\">이용에 불편을 드린 점 진심으로 사과드리며, 최대한 빠르게 문제를 해결할 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-8006c352-1b8f-48c5-b859-75297b8eaf35\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-9a138ef7-29e9-4907-a6ee-1061eab63ff7\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c69521fd-212c-4395-b9cc-0e59c9e4eb8b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system se-weight-unset se-style-unset \" id=\"SE-99e0fb8b-cae7-4fe1-8a7e-c7c29f6270fe\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-8ef7e554-c794-407f-ba9e-e3fbec220497\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 2,
+        "commentCount": 2,
+        "replyCount": 0,
+        "exposeCount": 2
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6971245",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/6971245"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 2,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 388,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 6905140,
+      "postFeedId": 7001441,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 6971245
+    }
+  }
+}

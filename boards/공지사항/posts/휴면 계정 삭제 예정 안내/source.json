@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2202079,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2202079",
+      "title": "휴면 계정 삭제 예정 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 7,
+      "nerf": 1,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230616150022",
+      "updatedDate": "20230616150022",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-64fb5b19-d2dc-436c-922a-f8fab01aab44\",\"layout\":\"default\",\"src\":\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg\",\"domain\":\"https://www.counterside.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"13799a235b10a03183c8157d2416de84_1686893731_8612.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f60f696d-ae1b-4ea8-b87b-bf307d3aafe6\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-77705a4e-6512-4352-93ef-2a060df9b902\",\"nodes\":[{\"id\":\"SE-c36c2303-5442-4ec0-950f-3f83d2a417b2\",\"value\":\"안녕하세요, 사장님. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-04bd7e0c-b9a9-4c48-bee4-82312abb86fe\",\"nodes\":[{\"id\":\"SE-f5f51cdd-e5a4-466c-9483-8bee74490024\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fd3ea303-811f-420f-bc5e-b13e44527c4d\",\"nodes\":[{\"id\":\"SE-72db7fc6-e853-4958-9064-79529ce7511a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-0f57832e-21b0-4371-b393-cd0484dea407\",\"nodes\":[{\"id\":\"SE-4fc96944-4f59-47eb-b3d9-df7e94cd6763\",\"value\":\"사장님들께 더욱 쾌적한 게임 이용 환경을 제공해 드리기 위해 장기간 카운터사이드를 이용하지 않은 휴면 계정에 대한 삭제가 진행될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a1896d52-8053-4209-a501-cdcf5e3acfd8\",\"nodes\":[{\"id\":\"SE-0c0b5528-6046-42ef-b72d-497cfe2c60b8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-d8ebefca-9c7b-44e1-9e24-f9541724017b\",\"nodes\":[{\"id\":\"SE-3d1f251e-eba7-4e20-b5be-cf009e22694c\",\"value\":\"삭제되는 휴면 계정의 기준 및 삭제 일정은 아래의 내용을 참고해 주세요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ae89738b-2d4e-4071-aec9-4eb96a96dc43\",\"nodes\":[{\"id\":\"SE-4ab50a15-065f-434b-a3f0-9f2c461aef44\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-8986fe94-a9eb-41f7-829b-db5872d5362b\",\"nodes\":[{\"id\":\"SE-4fd5ba7d-268e-491b-9b82-272b059cf2cf\",\"value\":\"▣ 휴면 계정 삭제 일정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-60b2ac51-d593-4826-b809-ec4de8f6acf5\",\"nodes\":[{\"id\":\"SE-9519b0b2-28a4-4673-a3e8-02a5fffc9fd2\",\"value\":\"- 2023.7.26(수) 정기점검 시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ac53b253-01a3-4f01-9db3-4df7cca382c8\",\"nodes\":[{\"id\":\"SE-af4672a5-6f95-4d10-99ba-ba06fcd14eae\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-45288db1-c3cf-4acb-baa3-e08c378c5384\",\"nodes\":[{\"id\":\"SE-ebb8b827-6ff1-4b98-82c6-f10cee3c6308\",\"value\":\"▣ 삭제되는 휴면 계정 기준\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e14a85be-8a75-4a4b-beda-275b1ad06658\",\"nodes\":[{\"id\":\"SE-47f76ac2-94f7-498c-8dda-d43b3724ed20\",\"value\":\"- 최근 1년간 접속하지 않은 계정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5395f19f-afea-443e-a303-916734309869\",\"nodes\":[{\"id\":\"SE-da1dee71-6f15-4607-8b83-c53c142c876f\",\"value\":\"- 마지막 접속일과 계정 생성일이 3일 이내인 계정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a61b0abe-aac7-41a2-a162-d42c3145419b\",\"nodes\":[{\"id\":\"SE-4055b4d2-f707-4a92-b5fb-11e8c3a7d565\",\"value\":\"- 회사 레벨이 10레벨 이하인 계정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-40883224-c69e-4b27-9f8f-7545ec1f565c\",\"nodes\":[{\"id\":\"SE-30b694e9-30fb-4606-92a6-dcd128cedc9d\",\"value\":\"- 1회 이상의 결제 기록이 없는 계정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cb7f4024-0997-4bed-a871-a254ecf18517\",\"nodes\":[{\"id\":\"SE-c4a0dfd6-252c-4025-9fa5-c883ef24393c\",\"value\":\"- 컨소시엄 가입 내역이 없는 계정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c0418000-c8c4-4859-a7b8-dec926c9cc31\",\"nodes\":[{\"id\":\"SE-3dc16e0b-645d-4845-8e16-2d1ada2fe523\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-49e71fd3-6553-414d-9675-aad9780b9148\",\"nodes\":[{\"id\":\"SE-d0ee6ecf-cc07-4033-912e-c9d4310172b2\",\"value\":\"※ 위 5가지 기준을 모두 만족하는 계정에 대한 삭제가 진행됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d032fd2c-0f34-4b0e-906f-ae30a55d5f02\",\"nodes\":[{\"id\":\"SE-1284c2a6-d096-4839-9982-100d2de21faa\",\"value\":\"※ 삭제된 계정 정보는 복구되지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a42cc585-a688-4594-af03-dd6a296dddb2\",\"nodes\":[{\"id\":\"SE-19ce4f4f-0b18-4a0c-a61f-b8275cac5b3c\",\"value\":\"※ 삭제 일정 및 기준은 내부 사정에 의해 변동될 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5bfbc672-e30a-41a4-a08c-a1b0afafcfc8\",\"nodes\":[{\"id\":\"SE-cb8f2d3a-2247-4702-96c6-1a29f57125fe\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-a17e7bbb-7ec0-4fb3-8088-97aa0d7c023c\",\"nodes\":[{\"id\":\"SE-79138353-9bdc-41db-949e-13592c04d796\",\"value\":\"앞으로 더욱 원활한 서비스를 제공해 드리기 위해 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f37b472e-7296-464c-a3a3-c452eea6e85b\",\"nodes\":[{\"id\":\"SE-08649512-0c35-45f6-820a-0efaf3fd3c75\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-9bb2af2b-9b75-43a1-9e59-221445510e90\",\"nodes\":[{\"id\":\"SE-a99fa3d0-3ee0-4b73-ae35-7c809da4f486\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 7,
+      "commentCount": 3,
+      "replyCount": 4,
+      "exposeCount": 7
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2202079",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2202079"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 7,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1470,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2202079
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2202079,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2202079",
+        "title": "휴면 계정 삭제 예정 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 7,
+        "nerf": 1,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230616150022",
+        "updatedDate": "20230616150022",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-64fb5b19-d2dc-436c-922a-f8fab01aab44\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-64fb5b19-d2dc-436c-922a-f8fab01aab44\", \"src\" : \"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1686893731_8612.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f60f696d-ae1b-4ea8-b87b-bf307d3aafe6\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-77705a4e-6512-4352-93ef-2a060df9b902\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-c36c2303-5442-4ec0-950f-3f83d2a417b2\">안녕하세요, 사장님. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-04bd7e0c-b9a9-4c48-bee4-82312abb86fe\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-f5f51cdd-e5a4-466c-9483-8bee74490024\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-fd3ea303-811f-420f-bc5e-b13e44527c4d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-72db7fc6-e853-4958-9064-79529ce7511a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0f57832e-21b0-4371-b393-cd0484dea407\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-4fc96944-4f59-47eb-b3d9-df7e94cd6763\">사장님들께 더욱 쾌적한 게임 이용 환경을 제공해 드리기 위해 장기간 카운터사이드를 이용하지 않은 휴면 계정에 대한 삭제가 진행될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-a1896d52-8053-4209-a501-cdcf5e3acfd8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0c0b5528-6046-42ef-b72d-497cfe2c60b8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d8ebefca-9c7b-44e1-9e24-f9541724017b\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-3d1f251e-eba7-4e20-b5be-cf009e22694c\">삭제되는 휴면 계정의 기준 및 삭제 일정은 아래의 내용을 참고해 주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ae89738b-2d4e-4071-aec9-4eb96a96dc43\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4ab50a15-065f-434b-a3f0-9f2c461aef44\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8986fe94-a9eb-41f7-829b-db5872d5362b\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-4fd5ba7d-268e-491b-9b82-272b059cf2cf\"><b>▣ 휴면 계정 삭제 일정</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-60b2ac51-d593-4826-b809-ec4de8f6acf5\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-9519b0b2-28a4-4673-a3e8-02a5fffc9fd2\">- 2023.7.26(수) 정기점검 시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ac53b253-01a3-4f01-9db3-4df7cca382c8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-af4672a5-6f95-4d10-99ba-ba06fcd14eae\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-45288db1-c3cf-4acb-baa3-e08c378c5384\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-ebb8b827-6ff1-4b98-82c6-f10cee3c6308\"><b>▣ 삭제되는 휴면 계정 기준</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e14a85be-8a75-4a4b-beda-275b1ad06658\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-47f76ac2-94f7-498c-8dda-d43b3724ed20\">- 최근 1년간 접속하지 않은 계정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5395f19f-afea-443e-a303-916734309869\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-da1dee71-6f15-4607-8b83-c53c142c876f\">- 마지막 접속일과 계정 생성일이 3일 이내인 계정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a61b0abe-aac7-41a2-a162-d42c3145419b\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-4055b4d2-f707-4a92-b5fb-11e8c3a7d565\">- 회사 레벨이 10레벨 이하인 계정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-40883224-c69e-4b27-9f8f-7545ec1f565c\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-30b694e9-30fb-4606-92a6-dcd128cedc9d\">- 1회 이상의 결제 기록이 없는 계정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cb7f4024-0997-4bed-a871-a254ecf18517\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-c4a0dfd6-252c-4025-9fa5-c883ef24393c\">- 컨소시엄 가입 내역이 없는 계정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c0418000-c8c4-4859-a7b8-dec926c9cc31\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3dc16e0b-645d-4845-8e16-2d1ada2fe523\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-49e71fd3-6553-414d-9675-aad9780b9148\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-d0ee6ecf-cc07-4033-912e-c9d4310172b2\">※ 위 5가지 기준을 모두 만족하는 계정에 대한 삭제가 진행됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d032fd2c-0f34-4b0e-906f-ae30a55d5f02\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-1284c2a6-d096-4839-9982-100d2de21faa\">※ 삭제된 계정 정보는 복구되지 않습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a42cc585-a688-4594-af03-dd6a296dddb2\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-19ce4f4f-0b18-4a0c-a61f-b8275cac5b3c\">※ 삭제 일정 및 기준은 내부 사정에 의해 변동될 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5bfbc672-e30a-41a4-a08c-a1b0afafcfc8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-cb8f2d3a-2247-4702-96c6-1a29f57125fe\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a17e7bbb-7ec0-4fb3-8088-97aa0d7c023c\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-79138353-9bdc-41db-949e-13592c04d796\">앞으로 더욱 원활한 서비스를 제공해 드리기 위해 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f37b472e-7296-464c-a3a3-c452eea6e85b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-08649512-0c35-45f6-820a-0efaf3fd3c75\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9bb2af2b-9b75-43a1-9e59-221445510e90\"><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-system  se-style-unset \" id=\"SE-a99fa3d0-3ee0-4b73-ae35-7c809da4f486\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 7,
+        "commentCount": 3,
+        "replyCount": 4,
+        "exposeCount": 7
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2202079",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2202079"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 7,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1470,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2177289,
+      "postFeedId": 2247202,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2202079
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3735543,
+  "folder": "[웹툰] 순수한 불순물 - 여긴 어디_",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 여긴 어디_/index.html",
+  "title": "[웹툰] 순수한 불순물 - 여긴 어디?",
+  "author": "GM 이수연",
+  "created_at": "2024-03-13T12:00:37",
+  "updated_at": "2024-03-13T12:00:37",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3735543",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "bytes": 206990,
+      "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "common-board-header"
+    },
+    {
+      "source_url": "https://i.imgur.com/wqdA2xV.jpeg",
+      "resolved_source_url": "https://i.imgur.com/wqdA2xV.jpeg",
+      "asset_path": "assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+      "bytes": 230311,
+      "sha256": "9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "ea0faacc50945b483016c554fd47fe0e20bc95fd7dde8eb6e0adeaca63623865",
+  "localized_body_sha256": "f65f0a6ccaf4fb2124b08eb3d2ed35f0dfde0961b60caf29f63b6f93b1077696"
+}

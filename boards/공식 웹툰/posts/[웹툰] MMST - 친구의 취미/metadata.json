@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1857416,
+  "folder": "[웹툰] MMST - 친구의 취미",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] MMST - 친구의 취미/index.html",
+  "title": "[웹툰] MMST - 친구의 취미",
+  "author": "GM 이수연",
+  "created_at": "2023-04-23T16:00:33",
+  "updated_at": "2023-04-23T16:00:33",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1857416",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjFfNjIg/MDAxNjgyMDcwMzE0NTM2.YmweEQRoInvIcoBCAb1KQdW3gJgoCzXJMz3IGB6PxR0g.xp1sextxL8p9MJ4K5QhXPh4zdy5R_0ne2QDCD97JEsAg.PNG/3%ED%9A%8C_%EC%B9%9C%EA%B5%AC%EC%9D%98%EC%B7%A8%EB%AF%B8_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjFfNjIg/MDAxNjgyMDcwMzE0NTM2.YmweEQRoInvIcoBCAb1KQdW3gJgoCzXJMz3IGB6PxR0g.xp1sextxL8p9MJ4K5QhXPh4zdy5R_0ne2QDCD97JEsAg.PNG/3%ED%9A%8C_%EC%B9%9C%EA%B5%AC%EC%9D%98%EC%B7%A8%EB%AF%B8_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "asset_path": "assets/24-official-webtoon/1857416-1/1e8ab4462e07240d397831737b1139c6647a3020ab745483da87a2e1c789dd4f.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1857416-1/1e8ab4462e07240d397831737b1139c6647a3020ab745483da87a2e1c789dd4f.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1857416-1/1e8ab4462e07240d397831737b1139c6647a3020ab745483da87a2e1c789dd4f.png",
+      "bytes": 2225341,
+      "sha256": "1e8ab4462e07240d397831737b1139c6647a3020ab745483da87a2e1c789dd4f",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "fb7a94011fd8d95ea90d153d2c02a2f004651a0bd4b32fab5cb142538838c0a0",
+  "localized_body_sha256": "6c26a5dbd217374323380d49611a3bfcf0d669e989e1aa5a61af869f365241e7"
+}

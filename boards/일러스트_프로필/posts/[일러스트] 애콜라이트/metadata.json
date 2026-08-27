@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675533,
+  "folder": "[일러스트] 애콜라이트",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 애콜라이트/index.html",
+  "title": "[일러스트] 애콜라이트",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:57:09",
+  "updated_at": "2023-03-10T14:57:09",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675533",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfNTYg/MDAxNjc4MzcxMzM2MDc2.leT0x6bVMCAvlV5RpaJFgpDVRXS8y5urZ1i0ZSdns3Mg.LE9F83zR68oUv_XBqG5eHQTlxi-zRxEHBEnQuKUFntwg.PNG/%EC%95%A0%EC%BD%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfNTYg/MDAxNjc4MzcxMzM2MDc2.leT0x6bVMCAvlV5RpaJFgpDVRXS8y5urZ1i0ZSdns3Mg.LE9F83zR68oUv_XBqG5eHQTlxi-zRxEHBEnQuKUFntwg.PNG/%EC%95%A0%EC%BD%9C%EB%9D%BC%EC%9D%B4%ED%8A%B8.png",
+      "asset_path": "assets/30-illustration-profile/1675533-1/c7f58f82d7f5a32cddb1a20ea18b46322eda730706ed5bc3261ca910762e9950.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675533-1/c7f58f82d7f5a32cddb1a20ea18b46322eda730706ed5bc3261ca910762e9950.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675533-1/c7f58f82d7f5a32cddb1a20ea18b46322eda730706ed5bc3261ca910762e9950.png",
+      "bytes": 684275,
+      "sha256": "c7f58f82d7f5a32cddb1a20ea18b46322eda730706ed5bc3261ca910762e9950",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d241d5771fc8f82d918330f92b3a1cfea5e68c58eac76354c7cb9e8f1c5e5cf3",
+  "localized_body_sha256": "6c3ddbc6a8e328842ef05bc420f841b01233649387bc434c219da094bc58b26e"
+}

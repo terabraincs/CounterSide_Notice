@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544061,
+  "folder": "[웹툰] 순수한 불순물 - 카운터와 태스크포스",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 카운터와 태스크포스/index.html",
+  "title": "[웹툰] 순수한 불순물 - 카운터와 태스크포스",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:16:35",
+  "updated_at": "2023-02-08T18:16:35",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544061",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfNDIg/MDAxNjc1ODQ3Nzc1NDA0.eTjkHBgEmt_aw5IfROniB9u5qcny1snxcHj8TfqKIsIg.9dBznLCboetadIStyZgergPBd0TvgR7oTIO0UdgJw6kg.JPEG/2%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfNDIg/MDAxNjc1ODQ3Nzc1NDA0.eTjkHBgEmt_aw5IfROniB9u5qcny1snxcHj8TfqKIsIg.9dBznLCboetadIStyZgergPBd0TvgR7oTIO0UdgJw6kg.JPEG/2%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544061-1/eb85a2bee9c06751ccc270ce1011a89e02de63ee8d5eb69e4d10ae937fd4285c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544061-1/eb85a2bee9c06751ccc270ce1011a89e02de63ee8d5eb69e4d10ae937fd4285c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544061-1/eb85a2bee9c06751ccc270ce1011a89e02de63ee8d5eb69e4d10ae937fd4285c.jpg",
+      "bytes": 189279,
+      "sha256": "eb85a2bee9c06751ccc270ce1011a89e02de63ee8d5eb69e4d10ae937fd4285c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "71225320e5abc4fb78465ae972760ea001c5213a22debb4bc5797584c5615816",
+  "localized_body_sha256": "ef54ab2b50448af69ab77da970401485e87360970833847d6345f8b011746076"
+}

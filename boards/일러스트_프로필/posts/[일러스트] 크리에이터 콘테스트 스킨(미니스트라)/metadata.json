@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371466,
+  "folder": "[일러스트] 크리에이터 콘테스트 스킨(미니스트라)",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 크리에이터 콘테스트 스킨(미니스트라)/index.html",
+  "title": "[일러스트] 크리에이터 콘테스트 스킨(미니스트라)",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T10:47:13",
+  "updated_at": "2024-04-02T18:07:46",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371466",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/wH1o3Ag.jpg",
+      "resolved_source_url": "https://i.imgur.com/wH1o3Ag.jpg",
+      "asset_path": "assets/30-illustration-profile/3371466-1/1c3088bbb5cb22865c703d12761f397f7a267503a3dd335c0a8da0cc599bee1a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371466-1/1c3088bbb5cb22865c703d12761f397f7a267503a3dd335c0a8da0cc599bee1a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371466-1/1c3088bbb5cb22865c703d12761f397f7a267503a3dd335c0a8da0cc599bee1a.jpg",
+      "bytes": 1452538,
+      "sha256": "1c3088bbb5cb22865c703d12761f397f7a267503a3dd335c0a8da0cc599bee1a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "0dde4dc80b5591c6ab4a878d2892673fd5b822ea9b1f1f7cf1694ec85767316b",
+  "localized_body_sha256": "859c392560e54dcaef99011a75bae59dd76a7c08ae215a3d432d8b08880f4b72"
+}

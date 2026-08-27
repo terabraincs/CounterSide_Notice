@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675480,
+  "folder": "[일러스트] 리플레이서 룩",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 리플레이서 룩/index.html",
+  "title": "[일러스트] 리플레이서 룩",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:41:33",
+  "updated_at": "2023-03-10T14:41:33",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675480",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTY2/MDAxNjc4MzcwNTU0OTUw.6mtnFbBVacZ9YnEBNNK2kKB9XTeTbcVXs9Az6psFeN4g.dckHutIsga5JwEGt9D7TF_9od2XUmxauZVYnn7g3c70g.PNG/%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4%EC%84%9C_%EB%A3%A9.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTY2/MDAxNjc4MzcwNTU0OTUw.6mtnFbBVacZ9YnEBNNK2kKB9XTeTbcVXs9Az6psFeN4g.dckHutIsga5JwEGt9D7TF_9od2XUmxauZVYnn7g3c70g.PNG/%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4%EC%84%9C_%EB%A3%A9.png",
+      "asset_path": "assets/30-illustration-profile/1675480-1/324d591efa7b343ed70fba27a6d439603a6099dfa77cdfca52e1da9e04807bae.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675480-1/324d591efa7b343ed70fba27a6d439603a6099dfa77cdfca52e1da9e04807bae.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675480-1/324d591efa7b343ed70fba27a6d439603a6099dfa77cdfca52e1da9e04807bae.png",
+      "bytes": 1901635,
+      "sha256": "324d591efa7b343ed70fba27a6d439603a6099dfa77cdfca52e1da9e04807bae",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "1d2506a54e63be22f5da23e29471f6792d5a97592fa9fd14f15b20905577bd07",
+  "localized_body_sha256": "e3ddf1d290a810302b7261f62ed109cfdc52a550789157ad624743df51743a45"
+}

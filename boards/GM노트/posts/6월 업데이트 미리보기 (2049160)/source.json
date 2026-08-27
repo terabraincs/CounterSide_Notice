@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2049160,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2049160",
+      "title": "6월 업데이트 미리보기",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 10,
+      "nerf": 1,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230531190735",
+      "updatedDate": "20230531190735",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-ca82067c-7e95-4752-8a13-b4b075711353\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-2c5154ba-c436-4e41-adf9-ae8f692a9cfb\",\"nodes\":[{\"id\":\"SE-58087544-6e9b-4498-853d-7cee8fce4352\",\"value\":\"안녕하세요, 사장님. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f4d917fe-8060-44b8-b973-6dbbc89ef120\",\"nodes\":[{\"id\":\"SE-5de24582-d77c-47fc-b1be-1ea271709453\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-643dee8a-eb92-43db-bfd7-11bd9f0282a1\",\"nodes\":[{\"id\":\"SE-f8b70d0d-03fd-40a8-90df-9d9e82b72785\",\"value\":\"사장님께서 기다리셨을 6월의 업데이트 소식을 전해드립니다! \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-488cd443-e5c9-444e-8c23-f3d6b1bb7a7f\",\"nodes\":[{\"id\":\"SE-4f41b4fd-0767-4fef-a8b1-360746a8a05d\",\"value\":\"바로 확인해 보세요!!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5960f3be-53b8-4797-8c23-2f93ee672b74\",\"nodes\":[{\"id\":\"SE-cef0c58c-2bfc-4bab-932b-075611f7b2a0\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-6583b91b-f31c-4f80-9420-799b8dde794d\",\"src\":\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg\",\"domain\":\"https://www.counterside.com\",\"width\":840,\"height\":472,\"fileName\":\"13799a235b10a03183c8157d2416de84_1685527387_7611.jpg\",\"fileSize\":0,\"@ctype\":\"imageNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-75203a76-0479-45d8-8386-d570c8ba1417\",\"layout\":\"default\",\"align\":\"left\",\"width\":100,\"rows\":[{\"cells\":[{\"id\":\"SE-9be83df7-c8a2-4327-9136-c78e143d2dde\",\"borderInlineStyle\":\"border-top:none;border-right:1px solid rgb(210, 210, 210);border-left:none;border-bottom:1px solid rgb(210, 210, 210);\",\"colSpan\":1,\"rowSpan\":1,\"width\":100,\"height\":196,\"backgroundColor\":\"#f7f7f7\",\"value\":[{\"id\":\"SE-7dadc541-7eee-4ff7-b972-8a276ea45968\",\"nodes\":[{\"id\":\"SE-f4571e6b-a81e-46f9-bffc-723c8abed10e\",\"value\":\"【스팀 바로가기】\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ec79d077-617b-4b35-91e2-b9a46d2ea991\",\"nodes\":[{\"id\":\"SE-9c0861d2-ab7e-4da8-b652-cd6338265ece\",\"value\":\"[LINK]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://store.steampowered.com/app/1976440/counterside/\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-315ae4fc-7bba-4898-ba96-d54c0b12d193\",\"nodes\":[{\"id\":\"SE-8d0ef7f7-d3d5-4130-9b7a-1d41d2ca6d7a\",\"value\":\"​\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8a199582-120e-4efd-b321-79c55b361ba1\",\"nodes\":[{\"id\":\"SE-15d7a83e-f639-4b3c-aba6-bf05104c4009\",\"value\":\"【모바일 다운로드 바로가기】\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2ab5a8ac-7124-4840-99d6-ab6bce721443\",\"nodes\":[{\"id\":\"SE-66831701-a1ba-412b-b18c-3a89c19464a2\",\"value\":\"[LINK]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://app.adjust.com/n9s6n9a\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5f91e463-b031-40d7-9e9c-f1023001492b\",\"nodes\":[{\"id\":\"SE-87262784-7903-4689-9dae-c6492ba6fd16\",\"value\":\"​\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ecb072a6-1dde-4f39-becc-e02eb353f4a0\",\"nodes\":[{\"id\":\"SE-56dddba9-ab43-4787-87ba-8c521f1a2b20\",\"value\":\"【공식 커뮤니티】\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-92ce5c99-c9d4-4024-9f99-a0efc1925a66\",\"nodes\":[{\"id\":\"SE-a01a1124-910f-47df-bd4e-204fc73f3448\",\"value\":\"공식 홈페이지:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-15d0f71e-e7c5-44be-bba7-26aa6757ff53\",\"value\":\" [LINK]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://counterside.com/kr/\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-773ce953-dc7b-4441-aea1-3991a94476d8\",\"nodes\":[{\"id\":\"SE-e4ffbea9-a1eb-431f-936c-5d3fa07f22fb\",\"value\":\"공식 트위터:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-d848923c-48ca-4a32-8cbb-798ad8fdaee2\",\"value\":\" [LINK]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://twitter.com/CountersideKR\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6fb57154-7551-4645-9da9-101c39befa7e\",\"nodes\":[{\"id\":\"SE-66b4f66b-0c32-4a9c-a776-0e9a8cfbac1f\",\"value\":\"공식 유튜브:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-17c903a8-40a7-4dba-bc32-8f353d44ef92\",\"value\":\" [LINK]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.youtube.com/@countersidekr\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.2,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"tableCell\"}],\"@ctype\":\"tableRow\"}],\"columnCount\":1,\"borderInlineStyle\":\"border:none;border-collapse:collapse;\",\"@ctype\":\"table\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 17,
+      "commentCount": 13,
+      "replyCount": 4,
+      "exposeCount": 17
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2049160",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2049160"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 10,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 12171,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2049160
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2049160,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2049160",
+        "title": "6월 업데이트 미리보기",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 10,
+        "nerf": 1,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230531190735",
+        "updatedDate": "20230531190735",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ca82067c-7e95-4752-8a13-b4b075711353\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2c5154ba-c436-4e41-adf9-ae8f692a9cfb\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-58087544-6e9b-4498-853d-7cee8fce4352\">안녕하세요, 사장님. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f4d917fe-8060-44b8-b973-6dbbc89ef120\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5de24582-d77c-47fc-b1be-1ea271709453\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-643dee8a-eb92-43db-bfd7-11bd9f0282a1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f8b70d0d-03fd-40a8-90df-9d9e82b72785\">사장님께서 기다리셨을 6월의 업데이트 소식을 전해드립니다! </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-488cd443-e5c9-444e-8c23-f3d6b1bb7a7f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4f41b4fd-0767-4fef-a8b1-360746a8a05d\">바로 확인해 보세요!!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5960f3be-53b8-4797-8c23-2f93ee672b74\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-cef0c58c-2bfc-4bab-932b-075611f7b2a0\"> </span><span class=\"se-ff-system se-fs-fs15 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-6583b91b-f31c-4f80-9420-799b8dde794d\", \"src\" : \"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685527387_7611.jpg\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-table se-l-default\" id=\"SE-75203a76-0479-45d8-8386-d570c8ba1417\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-table se-l-default se-section-align-left\" style=\"width: 100%;\">\n                            <div class=\"se-table-container\">\n                                <table class=\"se-table-content\" style=\"border:none;border-collapse:collapse;\">\n                                    <tbody><tr class=\"se-tr\"><td class=\"se-cell\" colspan=\"1\" rowspan=\"1\" style=\"width: 100.0%; height: 196.0px; border-top:none;border-right:1px solid rgb(210, 210, 210);border-left:none;border-bottom:1px solid rgb(210, 210, 210); background-color: #f7f7f7;\">\n                                                <div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-7dadc541-7eee-4ff7-b972-8a276ea45968\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f4571e6b-a81e-46f9-bffc-723c8abed10e\">【스팀 바로가기】</span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-ec79d077-617b-4b35-91e2-b9a46d2ea991\"><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9c0861d2-ab7e-4da8-b652-cd6338265ece\"><a href=\"https://store.steampowered.com/app/1976440/counterside/\" class=\"se-link\" target=\"_blank\">[LINK]</a></span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-315ae4fc-7bba-4898-ba96-d54c0b12d193\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8d0ef7f7-d3d5-4130-9b7a-1d41d2ca6d7a\">​</span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-8a199582-120e-4efd-b321-79c55b361ba1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-15d7a83e-f639-4b3c-aba6-bf05104c4009\">【모바일 다운로드 바로가기】</span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-2ab5a8ac-7124-4840-99d6-ab6bce721443\"><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-66831701-a1ba-412b-b18c-3a89c19464a2\"><a href=\"https://app.adjust.com/n9s6n9a\" class=\"se-link\" target=\"_blank\">[LINK]</a></span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-5f91e463-b031-40d7-9e9c-f1023001492b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-87262784-7903-4689-9dae-c6492ba6fd16\">​</span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-ecb072a6-1dde-4f39-becc-e02eb353f4a0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-56dddba9-ab43-4787-87ba-8c521f1a2b20\">【공식 커뮤니티】</span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-92ce5c99-c9d4-4024-9f99-a0efc1925a66\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a01a1124-910f-47df-bd4e-204fc73f3448\">공식 홈페이지:</span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-15d0f71e-e7c5-44be-bba7-26aa6757ff53\"><a href=\"https://counterside.com/kr/\" class=\"se-link\" target=\"_blank\"> [LINK]</a></span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-773ce953-dc7b-4441-aea1-3991a94476d8\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e4ffbea9-a1eb-431f-936c-5d3fa07f22fb\">공식 트위터:</span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d848923c-48ca-4a32-8cbb-798ad8fdaee2\"><a href=\"https://twitter.com/CountersideKR\" class=\"se-link\" target=\"_blank\"> [LINK]</a></span></p></div><div class=\"se-module se-module-text\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.2;\" id=\"SE-6fb57154-7551-4645-9da9-101c39befa7e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-66b4f66b-0c32-4a9c-a776-0e9a8cfbac1f\">공식 유튜브:</span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-17c903a8-40a7-4dba-bc32-8f353d44ef92\"><a href=\"https://www.youtube.com/@countersidekr\" class=\"se-link\" target=\"_blank\"> [LINK]</a></span></p></div>\n                \n                                    </td></tr></tbody>\n                                </table>\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module='{\"type\":\"v2_table\", \"id\" : \"SE-75203a76-0479-45d8-8386-d570c8ba1417\", \"data\": { \"columnCount\" : \"1\" }}'></script>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 17,
+        "commentCount": 13,
+        "replyCount": 4,
+        "exposeCount": 17
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2049160",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2049160"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 10,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 12171,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2029001,
+      "postFeedId": 2049443,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2049160
+    }
+  }
+}

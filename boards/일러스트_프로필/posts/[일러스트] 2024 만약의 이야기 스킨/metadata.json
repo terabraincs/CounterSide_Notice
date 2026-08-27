@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 4722880,
+  "folder": "[일러스트] 2024 만약의 이야기 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2024 만약의 이야기 스킨/index.html",
+  "title": "[일러스트] 2024 만약의 이야기 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-09-06T17:30:34",
+  "updated_at": "2024-09-06T17:30:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4722880",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDA5MDZfMjAw/MDAxNzI1NjExMDU0MDU3.MezhplFLO8bi73ua8t0Hg20ME1FQ2qYqIHNa2gK5dCEg.qS0zlH_9uaSF24wj8Ya_FrViVjJxLDF-fiPwzPukzT8g.JPEG/re_%EC%8B%9C%EC%97%98__%EC%8A%A4%ED%82%A8.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNDA5MDZfMjAw/MDAxNzI1NjExMDU0MDU3.MezhplFLO8bi73ua8t0Hg20ME1FQ2qYqIHNa2gK5dCEg.qS0zlH_9uaSF24wj8Ya_FrViVjJxLDF-fiPwzPukzT8g.JPEG/re_%EC%8B%9C%EC%97%98__%EC%8A%A4%ED%82%A8.jpg",
+      "asset_path": "assets/30-illustration-profile/4722880-1/75abe501877366ed62e1b6b352d254d30c8ac92fd22c26145cdc5c615ed49497.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4722880-1/75abe501877366ed62e1b6b352d254d30c8ac92fd22c26145cdc5c615ed49497.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4722880-1/75abe501877366ed62e1b6b352d254d30c8ac92fd22c26145cdc5c615ed49497.jpg",
+      "bytes": 571371,
+      "sha256": "75abe501877366ed62e1b6b352d254d30c8ac92fd22c26145cdc5c615ed49497",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDA5MDZfMjQw/MDAxNzI1NjExMDUwNzYz.i3AMeLvDQDl90-CeBo5Lhz1DMt1iQ-tp4pvFTNx28_Ug.Ib-a_BHQ2aazXiiI9zgwlBD8iv7Dp6NvPqvHQ1flWLwg.JPEG/re_%EC%98%A4%EC%A7%80%EB%A7%8C%EB%94%94%EC%95%84%EC%8A%A4_%EC%8A%A4%ED%82%A8_%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8_%EB%B6%84%EC%A0%88.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNDA5MDZfMjQw/MDAxNzI1NjExMDUwNzYz.i3AMeLvDQDl90-CeBo5Lhz1DMt1iQ-tp4pvFTNx28_Ug.Ib-a_BHQ2aazXiiI9zgwlBD8iv7Dp6NvPqvHQ1flWLwg.JPEG/re_%EC%98%A4%EC%A7%80%EB%A7%8C%EB%94%94%EC%95%84%EC%8A%A4_%EC%8A%A4%ED%82%A8_%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8_%EB%B6%84%EC%A0%88.jpg",
+      "asset_path": "assets/30-illustration-profile/4722880-2/1394448a71a0e0eac4e788bab14f52fab385b7f9eb38a341a8f2aa7d2859ea9a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4722880-2/1394448a71a0e0eac4e788bab14f52fab385b7f9eb38a341a8f2aa7d2859ea9a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4722880-2/1394448a71a0e0eac4e788bab14f52fab385b7f9eb38a341a8f2aa7d2859ea9a.jpg",
+      "bytes": 375230,
+      "sha256": "1394448a71a0e0eac4e788bab14f52fab385b7f9eb38a341a8f2aa7d2859ea9a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "ebdc5ac742abf0cff2b6eeac9625c12b17715ef374677844b607c2a0b576bbfb",
+  "localized_body_sha256": "9d7520a4bb28e885435da67b22b449bb60ec50d11e5899349a0d32e6ca8257e6"
+}

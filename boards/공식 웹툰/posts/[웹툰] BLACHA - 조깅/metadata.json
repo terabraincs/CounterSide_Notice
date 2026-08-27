@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2870876,
+  "folder": "[웹툰] BLACHA - 조깅",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 조깅/index.html",
+  "title": "[웹툰] BLACHA - 조깅",
+  "author": "GM 이수연",
+  "created_at": "2023-10-04T14:00:38",
+  "updated_at": "2023-10-04T14:00:38",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2870876",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/3xqDoX2.jpg",
+      "resolved_source_url": "https://i.imgur.com/3xqDoX2.jpg",
+      "asset_path": "assets/24-official-webtoon/2870876-1/beeadbeac9bbf9a31d6c9850f70366f093f5bfe00bf7a49a8cc630c57d1fa750.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2870876-1/beeadbeac9bbf9a31d6c9850f70366f093f5bfe00bf7a49a8cc630c57d1fa750.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2870876-1/beeadbeac9bbf9a31d6c9850f70366f093f5bfe00bf7a49a8cc630c57d1fa750.jpg",
+      "bytes": 1911788,
+      "sha256": "beeadbeac9bbf9a31d6c9850f70366f093f5bfe00bf7a49a8cc630c57d1fa750",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://i.imgur.com/LPBFf9c.jpg",
+      "resolved_source_url": "https://i.imgur.com/LPBFf9c.jpg",
+      "asset_path": "assets/24-official-webtoon/2870876-2/ceec584c2613dfc8a862c5a6d7f341828a1bb474599f08c864a713244ca1afef.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2870876-2/ceec584c2613dfc8a862c5a6d7f341828a1bb474599f08c864a713244ca1afef.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2870876-2/ceec584c2613dfc8a862c5a6d7f341828a1bb474599f08c864a713244ca1afef.jpg",
+      "bytes": 849308,
+      "sha256": "ceec584c2613dfc8a862c5a6d7f341828a1bb474599f08c864a713244ca1afef",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f5a9320f0853044199a4fe3f621909db0c5389bae3485aa55d42f9701dcb0336",
+  "localized_body_sha256": "9cded341848a43efd9783f6c7a0c8899b7d4169a9ca749ab81ef9ff1eef19b51"
+}

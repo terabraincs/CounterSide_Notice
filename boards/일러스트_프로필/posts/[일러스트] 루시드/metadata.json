@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1674996,
+  "folder": "[일러스트] 루시드",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 루시드/index.html",
+  "title": "[일러스트] 루시드",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T12:14:34",
+  "updated_at": "2023-03-10T12:14:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1674996",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjc3/MDAxNjc4MzY3Njk2MjUy.44Ikvex6wkHbixBuKOXdLZU4LVNn1MgHsko9unvTqGog.dfxMNWWqyJfuCAMye2lLtW-QLYCiXCAF-k1devllxiAg.PNG/%EB%A3%A8%EC%8B%9C%EB%93%9C.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjc3/MDAxNjc4MzY3Njk2MjUy.44Ikvex6wkHbixBuKOXdLZU4LVNn1MgHsko9unvTqGog.dfxMNWWqyJfuCAMye2lLtW-QLYCiXCAF-k1devllxiAg.PNG/%EB%A3%A8%EC%8B%9C%EB%93%9C.png",
+      "asset_path": "assets/30-illustration-profile/1674996-1/81acef7f7b6644952564fdbd4598d2c57de98478e9026120a147f59bae3c25e9.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674996-1/81acef7f7b6644952564fdbd4598d2c57de98478e9026120a147f59bae3c25e9.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674996-1/81acef7f7b6644952564fdbd4598d2c57de98478e9026120a147f59bae3c25e9.png",
+      "bytes": 1282255,
+      "sha256": "81acef7f7b6644952564fdbd4598d2c57de98478e9026120a147f59bae3c25e9",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "4643d9972cc2de975a847750bca2fd19680e8ed6ab4d4fd47c9f68eb4787dcab",
+  "localized_body_sha256": "2223bd6b165aebc9ec4e2f03ab05e4ca1b975107298900ba11ca88db8db073a4"
+}

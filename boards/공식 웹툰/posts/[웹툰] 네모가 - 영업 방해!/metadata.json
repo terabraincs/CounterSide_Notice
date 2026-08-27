@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576593,
+  "folder": "[웹툰] 네모가 - 영업 방해!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 영업 방해!/index.html",
+  "title": "[웹툰] 네모가 - 영업 방해!",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T17:34:44",
+  "updated_at": "2023-02-15T17:34:44",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576593",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNzAg/MDAxNjc2NDUwMDczMDM1.8DjOg0xk-gT0OqZ2XEJm-4cZXUHMuYIk3cxvRr5Wvfcg.nDTQeujZZ_86rIKdoUKvInH9yZXE_RL3DEUdMTRfk5Ug.PNG/2%ED%99%94%EC%9B%90%EB%B3%B8%EC%9E%90%ED%88%AC%EB%A6%AC.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNzAg/MDAxNjc2NDUwMDczMDM1.8DjOg0xk-gT0OqZ2XEJm-4cZXUHMuYIk3cxvRr5Wvfcg.nDTQeujZZ_86rIKdoUKvInH9yZXE_RL3DEUdMTRfk5Ug.PNG/2%ED%99%94%EC%9B%90%EB%B3%B8%EC%9E%90%ED%88%AC%EB%A6%AC.png",
+      "asset_path": "assets/24-official-webtoon/1576593-1/28a5c5f1a61605d2eadc0d3d944c9bd00e977a7ec2d695403ee89ab38899614a.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576593-1/28a5c5f1a61605d2eadc0d3d944c9bd00e977a7ec2d695403ee89ab38899614a.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576593-1/28a5c5f1a61605d2eadc0d3d944c9bd00e977a7ec2d695403ee89ab38899614a.png",
+      "bytes": 648955,
+      "sha256": "28a5c5f1a61605d2eadc0d3d944c9bd00e977a7ec2d695403ee89ab38899614a",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "473452c4a640bb8f5d3b455198f17f5ac95c83867341db86900ccc5849793e44",
+  "localized_body_sha256": "058817bc44edf899c0de58c845cfe8ed41d91f93fd96ba3f12405aa8404bd34f"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1974871,
+  "folder": "[웹툰] WINDY - 편식은 안 돼",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 편식은 안 돼/index.html",
+  "title": "[웹툰] WINDY - 편식은 안 돼",
+  "author": "GM 이수연",
+  "created_at": "2023-05-14T16:00:36",
+  "updated_at": "2023-05-14T16:00:36",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1974871",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTJfMjMy/MDAxNjgzODc3NzExNjk5.OJK9iwiTiCv1byVB17HPeL5rzb1lxJlY3KnhCzis3dog.KCCf2iQ-Ni_KQ-iend0N-VjJPkEVwKpR8TvPt6viqP4g.PNG/22%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTJfMjMy/MDAxNjgzODc3NzExNjk5.OJK9iwiTiCv1byVB17HPeL5rzb1lxJlY3KnhCzis3dog.KCCf2iQ-Ni_KQ-iend0N-VjJPkEVwKpR8TvPt6viqP4g.PNG/22%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png",
+      "asset_path": "assets/24-official-webtoon/1974871-1/cd95962e6e6cc8cc9f92670563dab1cc343523ca191e2bf733ee5de2854cc950.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1974871-1/cd95962e6e6cc8cc9f92670563dab1cc343523ca191e2bf733ee5de2854cc950.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1974871-1/cd95962e6e6cc8cc9f92670563dab1cc343523ca191e2bf733ee5de2854cc950.png",
+      "bytes": 6646432,
+      "sha256": "cd95962e6e6cc8cc9f92670563dab1cc343523ca191e2bf733ee5de2854cc950",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "2afc7190e084c95aa4afb67a7b51aa3f76b3f69ab1756fd150ea4d38eb35d473",
+  "localized_body_sha256": "ac48d42f7535e123f2810cf1185eff552df01bbe41dfe31b046632b07fbb3085"
+}

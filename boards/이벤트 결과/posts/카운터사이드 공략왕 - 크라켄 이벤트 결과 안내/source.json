@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3545414,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3545414",
+      "title": "카운터사이드 공략왕 - 크라켄 이벤트 결과 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 2,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/zcLYGOp.jpg",
+      "attachCount": 2,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240207150040",
+      "updatedDate": "20240207150040",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HNZ2FB13X79T7GATSFMXHTHS\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":270,\"sk\":0}}]},\"components\":[{\"id\":\"SE-9685ded3-c3d5-47fb-9fcf-2bb981db549d\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/zcLYGOp.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/zcLYGOp.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"zcLYGOp.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-3e95005b-69e7-444d-a7e9-3c9b6fd6cc4b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-e54c7dbf-1634-4978-9ee3-02fad36f0f77\",\"nodes\":[{\"id\":\"SE-eda243ea-e6bc-4c56-a35b-c7a40f39395b\",\"value\":\"안녕하세요 사장님!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-30403c2c-b9c6-46ab-adce-1f55e7b574e6\",\"nodes\":[{\"id\":\"SE-7f6c7ac2-a8b9-4210-a766-19c79960044b\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a491c126-86a2-429d-a2fa-ae6ec1d2cf27\",\"nodes\":[{\"id\":\"SE-ac8e4e35-2a4a-4024-97a6-ca5256dbaceb\",\"value\":\"먼저, [카운터사이드 공략왕 - 크라켄] 이벤트에 참여해주신 사장님들께 감사드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4f3f3e68-53d6-4103-a952-ccb838b7c1a5\",\"nodes\":[{\"id\":\"SE-3e2e1d90-df24-49ce-bb82-55a6689170c5\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ce750f75-fe39-481c-bc43-ee46df9675bb\",\"nodes\":[{\"id\":\"SE-d3d54540-6d0c-4227-8cff-002d07214607\",\"value\":\"처음 크라켄에 도전했을 때는 무척 어려웠는데요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b6cccabc-861a-4051-8133-aa4ef06d8598\",\"nodes\":[{\"id\":\"SE-ded4d61b-67be-4e1c-afbc-1bd1495b1988\",\"value\":\"사장님들의 노하우 덕분에 저도 크라켄 레이드를 즐길 수 있었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8900f76b-2a42-4c71-989e-72749bfa275f\",\"nodes\":[{\"id\":\"SE-24ce6282-bf06-46af-9b62-5a437ad3be52\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-756b9983-3055-44ff-834d-bd4ed88e95b7\",\"nodes\":[{\"id\":\"SE-13c5b246-9b3b-4401-9fab-e4fcd9da5318\",\"value\":\"많은 사장님들께 도움이 되는 공략을 작성해 주셔서 다시 한번 감사드리며, 앞으로도 사장님들의 멋진 활약을 기대합니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1f2ac2eb-31ba-48fc-b850-8049d0907804\",\"nodes\":[{\"id\":\"SE-a15e72d1-df68-4235-b3d7-738d6bf5d16a\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-504954b3-6ae3-4a42-ad0f-e42e107614f0\",\"nodes\":[{\"id\":\"SE-b91a67e3-9c8c-42e4-8376-7c9d7de82c89\",\"value\":\"이벤트에 당첨되신 사장님은 아래 안내해 드리며, 당첨 보상은 2/7(수) 점검 시 지급될 예정이니 참고해 주세요!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b7a192e7-55cd-4a23-95e3-59729d32f39d\",\"nodes\":[{\"id\":\"SE-701a5d33-2f13-4ae6-b964-d216f1d777ce\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f1fd609d-3e6b-4f6e-a9e4-703c4d51c7af\",\"nodes\":[{\"id\":\"SE-9021121c-6637-4086-bf6f-d8bd902bf980\",\"value\":\"▣ 카운터사이드 공략왕 - 크라켄 이벤트 결과\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs19\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-85b82683-895f-478e-99c9-c32808faf3e0\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/OGZEkLs.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/OGZEkLs.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":39,\"originalWidth\":958,\"originalHeight\":45,\"fileName\":\"OGZEkLs.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-9101c3bd-5e1f-4a8d-96ff-83d9f782b59c\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-0712df5f-d12f-4314-b318-9dfc17c7a383\",\"nodes\":[{\"id\":\"SE-29dc397a-fd44-47e8-8769-0b74582a6ee3\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bd78ed8b-60d8-441f-8149-00347393a46d\",\"nodes\":[{\"id\":\"SE-879b9174-b67e-4d3d-9794-dd11f087f605\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-40519cfa-60fd-4656-91d6-8f3f3cbf0948\",\"nodes\":[{\"id\":\"SE-a9160286-6251-42bb-9759-d68c632bc892\",\"value\":\"※ 이벤트 보상은 2/7 (수) 점검 시 지급됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8674b3ca-9588-4b80-92a6-be2a399a64d7\",\"nodes\":[{\"id\":\"SE-0e61b327-8d7c-4386-b4d0-50d5eed1eca8\",\"value\":\"※ 이벤트 보상은 2/14 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-72fdd34e-3db3-4aff-82e1-602938cbfecc\",\"nodes\":[{\"id\":\"SE-c031a073-11bd-4634-baf5-020b2d63db78\",\"value\":\"※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-cbb42b05-aefe-427d-a643-6ae22720aae2\",\"nodes\":[{\"id\":\"SE-c41b4581-cfd9-4c74-8181-76ca1d8b7caf\",\"value\":\"※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-36ac53ee-1688-40cf-bf23-d3743111c033\",\"nodes\":[{\"id\":\"SE-37787e64-c008-43a9-84f0-6ec5611f0300\",\"value\":\"※ 본 이벤트에 명시되지 않은 사항에 대해서는 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-1a77b4c8-7adf-4e67-a0c2-efbc4cc82819\",\"value\":\"[카운터사이드 이벤트 정책]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.counterside.com/terms/item/ct/kr/chk/event\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-bd724c0d-198b-4626-a590-f62cb9afeb07\",\"value\":\"에 따릅니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-19f2ce15-3750-47f9-a9a6-4dd1ccbf601a\",\"nodes\":[{\"id\":\"SE-d4b076f6-1382-4a53-be51-2c77fcef7324\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ecc75cb1-7281-4205-a406-c8ffa3dea900\",\"nodes\":[{\"id\":\"SE-89fbc89f-a98a-4e19-baa9-b27350dade51\",\"value\":\"앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1f236dbf-ea02-4b0a-b8d2-8d30328983bb\",\"nodes\":[{\"id\":\"SE-cb10f751-b05d-43eb-9c48-5e32851dbcbf\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9be301a2-9345-46b6-aff4-2a5711b15dad\",\"nodes\":[{\"id\":\"SE-6e77e761-1b0c-40a7-85c1-7f0d66622e51\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3545414",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3545414"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 17,
+      "boardName": "이벤트 결과",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 2,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 286,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3545414
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3545414,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3545414",
+        "title": "카운터사이드 공략왕 - 크라켄 이벤트 결과 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 2,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/zcLYGOp.jpg",
+        "attachCount": 2,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240207150040",
+        "updatedDate": "20240207150040",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-9685ded3-c3d5-47fb-9fcf-2bb981db549d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-9685ded3-c3d5-47fb-9fcf-2bb981db549d\", \"src\" : \"https://i.imgur.com/zcLYGOp.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/zcLYGOp.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3e95005b-69e7-444d-a7e9-3c9b6fd6cc4b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e54c7dbf-1634-4978-9ee3-02fad36f0f77\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-eda243ea-e6bc-4c56-a35b-c7a40f39395b\">안녕하세요 사장님!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-30403c2c-b9c6-46ab-adce-1f55e7b574e6\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-7f6c7ac2-a8b9-4210-a766-19c79960044b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a491c126-86a2-429d-a2fa-ae6ec1d2cf27\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ac8e4e35-2a4a-4024-97a6-ca5256dbaceb\">먼저, [카운터사이드 공략왕 - 크라켄] 이벤트에 참여해주신 사장님들께 감사드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4f3f3e68-53d6-4103-a952-ccb838b7c1a5\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-3e2e1d90-df24-49ce-bb82-55a6689170c5\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ce750f75-fe39-481c-bc43-ee46df9675bb\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d3d54540-6d0c-4227-8cff-002d07214607\">처음 크라켄에 도전했을 때는 무척 어려웠는데요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b6cccabc-861a-4051-8133-aa4ef06d8598\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ded4d61b-67be-4e1c-afbc-1bd1495b1988\">사장님들의 노하우 덕분에 저도 크라켄 레이드를 즐길 수 있었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8900f76b-2a42-4c71-989e-72749bfa275f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-24ce6282-bf06-46af-9b62-5a437ad3be52\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-756b9983-3055-44ff-834d-bd4ed88e95b7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-13c5b246-9b3b-4401-9fab-e4fcd9da5318\">많은 사장님들께 도움이 되는 공략을 작성해 주셔서 다시 한번 감사드리며, 앞으로도 사장님들의 멋진 활약을 기대합니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1f2ac2eb-31ba-48fc-b850-8049d0907804\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-a15e72d1-df68-4235-b3d7-738d6bf5d16a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-504954b3-6ae3-4a42-ad0f-e42e107614f0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b91a67e3-9c8c-42e4-8376-7c9d7de82c89\">이벤트에 당첨되신 사장님은 아래 안내해 드리며, 당첨 보상은 2/7(수) 점검 시 지급될 예정이니 참고해 주세요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b7a192e7-55cd-4a23-95e3-59729d32f39d\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-701a5d33-2f13-4ae6-b964-d216f1d777ce\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f1fd609d-3e6b-4f6e-a9e4-703c4d51c7af\"><span style=\"color:#000000;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-9021121c-6637-4086-bf6f-d8bd902bf980\"><b>▣ 카운터사이드 공략왕 - 크라켄 이벤트 결과</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-85b82683-895f-478e-99c9-c32808faf3e0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-85b82683-895f-478e-99c9-c32808faf3e0\", \"src\" : \"https://i.imgur.com/OGZEkLs.jpg\", \"originalWidth\" : \"958\", \"originalHeight\" : \"45\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/OGZEkLs.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-9101c3bd-5e1f-4a8d-96ff-83d9f782b59c\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0712df5f-d12f-4314-b318-9dfc17c7a383\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-29dc397a-fd44-47e8-8769-0b74582a6ee3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bd78ed8b-60d8-441f-8149-00347393a46d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-879b9174-b67e-4d3d-9794-dd11f087f605\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-40519cfa-60fd-4656-91d6-8f3f3cbf0948\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a9160286-6251-42bb-9759-d68c632bc892\">※ 이벤트 보상은 2/7 (수) 점검 시 지급됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8674b3ca-9588-4b80-92a6-be2a399a64d7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0e61b327-8d7c-4386-b4d0-50d5eed1eca8\">※ 이벤트 보상은 2/14 (수) 14:00까지 접속하시면 우편함으로 받으실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-72fdd34e-3db3-4aff-82e1-602938cbfecc\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c031a073-11bd-4634-baf5-020b2d63db78\">※ 이벤트 보상 우편은 7일의 유효기간이 존재합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-cbb42b05-aefe-427d-a643-6ae22720aae2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c41b4581-cfd9-4c74-8181-76ca1d8b7caf\">※ 기타 이벤트 관련 문의 사항은 고객센터를 통해 전달해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-36ac53ee-1688-40cf-bf23-d3743111c033\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-37787e64-c008-43a9-84f0-6ec5611f0300\">※ 본 이벤트에 명시되지 않은 사항에 대해서는 </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1a77b4c8-7adf-4e67-a0c2-efbc4cc82819\"><a href=\"https://www.counterside.com/terms/item/ct/kr/chk/event\" class=\"se-link\" target=\"_blank\"><b>[카운터사이드 이벤트 정책]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-bd724c0d-198b-4626-a590-f62cb9afeb07\">에 따릅니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-19f2ce15-3750-47f9-a9a6-4dd1ccbf601a\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-d4b076f6-1382-4a53-be51-2c77fcef7324\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ecc75cb1-7281-4205-a406-c8ffa3dea900\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-89fbc89f-a98a-4e19-baa9-b27350dade51\">앞으로 더욱 즐겁고 풍성한 이벤트로 찾아올 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1f236dbf-ea02-4b0a-b8d2-8d30328983bb\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-cb10f751-b05d-43eb-9c48-5e32851dbcbf\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9be301a2-9345-46b6-aff4-2a5711b15dad\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6e77e761-1b0c-40a7-85c1-7f0d66622e51\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3545414",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3545414"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 17,
+        "boardName": "이벤트 결과",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 2,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 286,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3447729,
+      "postFeedId": 3587915,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3545414
+    }
+  }
+}

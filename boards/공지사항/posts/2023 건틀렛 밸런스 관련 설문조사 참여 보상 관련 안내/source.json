@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3308197,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3308197",
+      "title": "2023 건틀렛 밸런스 관련 설문조사 참여 보상 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 12,
+      "nerf": 1,
+      "repImageUrl": "https://i.imgur.com/qpgSoo5.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20231220193403",
+      "updatedDate": "20231220193403",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HJ3CCJ5PGV45N53EYQGHBKTJ\",\"components\":[{\"id\":\"SE-1280d857-a80a-4687-8ee7-fee5ed4845dc\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/qpgSoo5.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/qpgSoo5.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"qpgSoo5.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-fde8face-e67b-4148-9a83-08e02689d433\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-64194b22-59ea-428d-9909-889abeaecf18\",\"nodes\":[{\"id\":\"SE-25cd4737-3d03-4d6f-84a2-010e5c53df6a\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4daceec5-e996-42f4-b4a9-ae197e6a17bb\",\"nodes\":[{\"id\":\"SE-cc3767ef-034d-4435-8a0a-194864bb121d\",\"value\":\"카운터사이드 운영팀 입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-be2c6074-0455-4e5e-b834-d7a526944e8a\",\"nodes\":[{\"id\":\"SE-dc166763-7faf-44bd-b890-d9818bec8c07\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-66b7a2c1-f352-4023-9f02-d6a464ce1e27\",\"nodes\":[{\"id\":\"SE-d437abe4-91a1-456c-a2f8-94d2d2d2bbd3\",\"value\":\"먼저, 2023 건틀렛 밸런스 관련 설문조사에 관심을 갖고 참여해주신 사장님들께 감사드리며, \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-eacf3ed1-2430-4f01-889f-bf5f43e0a033\",\"nodes\":[{\"id\":\"SE-952b7501-4041-49cb-a110-e0885a411cee\",\"value\":\"보상 지급이 지연된 점 고개 숙여 사과드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-33141e1a-f98a-422d-9dda-f8868b0edb80\",\"nodes\":[{\"id\":\"SE-231ffa6d-fa15-46ec-990b-68e46c4a62cc\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-516d3fa9-58a2-453d-9a5c-078fd761a140\",\"nodes\":[{\"id\":\"SE-46103882-fead-4db3-9fa3-20730a798de4\",\"value\":\"앞서 설문조사 공지를 통해 12.20(수) 정기 점검 시 설문조사 참여 보상을 지급해 드리기로 안내해 드렸습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b6a52836-aad4-44e1-bdae-dd73756cdf40\",\"nodes\":[{\"id\":\"SE-e22c4ba7-5dd5-4c7c-8420-b51127ee8473\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2df9b4d9-42b1-48aa-adb8-3ccafee366ab\",\"nodes\":[{\"id\":\"SE-2e762fca-1da6-4116-a89f-3062a4a00bed\",\"value\":\"그러나, 한국과 글로벌 서버의 많은 사장님들께서 설문조사에 참여해 주셨고, 보상 지급을 위한 데이터 추출 작업에 다소 시간이 소요되고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1c7d6244-4cde-4f98-8933-c1d891d20b92\",\"nodes\":[{\"id\":\"SE-362e78c8-0a07-4629-9fc7-544002f24886\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5baedb77-c309-457b-927b-db06cdb529a5\",\"nodes\":[{\"id\":\"SE-a0ccc869-cf14-40e1-92ab-fd1ac3fe1a8e\",\"value\":\"이로 인해 보상 지급이 지연되어 12/21(목) 지급될 예정인 점 안내해 드리며,\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-49ec2ca8-82e2-4a6b-89a2-a0f1579b15b3\",\"nodes\":[{\"id\":\"SE-022a202b-0876-4ede-be4c-a43bd6c54ba8\",\"value\":\"약속드린 보상 지급이 늦어진 점 다시 한번 사장님들께 사과의 말씀을 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e96dc2b3-ee5b-4494-9c6b-536f8d3ca5ac\",\"nodes\":[{\"id\":\"SE-042a4b5a-2371-48e8-836f-ed1d547cfcf7\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2bd172e8-82c5-44ac-899f-f958c932466b\",\"nodes\":[{\"id\":\"SE-6ba3224f-d7d9-41a8-8873-51f064d60f8d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":250,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 1,
+      "commentCount": 1,
+      "replyCount": 0,
+      "exposeCount": 1
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3308197",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3308197"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 12,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 565,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3308197
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3308197,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3308197",
+        "title": "2023 건틀렛 밸런스 관련 설문조사 참여 보상 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 12,
+        "nerf": 1,
+        "repImageUrl": "https://i.imgur.com/qpgSoo5.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20231220193403",
+        "updatedDate": "20231220193403",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-1280d857-a80a-4687-8ee7-fee5ed4845dc\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-1280d857-a80a-4687-8ee7-fee5ed4845dc\", \"src\" : \"https://i.imgur.com/qpgSoo5.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/qpgSoo5.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-fde8face-e67b-4148-9a83-08e02689d433\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-64194b22-59ea-428d-9909-889abeaecf18\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-25cd4737-3d03-4d6f-84a2-010e5c53df6a\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4daceec5-e996-42f4-b4a9-ae197e6a17bb\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-cc3767ef-034d-4435-8a0a-194864bb121d\">카운터사이드 운영팀 입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-be2c6074-0455-4e5e-b834-d7a526944e8a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-dc166763-7faf-44bd-b890-d9818bec8c07\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-66b7a2c1-f352-4023-9f02-d6a464ce1e27\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d437abe4-91a1-456c-a2f8-94d2d2d2bbd3\">먼저, 2023 건틀렛 밸런스 관련 설문조사에 관심을 갖고 참여해주신 사장님들께 감사드리며, </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-eacf3ed1-2430-4f01-889f-bf5f43e0a033\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-952b7501-4041-49cb-a110-e0885a411cee\">보상 지급이 지연된 점 고개 숙여 사과드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-33141e1a-f98a-422d-9dda-f8868b0edb80\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-231ffa6d-fa15-46ec-990b-68e46c4a62cc\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-516d3fa9-58a2-453d-9a5c-078fd761a140\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-46103882-fead-4db3-9fa3-20730a798de4\">앞서 설문조사 공지를 통해 12.20(수) 정기 점검 시 설문조사 참여 보상을 지급해 드리기로 안내해 드렸습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b6a52836-aad4-44e1-bdae-dd73756cdf40\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e22c4ba7-5dd5-4c7c-8420-b51127ee8473\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2df9b4d9-42b1-48aa-adb8-3ccafee366ab\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2e762fca-1da6-4116-a89f-3062a4a00bed\">그러나, 한국과 글로벌 서버의 많은 사장님들께서 설문조사에 참여해 주셨고, 보상 지급을 위한 데이터 추출 작업에 다소 시간이 소요되고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1c7d6244-4cde-4f98-8933-c1d891d20b92\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-362e78c8-0a07-4629-9fc7-544002f24886\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5baedb77-c309-457b-927b-db06cdb529a5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a0ccc869-cf14-40e1-92ab-fd1ac3fe1a8e\">이로 인해 보상 지급이 지연되어 12/21(목) 지급될 예정인 점 안내해 드리며,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-49ec2ca8-82e2-4a6b-89a2-a0f1579b15b3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-022a202b-0876-4ede-be4c-a43bd6c54ba8\">약속드린 보상 지급이 늦어진 점 다시 한번 사장님들께 사과의 말씀을 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e96dc2b3-ee5b-4494-9c6b-536f8d3ca5ac\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-042a4b5a-2371-48e8-836f-ed1d547cfcf7\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2bd172e8-82c5-44ac-899f-f958c932466b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6ba3224f-d7d9-41a8-8873-51f064d60f8d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 1,
+        "commentCount": 1,
+        "replyCount": 0,
+        "exposeCount": 1
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3308197",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3308197"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 12,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 565,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3306843,
+      "postFeedId": 3376907,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3308197
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2425581,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2425581",
+      "title": "하프 애니버서리 기념 쿠폰",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 10,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/8KSbdY6.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230724221636",
+      "updatedDate": "20230724221636",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-21ae22eb-554b-4d23-826e-f488f2021acd\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/8KSbdY6.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/8KSbdY6.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"8KSbdY6.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-cf085bc9-4d01-4879-8733-285883e8c237\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-dbfd3190-c538-4e70-9358-4d509a6febe5\",\"nodes\":[{\"id\":\"SE-51495151-d399-4084-a084-ccc31a485e54\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-5ec5d179-5696-4041-90e0-83e9589d3c67\",\"nodes\":[{\"id\":\"SE-9e534623-790b-4fa7-afae-521f633828fa\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-89776649-60fa-4163-a029-b82738747d04\",\"nodes\":[{\"id\":\"SE-4782a5e8-9aad-4412-8618-a5dcfb914942\",\"value\":\"TALK:SIDE를 통해 공개된 글로벌 원년 하프 애니버서리 기념 쿠폰을 안내해 드립니다. \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-9b460755-7c60-4656-9868-611392366eb1\",\"nodes\":[{\"id\":\"SE-796b76b0-0c4e-48be-87f8-102491b8b164\",\"value\":\"해당 쿠폰은 8월 2일부터 사용하실 수 있으니 참고해 주세요! \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-2a9c2ab8-3897-4af6-8063-0d86ce78d13e\",\"nodes\":[{\"id\":\"SE-29684952-aaa6-48f7-ae08-eed16c90f9ca\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-4132a023-82cd-48df-a2f7-a0a057580939\",\"nodes\":[{\"id\":\"SE-697a9bd2-b010-4574-9711-ff0b6e1154fc\",\"value\":\"▼ 쿠폰 코드 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-65bd5a7a-bfad-4008-a925-033e783fab87\",\"nodes\":[{\"id\":\"SE-53ca8cf0-62f9-458a-ad69-df7e4b146bc4\",\"value\":\"▷ HAPPYHALFANNIV23 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-573bae40-9d92-418a-aa16-7dc7e88798d5\",\"nodes\":[{\"id\":\"SE-37afab1c-9304-413a-b9eb-31ef24db1546\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-14628f53-38e9-438c-9e0e-1a11a3b78fac\",\"nodes\":[{\"id\":\"SE-caa1440d-98f0-4bb9-a7cb-128ed5a0a930\",\"value\":\"▼ 쿠폰 보상 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-57f97b9c-b633-4d16-907f-00863af29ff3\",\"nodes\":[{\"id\":\"SE-145a814e-33d4-4bf2-b007-139fc8a6d8bb\",\"value\":\"▷ [하프애니버서리] 각성 사원 추천서 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-f73e5c1e-e9e2-4d69-99e7-a74fb4af20b0\",\"nodes\":[{\"id\":\"SE-83be5161-e578-4f59-b2bb-9d4d8a2f47cb\",\"value\":\"▷ [하프애니버서리]  SSR 사원 영입권 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-e381759b-1166-4bf0-95dd-5866b52b8675\",\"nodes\":[{\"id\":\"SE-dde70d58-c355-4ab9-9d0f-e3d3363890cd\",\"value\":\"▷ [하프애니버서리]  SSR 오퍼레이터 영입권 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-86a8c2e6-f4d9-4be7-aaf8-26ba51113e4c\",\"nodes\":[{\"id\":\"SE-247b6783-f502-4d52-8c9c-17a32fe3c1a4\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-09e1e30e-9d45-458c-b841-54707f0bf497\",\"nodes\":[{\"id\":\"SE-6b653703-6382-427b-ac74-f3e3613104b4\",\"value\":\"▼ 사용 기간 \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-3782f6a6-c661-4fc9-adf1-0300bbf474f0\",\"value\":\"▷ 2023.8.2(수)00:00 ~ 2023.9.9(토) 23:59까지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 8,
+      "commentCount": 7,
+      "replyCount": 1,
+      "exposeCount": 8
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2425581",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2425581"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 16,
+      "boardName": "이벤트 안내",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 10,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 5834,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2425581
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2425581,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2425581",
+        "title": "하프 애니버서리 기념 쿠폰",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 10,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/8KSbdY6.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230724221636",
+        "updatedDate": "20230724221636",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-21ae22eb-554b-4d23-826e-f488f2021acd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-21ae22eb-554b-4d23-826e-f488f2021acd\", \"src\" : \"https://i.imgur.com/8KSbdY6.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/8KSbdY6.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-cf085bc9-4d01-4879-8733-285883e8c237\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-dbfd3190-c538-4e70-9358-4d509a6febe5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-51495151-d399-4084-a084-ccc31a485e54\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5ec5d179-5696-4041-90e0-83e9589d3c67\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-9e534623-790b-4fa7-afae-521f633828fa\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-89776649-60fa-4163-a029-b82738747d04\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4782a5e8-9aad-4412-8618-a5dcfb914942\">TALK:SIDE를 통해 공개된 글로벌 원년 하프 애니버서리 기념 쿠폰을 안내해 드립니다. </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9b460755-7c60-4656-9868-611392366eb1\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-796b76b0-0c4e-48be-87f8-102491b8b164\">해당 쿠폰은 8월 2일부터 사용하실 수 있으니 참고해 주세요! </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-2a9c2ab8-3897-4af6-8063-0d86ce78d13e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-29684952-aaa6-48f7-ae08-eed16c90f9ca\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4132a023-82cd-48df-a2f7-a0a057580939\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-697a9bd2-b010-4574-9711-ff0b6e1154fc\"><b>▼ 쿠폰 코드 </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-65bd5a7a-bfad-4008-a925-033e783fab87\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-53ca8cf0-62f9-458a-ad69-df7e4b146bc4\">▷ HAPPYHALFANNIV23 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-573bae40-9d92-418a-aa16-7dc7e88798d5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-37afab1c-9304-413a-b9eb-31ef24db1546\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-14628f53-38e9-438c-9e0e-1a11a3b78fac\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-caa1440d-98f0-4bb9-a7cb-128ed5a0a930\"><b>▼ 쿠폰 보상 </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-57f97b9c-b633-4d16-907f-00863af29ff3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-145a814e-33d4-4bf2-b007-139fc8a6d8bb\">▷ [하프애니버서리] 각성 사원 추천서 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f73e5c1e-e9e2-4d69-99e7-a74fb4af20b0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-83be5161-e578-4f59-b2bb-9d4d8a2f47cb\">▷ [하프애니버서리]  SSR 사원 영입권 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e381759b-1166-4bf0-95dd-5866b52b8675\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-dde70d58-c355-4ab9-9d0f-e3d3363890cd\">▷ [하프애니버서리]  SSR 오퍼레이터 영입권 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-86a8c2e6-f4d9-4be7-aaf8-26ba51113e4c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-247b6783-f502-4d52-8c9c-17a32fe3c1a4\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-09e1e30e-9d45-458c-b841-54707f0bf497\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6b653703-6382-427b-ac74-f3e3613104b4\"><b>▼ 사용 기간 </b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3782f6a6-c661-4fc9-adf1-0300bbf474f0\">▷ 2023.8.2(수)00:00 ~ 2023.9.9(토) 23:59까지</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 8,
+        "commentCount": 7,
+        "replyCount": 1,
+        "exposeCount": 8
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2425581",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2425581"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 16,
+        "boardName": "이벤트 안내",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 10,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 5834,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2420602,
+      "postFeedId": 2430758,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2425581
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576898,
+  "folder": "[웹툰] WINDY - 심의회 극장_",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 심의회 극장_/index.html",
+  "title": "[웹툰] WINDY - 심의회 극장?",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:20:50",
+  "updated_at": "2023-02-15T18:20:50",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576898",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg3/MDAxNjc2NDUyODE2MzU4.wUqzCAL5iASE23na3InqQhROBaaPv4AFMwooxPBJF4wg.uvLEvT3UFE4eDuUP95GAEaXEmf5oLBc8KJluZy77q-sg.PNG/9%ED%99%94%EC%99%84%EC%84%B1220816PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg3/MDAxNjc2NDUyODE2MzU4.wUqzCAL5iASE23na3InqQhROBaaPv4AFMwooxPBJF4wg.uvLEvT3UFE4eDuUP95GAEaXEmf5oLBc8KJluZy77q-sg.PNG/9%ED%99%94%EC%99%84%EC%84%B1220816PNG.png",
+      "asset_path": "assets/24-official-webtoon/1576898-1/f95c74644f61766fea87c0f96697350ca0673305bf8d0e5e756bdedbdc8f0766.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576898-1/f95c74644f61766fea87c0f96697350ca0673305bf8d0e5e756bdedbdc8f0766.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576898-1/f95c74644f61766fea87c0f96697350ca0673305bf8d0e5e756bdedbdc8f0766.png",
+      "bytes": 2029463,
+      "sha256": "f95c74644f61766fea87c0f96697350ca0673305bf8d0e5e756bdedbdc8f0766",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "2ed68ea54a2222b01971635692177c2ed802bd4953deeaee3f50cf2f52438c74",
+  "localized_body_sha256": "24f5455bada5628938d294a9efe1e2e2a8ae443342bc24addd9feb4a8ab1e370"
+}

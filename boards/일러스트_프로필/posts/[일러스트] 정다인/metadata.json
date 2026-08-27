@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675559,
+  "folder": "[일러스트] 정다인",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 정다인/index.html",
+  "title": "[일러스트] 정다인",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T15:03:40",
+  "updated_at": "2023-03-10T15:03:40",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675559",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjE0/MDAxNjc4MzcxNjcyNDgx.xvjesCSrry82NGAeUTT0jk1aiaSSlct36XEdocTYVD8g.xUSMiR5ILtaovqJCVXk9RXsLs8DVLORMJIoGYuPOxf8g.PNG/%EC%A0%95%EB%8B%A4%EC%9D%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjE0/MDAxNjc4MzcxNjcyNDgx.xvjesCSrry82NGAeUTT0jk1aiaSSlct36XEdocTYVD8g.xUSMiR5ILtaovqJCVXk9RXsLs8DVLORMJIoGYuPOxf8g.PNG/%EC%A0%95%EB%8B%A4%EC%9D%B8.png",
+      "asset_path": "assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "bytes": 805661,
+      "sha256": "8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "abd141e1196c648fcfdce8e6dacfd3527714768d83aec877095cd35f9ff16518",
+  "localized_body_sha256": "f5e2ed1d601475b150edb62874102c493035b3c39a0162728792f6da1ebbda80"
+}

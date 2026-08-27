@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 5690524,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-5690524",
+      "title": "바니걸 에클레시아 굿즈 환불 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 6,
+      "nerf": 1,
+      "repImageUrl": "https://i.imgur.com/zHBe2Mi.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20250228190322",
+      "updatedDate": "20250228190322",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JN602EEDY22XR4DG8VZSVQC5\",\"components\":[{\"id\":\"SE-2d77d64e-fed9-4515-8b9f-1860abe270e6\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/zHBe2Mi.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/zHBe2Mi.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"zHBe2Mi.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-b7b41b1f-4da1-4816-b84f-1a53581343ec\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-92f0b01d-7517-4882-bcd7-9cbd066b808e\",\"nodes\":[{\"id\":\"SE-81d855e6-1247-45ab-a5f8-bd2236e0ef21\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bba8dbc9-52c8-45ca-b480-47eb22d57ee7\",\"nodes\":[{\"id\":\"SE-7a8b9415-52ee-4fe3-9036-0336bca79d13\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0bc2984f-c416-4630-afdc-7c4f6f0942a8\",\"nodes\":[{\"id\":\"SE-57b2f96e-152e-439a-860b-d2c06d0c80f3\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b6c0510f-2b70-469c-a40f-bddbde1b0bbd\",\"nodes\":[{\"id\":\"SE-32d112d7-dec1-4db5-8f5b-90e77e5b6ff4\",\"value\":\"카페 스트레가 온라인 팝업 스토어에서 구매하신 바니걸 에클레시아 굿즈의 환불과 관련하여 안내 드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9fca9909-91ce-4ca8-aa0f-112ee0b3c53f\",\"nodes\":[{\"id\":\"SE-7078b86f-584b-4f13-8ec0-0a8fa7c33d33\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d62ace5-723c-4c5a-abdb-024da9f71d7f\",\"nodes\":[{\"id\":\"SE-d3444cd7-4bc7-4431-b514-add54273d863\",\"value\":\"먼저 환불 형태가 이전에 안내해 드린 형태와 조금 변경되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e980a5ff-933b-4f47-88c5-5deaec2c87af\",\"nodes\":[{\"id\":\"SE-9c1b2c31-e484-425b-8831-4b56a2f6f4d7\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-713fc725-d32e-4039-941a-530d2a129bc3\",\"nodes\":[{\"id\":\"SE-be40c081-0110-49f0-a55b-385bd46d6010\",\"value\":\"기존 안내를 통해 환불은 네이버 페이 머니 형태로 환불을 진행해 드린다고 안내해 드렸으나, 환불은 굿즈를 구매 시 사용하셨던 결제 수단으로 결제 취소 형태로 환불이 진행될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5de8756e-d2a7-4a93-9df7-c28940c7ad4b\",\"nodes\":[{\"id\":\"SE-e7cd4b40-9fc7-4346-a776-b524f01b9728\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-47ae6f15-4e40-4b1a-ba3f-b5cbe82c6f66\",\"nodes\":[{\"id\":\"SE-3839aee7-a5db-4067-a808-72123a6719ef\",\"value\":\"환불 대상의 경우 카페 스트레가 팝업 스토어에서 해당 굿즈를 구매하신 이력이 있는 모든 사장님들이 대상이며, 다음 주 중으로 환불이 진행될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-490cd783-576d-402a-bc93-bac6f3e8fa36\",\"nodes\":[{\"id\":\"SE-e787c852-d6c2-49d9-94c2-4334d2e36dba\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-179a8f23-1ad7-4ef5-984c-a8e7386a6e6f\",\"nodes\":[{\"id\":\"SE-69dd7936-0cfb-4fda-b430-09dcc59ee9c5\",\"value\":\"환불과 관련한 상세 문의는 구매하신 네이버 스마트 스토어 문의를 통해 문의해 주시면 자세하게 안내해 드리도록 하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-96005cd4-d7e1-4959-a558-1dcd0ecef67c\",\"nodes\":[{\"id\":\"SE-d0130603-e291-4860-86ca-7fb38a44fb8c\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-54335334-1d3f-4038-b1a8-ac658a7e353a\",\"nodes\":[{\"id\":\"SE-ac2d80e6-898d-43f7-addc-572764ce6956\",\"value\":\"다시 한번 이번 굿즈로 인해 심려를 끼쳐드리게 된 점 사과의 말씀드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0d37745f-23d1-4796-8022-b531f16f27ce\",\"nodes\":[{\"id\":\"SE-ca883c6e-e94b-418b-a4b5-73260179f34d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":96,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 3,
+      "commentCount": 1,
+      "replyCount": 2,
+      "exposeCount": 3
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5690524",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5690524"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 6,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 611,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 5690524
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 5690524,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-5690524",
+        "title": "바니걸 에클레시아 굿즈 환불 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 6,
+        "nerf": 1,
+        "repImageUrl": "https://i.imgur.com/zHBe2Mi.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20250228190322",
+        "updatedDate": "20250228190322",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-2d77d64e-fed9-4515-8b9f-1860abe270e6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-2d77d64e-fed9-4515-8b9f-1860abe270e6\", \"src\" : \"https://i.imgur.com/zHBe2Mi.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/zHBe2Mi.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-b7b41b1f-4da1-4816-b84f-1a53581343ec\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-92f0b01d-7517-4882-bcd7-9cbd066b808e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-81d855e6-1247-45ab-a5f8-bd2236e0ef21\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bba8dbc9-52c8-45ca-b480-47eb22d57ee7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-7a8b9415-52ee-4fe3-9036-0336bca79d13\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0bc2984f-c416-4630-afdc-7c4f6f0942a8\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-57b2f96e-152e-439a-860b-d2c06d0c80f3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b6c0510f-2b70-469c-a40f-bddbde1b0bbd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-32d112d7-dec1-4db5-8f5b-90e77e5b6ff4\">카페 스트레가 온라인 팝업 스토어에서 구매하신 바니걸 에클레시아 굿즈의 환불과 관련하여 안내 드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9fca9909-91ce-4ca8-aa0f-112ee0b3c53f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-7078b86f-584b-4f13-8ec0-0a8fa7c33d33\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d62ace5-723c-4c5a-abdb-024da9f71d7f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d3444cd7-4bc7-4431-b514-add54273d863\">먼저 환불 형태가 이전에 안내해 드린 형태와 조금 변경되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e980a5ff-933b-4f47-88c5-5deaec2c87af\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-9c1b2c31-e484-425b-8831-4b56a2f6f4d7\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-713fc725-d32e-4039-941a-530d2a129bc3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-be40c081-0110-49f0-a55b-385bd46d6010\">기존 안내를 통해 환불은 네이버 페이 머니 형태로 환불을 진행해 드린다고 안내해 드렸으나, 환불은 굿즈를 구매 시 사용하셨던 결제 수단으로 결제 취소 형태로 환불이 진행될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5de8756e-d2a7-4a93-9df7-c28940c7ad4b\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-e7cd4b40-9fc7-4346-a776-b524f01b9728\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-47ae6f15-4e40-4b1a-ba3f-b5cbe82c6f66\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3839aee7-a5db-4067-a808-72123a6719ef\">환불 대상의 경우 카페 스트레가 팝업 스토어에서 해당 굿즈를 구매하신 이력이 있는 모든 사장님들이 대상이며, 다음 주 중으로 환불이 진행될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-490cd783-576d-402a-bc93-bac6f3e8fa36\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-e787c852-d6c2-49d9-94c2-4334d2e36dba\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-179a8f23-1ad7-4ef5-984c-a8e7386a6e6f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-69dd7936-0cfb-4fda-b430-09dcc59ee9c5\">환불과 관련한 상세 문의는 구매하신 네이버 스마트 스토어 문의를 통해 문의해 주시면 자세하게 안내해 드리도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-96005cd4-d7e1-4959-a558-1dcd0ecef67c\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-d0130603-e291-4860-86ca-7fb38a44fb8c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-54335334-1d3f-4038-b1a8-ac658a7e353a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ac2d80e6-898d-43f7-addc-572764ce6956\">다시 한번 이번 굿즈로 인해 심려를 끼쳐드리게 된 점 사과의 말씀드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0d37745f-23d1-4796-8022-b531f16f27ce\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ca883c6e-e94b-418b-a4b5-73260179f34d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 3,
+        "commentCount": 1,
+        "replyCount": 2,
+        "exposeCount": 3
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5690524",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5690524"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 6,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 611,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 5645551,
+      "postFeedId": 5708427,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 5690524
+    }
+  }
+}

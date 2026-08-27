@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2808083,
+  "folder": "[웹툰] windy - 여긴 어디, 나는 누구_",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 여긴 어디, 나는 누구_/index.html",
+  "title": "[웹툰] windy - 여긴 어디, 나는 누구?",
+  "author": "GM 이수연",
+  "created_at": "2023-09-20T14:00:35",
+  "updated_at": "2023-09-20T14:00:35",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2808083",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/5ez2xTw.jpg",
+      "resolved_source_url": "https://i.imgur.com/5ez2xTw.jpg",
+      "asset_path": "assets/24-official-webtoon/2808083-1/58af4d5b6b42dc0c1c6cc6e88e05ea02ce9c3fd9117f43a289a2fbe7ef5d8cbd.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2808083-1/58af4d5b6b42dc0c1c6cc6e88e05ea02ce9c3fd9117f43a289a2fbe7ef5d8cbd.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2808083-1/58af4d5b6b42dc0c1c6cc6e88e05ea02ce9c3fd9117f43a289a2fbe7ef5d8cbd.jpg",
+      "bytes": 1560955,
+      "sha256": "58af4d5b6b42dc0c1c6cc6e88e05ea02ce9c3fd9117f43a289a2fbe7ef5d8cbd",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "466b354935f10bd84b65db4f87095b05d828b47a0b191b2761040981557774b0",
+  "localized_body_sha256": "6fdd0ccf29ca1263952082f6c67635b21754fd174462c8e4c3163b9e11ecc682"
+}

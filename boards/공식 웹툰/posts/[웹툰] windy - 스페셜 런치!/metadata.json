@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2842451,
+  "folder": "[웹툰] windy - 스페셜 런치!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 스페셜 런치!/index.html",
+  "title": "[웹툰] windy - 스페셜 런치!",
+  "author": "GM 이수연",
+  "created_at": "2023-09-27T14:00:31",
+  "updated_at": "2023-09-27T14:00:31",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2842451",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/j2mgNWz.jpg",
+      "resolved_source_url": "https://i.imgur.com/j2mgNWz.jpg",
+      "asset_path": "assets/24-official-webtoon/2842451-1/e96a079c1b03f48ac0640f1ec855e6ed1b5d13a1d5fcda5321249588a8ee7a1c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2842451-1/e96a079c1b03f48ac0640f1ec855e6ed1b5d13a1d5fcda5321249588a8ee7a1c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2842451-1/e96a079c1b03f48ac0640f1ec855e6ed1b5d13a1d5fcda5321249588a8ee7a1c.jpg",
+      "bytes": 1688014,
+      "sha256": "e96a079c1b03f48ac0640f1ec855e6ed1b5d13a1d5fcda5321249588a8ee7a1c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "8908b93d70de8c3755e795ecdc5cb109c82990a8ead95b85e05ae3265767c00a",
+  "localized_body_sha256": "3ed6488167a7e9171b56acb4c85155a84b0d690e7139395fabec92d83af1e38f"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2623138,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2623138",
+      "title": "라스트 스탠드 관련 설문조사 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/G1AFE0t.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230816160039",
+      "updatedDate": "20230816160039",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-2ffa3a92-3800-4f5f-b339-4afad0709ed5\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/G1AFE0t.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/G1AFE0t.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"G1AFE0t.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-7a9b14c4-4d0b-490f-ab08-7f83e990a109\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-9da04289-7905-4638-a6c5-5d40d3fae20b\",\"nodes\":[{\"id\":\"SE-06359fec-ea14-40c4-983a-a4365124416f\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5b4b89b5-0b50-4688-b180-449cfbd516cf\",\"nodes\":[{\"id\":\"SE-cbf1aef6-4786-48e4-92ef-ac21815edc2f\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-39e9149e-8e0d-4558-9b04-7611a855310a\",\"nodes\":[{\"id\":\"SE-4ba29119-f10a-48b1-93b5-188603c3c436\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-413a592c-3993-433a-9493-8a4cf71cd648\",\"nodes\":[{\"id\":\"SE-b8e2315c-0cb3-4dfb-9df4-4b6b0a17ac98\",\"value\":\"8/16(수) 업데이트를 통해 새로운 컨텐츠인 라스트 스탠드가 업데이트되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d1681052-fa3d-4a31-8663-1ea6b2e21d17\",\"nodes\":[{\"id\":\"SE-cd14c796-468f-44ef-b79f-988dc74339fc\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6494d672-729a-4133-b720-3034eb76792a\",\"nodes\":[{\"id\":\"SE-c5773b69-a120-4868-9c05-a3c2e323906c\",\"value\":\"사장님들께서 오랫동안 기다리셨던 컨텐츠인 만큼 사장님들의 소중한 의견을 구하여 더욱 즐거운 컨텐츠로 만들어가려고 합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b8118766-a653-4f7d-805e-98a9e14e0726\",\"nodes\":[{\"id\":\"SE-d0b11523-905a-45c7-bc20-cb4dc8ab4582\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-99fb5a96-76b7-4597-9f85-b154863a3252\",\"nodes\":[{\"id\":\"SE-16aa885e-721c-4018-8ba4-59358abdd9ca\",\"value\":\"라스트 스탠드를 플레이하신 뒤 아래 설문조사에 참여해 주신다면 더 만족스러운 컨텐츠를 제공해 드릴 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-00920f11-2dd5-4cd9-b316-1826c8964bda\",\"nodes\":[{\"id\":\"SE-19375bbd-c646-4df1-a4b6-a29f4c6a5789\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-511802d4-94f2-494d-a518-99682b580f52\",\"nodes\":[{\"id\":\"SE-f35cda75-8774-48d3-8e9e-8eb16f1d4652\",\"value\":\"설문조사를 보내주신 사장님들께는 소정의 선물도 드릴 예정이니 많은 관심과 참여 부탁드립니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-849e20af-36fd-4da6-b3a6-68137da35ff8\",\"nodes\":[{\"id\":\"SE-4c48a0c2-6876-40a8-8089-bd3df7375db4\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-df50f38c-be86-4f95-b3cb-1ee34e9de056\",\"nodes\":[{\"id\":\"SE-63be6c5b-c228-416a-8024-292e183bb699\",\"value\":\"▶ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-ff098961-af7c-4ab3-ac71-d16095dba94c\",\"value\":\"[라스트 스탠드 관련 설문조사]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"underline\":true,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://docs.google.com/forms/d/e/1FAIpQLSdLxvQCJMMASQzGMn-eHzLM2BIZ4kn4tgNi6vEuFaCPjXtL6A/viewform\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-a50403cd-e5f0-482b-8221-0f8fc6747e5e\",\"value\":\" 바로가기\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1b4e042a-338c-4327-9bd4-bd7edcf99177\",\"nodes\":[{\"id\":\"SE-f60fe38c-2247-487f-a35d-7a35165e83be\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2a1eddb0-98dd-49d9-a3f5-93d1074edbb2\",\"nodes\":[{\"id\":\"SE-b5911d87-61b1-472e-8b32-4f07f786d823\",\"value\":\"◈ 진행기간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-57438766-86d7-44d5-b3fa-29229048da52\",\"nodes\":[{\"id\":\"SE-4f133d8f-89b2-48c3-9fad-94dbeb75f383\",\"value\":\"- 2023.8.16(수) 16:00 ~ 2023.8.23(수) 23:59\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6c8c7f6d-3929-40f5-b23f-e6ad61861e8d\",\"nodes\":[{\"id\":\"SE-6c4de902-c92d-424e-b44f-399eca50b28f\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f2462c13-b085-407e-ab16-daf69214783a\",\"nodes\":[{\"id\":\"SE-99b3ece2-fbe3-49ee-819f-ccb100db59d5\",\"value\":\"◈ 참여 보상\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-258d44bf-eba3-4e7a-8520-89f4b680453f\",\"nodes\":[{\"id\":\"SE-47c68817-1880-458c-8ff3-f6bbcddbf517\",\"value\":\"- 500 쿼츠\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5e1a49be-d9aa-4770-b829-119c06f0313e\",\"nodes\":[{\"id\":\"SE-82c9a64c-d3aa-46e7-8f67-2e6952eae6b4\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4464d71d-560a-4bda-8cca-236ff1fb4558\",\"nodes\":[{\"id\":\"SE-df687737-fcbf-4edf-ac4f-3d8f034de29f\",\"value\":\"◈ 지급 일시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c77ecb0c-dc54-4d7d-8728-36e54df3ddf3\",\"nodes\":[{\"id\":\"SE-8835ede4-6511-4a75-b4c3-60a5a853f9b5\",\"value\":\"- 2023.8.30(수) 정기점검 시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-294c4075-c175-4797-b8a2-01fb22415ccc\",\"nodes\":[{\"id\":\"SE-93eb2787-f4b8-4d54-9431-c02fdd1845a6\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f54c5cc2-64ee-4f65-9e2d-7e6beae4ad87\",\"nodes\":[{\"id\":\"SE-6a588072-2e03-4685-affb-c0ecd24d3350\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a760c02d-9f36-4eff-9d41-0306503b0e33\",\"nodes\":[{\"id\":\"SE-70fda5f6-3971-4e82-830f-f5f93443d64f\",\"value\":\"- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2bda3e2d-d126-420f-918f-44d8d590a454\",\"nodes\":[{\"id\":\"SE-8fa2c0e1-71ca-4509-bdf1-eb34b1b1335b\",\"value\":\"- 설문 제출 시 기재한 게임 내 사업자 등록 번호가 부정확한 경우 보상 지급이 가능하지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-789c2c22-b289-4b4a-8696-51fc2287d302\",\"nodes\":[{\"id\":\"SE-b53206a3-c9f2-4e1a-8d3b-8cd791aa6d04\",\"value\":\"- 설문조사 내용 및 일정은 당사의 사정에 따라 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2623138",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2623138"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 1384,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2623138
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2623138,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2623138",
+        "title": "라스트 스탠드 관련 설문조사 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/G1AFE0t.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230816160039",
+        "updatedDate": "20230816160039",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-2ffa3a92-3800-4f5f-b339-4afad0709ed5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-2ffa3a92-3800-4f5f-b339-4afad0709ed5\", \"src\" : \"https://i.imgur.com/G1AFE0t.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/G1AFE0t.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-7a9b14c4-4d0b-490f-ab08-7f83e990a109\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9da04289-7905-4638-a6c5-5d40d3fae20b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-06359fec-ea14-40c4-983a-a4365124416f\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5b4b89b5-0b50-4688-b180-449cfbd516cf\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-cbf1aef6-4786-48e4-92ef-ac21815edc2f\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-39e9149e-8e0d-4558-9b04-7611a855310a\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-4ba29119-f10a-48b1-93b5-188603c3c436\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-413a592c-3993-433a-9493-8a4cf71cd648\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b8e2315c-0cb3-4dfb-9df4-4b6b0a17ac98\">8/16(수) 업데이트를 통해 새로운 컨텐츠인 라스트 스탠드가 업데이트되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d1681052-fa3d-4a31-8663-1ea6b2e21d17\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-cd14c796-468f-44ef-b79f-988dc74339fc\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6494d672-729a-4133-b720-3034eb76792a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c5773b69-a120-4868-9c05-a3c2e323906c\">사장님들께서 오랫동안 기다리셨던 컨텐츠인 만큼 사장님들의 소중한 의견을 구하여 더욱 즐거운 컨텐츠로 만들어가려고 합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b8118766-a653-4f7d-805e-98a9e14e0726\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-d0b11523-905a-45c7-bc20-cb4dc8ab4582\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-99fb5a96-76b7-4597-9f85-b154863a3252\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-16aa885e-721c-4018-8ba4-59358abdd9ca\">라스트 스탠드를 플레이하신 뒤 아래 설문조사에 참여해 주신다면 더 만족스러운 컨텐츠를 제공해 드릴 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-00920f11-2dd5-4cd9-b316-1826c8964bda\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-19375bbd-c646-4df1-a4b6-a29f4c6a5789\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-511802d4-94f2-494d-a518-99682b580f52\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f35cda75-8774-48d3-8e9e-8eb16f1d4652\">설문조사를 보내주신 사장님들께는 소정의 선물도 드릴 예정이니 많은 관심과 참여 부탁드립니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-849e20af-36fd-4da6-b3a6-68137da35ff8\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-4c48a0c2-6876-40a8-8089-bd3df7375db4\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-df50f38c-be86-4f95-b3cb-1ee34e9de056\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-63be6c5b-c228-416a-8024-292e183bb699\">▶ </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ff098961-af7c-4ab3-ac71-d16095dba94c\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdLxvQCJMMASQzGMn-eHzLM2BIZ4kn4tgNi6vEuFaCPjXtL6A/viewform\" class=\"se-link\" target=\"_blank\"><u><b>[라스트 스탠드 관련 설문조사]</b></u></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a50403cd-e5f0-482b-8221-0f8fc6747e5e\"> 바로가기</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1b4e042a-338c-4327-9bd4-bd7edcf99177\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-f60fe38c-2247-487f-a35d-7a35165e83be\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2a1eddb0-98dd-49d9-a3f5-93d1074edbb2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b5911d87-61b1-472e-8b32-4f07f786d823\"><b>◈ 진행기간</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-57438766-86d7-44d5-b3fa-29229048da52\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4f133d8f-89b2-48c3-9fad-94dbeb75f383\">- 2023.8.16(수) 16:00 ~ 2023.8.23(수) 23:59</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6c8c7f6d-3929-40f5-b23f-e6ad61861e8d\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-6c4de902-c92d-424e-b44f-399eca50b28f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f2462c13-b085-407e-ab16-daf69214783a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-99b3ece2-fbe3-49ee-819f-ccb100db59d5\"><b>◈ 참여 보상</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-258d44bf-eba3-4e7a-8520-89f4b680453f\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-47c68817-1880-458c-8ff3-f6bbcddbf517\">- 500 쿼츠</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5e1a49be-d9aa-4770-b829-119c06f0313e\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-82c9a64c-d3aa-46e7-8f67-2e6952eae6b4\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4464d71d-560a-4bda-8cca-236ff1fb4558\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-df687737-fcbf-4edf-ac4f-3d8f034de29f\"><b>◈ 지급 일시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c77ecb0c-dc54-4d7d-8728-36e54df3ddf3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8835ede4-6511-4a75-b4c3-60a5a853f9b5\">- 2023.8.30(수) 정기점검 시</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-294c4075-c175-4797-b8a2-01fb22415ccc\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-  se-style-unset \" id=\"SE-93eb2787-f4b8-4d54-9431-c02fdd1845a6\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f54c5cc2-64ee-4f65-9e2d-7e6beae4ad87\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6a588072-2e03-4685-affb-c0ecd24d3350\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a760c02d-9f36-4eff-9d41-0306503b0e33\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-70fda5f6-3971-4e82-830f-f5f93443d64f\">- 설문조사는 계정당 1회만 참여할 수 있으며, 제출하신 설문은 수정이 불가능합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2bda3e2d-d126-420f-918f-44d8d590a454\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8fa2c0e1-71ca-4509-bdf1-eb34b1b1335b\">- 설문 제출 시 기재한 게임 내 사업자 등록 번호가 부정확한 경우 보상 지급이 가능하지 않습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-789c2c22-b289-4b4a-8696-51fc2287d302\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-b53206a3-c9f2-4e1a-8d3b-8cd791aa6d04\">- 설문조사 내용 및 일정은 당사의 사정에 따라 변경, 수정되거나 취소될 수 있습니다. 변경 사항이 생기는 경우 본 공지를 통해 안내합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2623138",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2623138"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 1384,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2475187,
+      "postFeedId": 2683512,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2623138
+    }
+  }
+}

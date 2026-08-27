@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 5645269,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-5645269",
+      "title": "앱스토어 검수 지연으로 인한 일부 업데이트 내역 연기 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 6,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/4JJt1Uv.png",
+      "attachCount": 2,
+      "attachIconType": "PHOTO",
+      "createdDate": "20250219114910",
+      "updatedDate": "20250219114910",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JME15ENH4VQ6MV37PQXNBXS8\",\"components\":[{\"id\":\"SE-a42a0a10-d94c-4b20-83f5-01cea0fc5672\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/4JJt1Uv.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/4JJt1Uv.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"4JJt1Uv.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-3fa355de-c191-43b1-af2d-0f6102feec6e\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-3e4ac4db-e425-44ce-9fff-1270d0027d77\",\"nodes\":[{\"id\":\"SE-5cc25532-a2e6-402e-b0c0-c61060e0d50d\",\"value\":\"안녕하세요, 사장님\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-07e292be-3408-43a0-8a62-34766b71b433\",\"nodes\":[{\"id\":\"SE-4bac3c42-c4e8-424b-ac2d-444e9a5884b0\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-eeea532e-8367-46dc-8d7f-58827cd0b71b\",\"nodes\":[{\"id\":\"SE-c90b167f-52c7-4198-a7d4-a899d8676b22\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-11eec3e1-6366-4da2-96b3-be3c7929f5a5\",\"nodes\":[{\"id\":\"SE-a7ab5ddb-0efe-4c92-9a00-b8d1dee8ed54\",\"value\":\"2월 18일 공개된 2/19(수) 업데이트 점검 및 패치노트를 통해 금일 업데이트에서 신규 각성 사원 및 서브스트림, 각성 사원 전용 장비 등의 출시를 안내해 드렸습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-03393c26-26d7-41aa-b5f1-deb018c45746\",\"nodes\":[{\"id\":\"SE-b1c189a6-8922-47f3-8387-053040c2c29f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c6938711-7ab4-4bba-b5b7-bbbe5fe23722\",\"nodes\":[{\"id\":\"SE-aeea15a6-d480-442e-b9ae-766f5f201947\",\"value\":\"이러한 신규 콘텐츠 업데이트에는 신규 앱 업데이트가 필요한 상황으로, 개발팀에서는 사장님들께 문제없이 신규 콘텐츠 제공해 드리기 위해 평소와 동일한 일정, 동일한 방식으로 업데이트를 준비했습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c063b23a-95aa-469d-b0eb-01258ad14b3a\",\"nodes\":[{\"id\":\"SE-53dd907d-e42d-4dc8-b6bf-d82a4d5ab520\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ee67f336-44e1-49ca-8ede-987929043065\",\"nodes\":[{\"id\":\"SE-320544e5-9733-47eb-8268-0399da0a0219\",\"value\":\"다만 현재 앱스토어의 신규 앱 검수가 다소 지연되고 있어, 일부 콘텐츠의 업데이트 연기가 불가피하게 되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ddbda8e2-50f2-4d58-a0ca-e9e804b692a0\",\"nodes\":[{\"id\":\"SE-e2c75c8b-66bf-451c-af15-9c722c21cb93\",\"value\":\"이로 인해 패치노트를 통해 안내해 드린 모든 콘텐츠를 바로 사장님들께 선보이지 못하게 된 점 사과의 말씀드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9afd1b64-0b52-47db-b128-bf6f12fe5563\",\"nodes\":[{\"id\":\"SE-bb283e24-595a-49f8-9ce5-7a4932db2f80\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-02cb67f8-bd27-4933-b68c-0ae8f805eb5e\",\"nodes\":[{\"id\":\"SE-18cd677d-d294-4855-9e12-6665c9e95bc4\",\"value\":\"검수 지연으로 인해 업데이트가 연기되는 콘텐츠는 다음과 같습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c6dfb0be-cb20-426b-a292-a2c4145d51aa\",\"nodes\":[{\"id\":\"SE-72353f45-0a2d-49a2-9a2f-e5a1013a52c3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1b683f15-f34a-4405-8e27-4a6389746c62\",\"nodes\":[{\"id\":\"SE-e73d300b-a5f5-4c66-af54-861458ad97bf\",\"value\":\"▣ 검수 지연으로 인해 반영되지 않는 콘텐츠\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-01383b61-220a-4395-a00d-f045b3574d90\",\"nodes\":[{\"id\":\"SE-138e2a71-5c89-43bd-acab-7140e417cccf\",\"value\":\"- 정원의 샛별 솔로베의 전용 장비\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9917086f-bd81-45eb-b43c-460a6cad1207\",\"nodes\":[{\"id\":\"SE-3c2d1ed6-ab7b-4747-bf1c-334ef44df694\",\"value\":\"- 서브스트림 에피소드 [겨울방학] 어려움 스테이지\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-881bb18e-ef0b-46a1-8ed4-95302597bdfb\",\"nodes\":[{\"id\":\"SE-df6d6f5b-6a07-464b-9517-ea0c8051736f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2b2287e4-b233-4afe-9a8c-bcb28fcd1753\",\"nodes\":[{\"id\":\"SE-c148f4cc-9d77-4b83-b79f-9f1b091b3a00\",\"value\":\"전용 장비 관련 업데이트가 연기되어, 전용장비를 획득할 수 있는 겨울방학 어려움 스테이지는 앱 검수가 완료될 때까지 이용할 수 없습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-507cd657-61c9-4ea5-a0ae-3704b5b1f6f2\",\"nodes\":[{\"id\":\"SE-d51cdad6-4144-43e7-907a-a71111b5194a\",\"value\":\"※ 전용 장비 및 어려움 스테이지를 제외한 신규로 업데이트될 각성 사원, 서브스트림 등은 정상적으로 이용하실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-13b440d3-f884-41ea-b3b1-53f2b4b8c7ac\",\"nodes\":[{\"id\":\"SE-9eb687a8-50bc-4523-907e-674b5d34d9c2\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-be4c3bbe-3ce3-4c9e-b3dd-afae610a4506\",\"nodes\":[{\"id\":\"SE-1619001a-7fc2-4cc2-859c-e59f8360cef5\",\"value\":\"▣ 앱 업데이트가 필요한 오류 수정 사항\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-177261c7-a9f1-434d-a4b9-feb2b9a20fbe\",\"nodes\":[{\"id\":\"SE-c85733e6-9aee-462a-a86b-ce7c46e2c4ad\",\"value\":\"- 일부 환경에서 관리부  UI가 비정상적으로 보이는 오류\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-81236aef-b007-444a-b624-a0faf2d40f6b\",\"nodes\":[{\"id\":\"SE-e917ad91-1656-4d5f-aa01-0218343ba52c\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9fc07ea7-5281-49fc-9b0f-ac84a0117f4d\",\"nodes\":[{\"id\":\"SE-98753379-b66d-4035-9064-72cd14b3f407\",\"value\":\"현재 개발팀에서는 앱스토어 측에 긴급 심사 등 다양한 방법을 통해 빠르게 검수 결과를 받을 수 있도록 노력하고 있으며, 앱 검수가 완료되면 임시 점검 등을 통하여 연기된 콘텐츠를 이용하실 수 있도록 진행할 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d8ebae6-4fbb-400e-8f48-bf5c094d91d6\",\"nodes\":[{\"id\":\"SE-f4637845-1934-4c50-afb8-d8607aea4717\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2dcc5d22-4428-4cea-bff2-2ec6e5c39e46\",\"nodes\":[{\"id\":\"SE-6a266dde-d0b8-4b0e-958e-648958c738a8\",\"value\":\"검수 완료 후 진행되는 임시 점검에 대해서는 별도의 공지를 통해 안내해 드릴 수 있도록 하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-569ab4ca-9fa0-448f-9dc8-1a34b6152b19\",\"nodes\":[{\"id\":\"SE-3570a88b-ef8d-495a-ba38-a1a830c2f77a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0203201a-9f43-4094-9812-36baab48e55c\",\"nodes\":[{\"id\":\"SE-6d1b1ff2-d7af-4173-b130-df5f28590ec3\",\"value\":\"아울러, 패치노트를 통해 안내해 드린 정원의 샛별 솔로베의 전용 장비의 세트 옵션 목록이 수정될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0ecef5c2-f78d-4926-9109-7ae2c762e1ad\",\"nodes\":[{\"id\":\"SE-13461411-3aa8-4dee-9a66-883b907823eb\",\"value\":\"수정되는 목록은 아래를 참고해 주시기를 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-248a15fe-8fec-4e9a-bb99-b63b9b186355\",\"nodes\":[{\"id\":\"SE-22a91d31-dcfe-4bf8-b2b7-4734a0e6767e\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3b102ab9-38f2-445c-8239-27c3c93e4f91\",\"nodes\":[{\"id\":\"SE-86c1f2fd-0bae-4b46-9ddc-40e1bd08ddb1\",\"value\":\"[정원의 샛별 솔로베 전용 장비 세트 옵션]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-be9c8640-2e62-4a22-8440-1101f0c82e82\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/Glw6ESf.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/Glw6ESf.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":215,\"widthPercentage\":0,\"height\":400,\"originalWidth\":215,\"originalHeight\":400,\"fileName\":\"Glw6ESf.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-bc98e05f-3c13-4191-bca7-532419470290\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-825829f7-a426-4649-9c1a-01bb7980b49a\",\"nodes\":[{\"id\":\"SE-220b9f3e-cb9d-45ab-8657-e518d33ad43c\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-29b4a47c-1dcf-4c31-9835-782417f62b89\",\"nodes\":[{\"id\":\"SE-050eb8f3-9c6d-4900-af3c-44e71a851f5b\",\"value\":\"검수 지연으로 인해 안내해 드린 모든 업데이트 내역을 바로 제공해 드리지 못하게 된 점 다시 한번 사과의 말씀드리며, 최대한 빠르게 검수가 완료될 수 있도록 조치하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1e84ce03-93e9-4112-bdd5-a55251679eaf\",\"nodes\":[{\"id\":\"SE-df02ed10-23e2-4734-b985-0ae980873632\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ae350e92-2915-4dc1-a42d-6edf15216b27\",\"nodes\":[{\"id\":\"SE-ae9f9ba3-5571-4c12-81a5-c6df1db5fd3d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":603,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 1,
+      "commentCount": 1,
+      "replyCount": 0,
+      "exposeCount": 1
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5645269",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5645269"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 6,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 633,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 5645269
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 5645269,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-5645269",
+        "title": "앱스토어 검수 지연으로 인한 일부 업데이트 내역 연기 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 6,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/4JJt1Uv.png",
+        "attachCount": 2,
+        "attachIconType": "PHOTO",
+        "createdDate": "20250219114910",
+        "updatedDate": "20250219114910",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a42a0a10-d94c-4b20-83f5-01cea0fc5672\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a42a0a10-d94c-4b20-83f5-01cea0fc5672\", \"src\" : \"https://i.imgur.com/4JJt1Uv.png\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/4JJt1Uv.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3fa355de-c191-43b1-af2d-0f6102feec6e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3e4ac4db-e425-44ce-9fff-1270d0027d77\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5cc25532-a2e6-402e-b0c0-c61060e0d50d\">안녕하세요, 사장님</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-07e292be-3408-43a0-8a62-34766b71b433\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4bac3c42-c4e8-424b-ac2d-444e9a5884b0\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-eeea532e-8367-46dc-8d7f-58827cd0b71b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c90b167f-52c7-4198-a7d4-a899d8676b22\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-11eec3e1-6366-4da2-96b3-be3c7929f5a5\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a7ab5ddb-0efe-4c92-9a00-b8d1dee8ed54\">2월 18일 공개된 2/19(수) 업데이트 점검 및 패치노트를 통해 금일 업데이트에서 신규 각성 사원 및 서브스트림, 각성 사원 전용 장비 등의 출시를 안내해 드렸습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-03393c26-26d7-41aa-b5f1-deb018c45746\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b1c189a6-8922-47f3-8387-053040c2c29f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c6938711-7ab4-4bba-b5b7-bbbe5fe23722\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-aeea15a6-d480-442e-b9ae-766f5f201947\">이러한 신규 콘텐츠 업데이트에는 신규 앱 업데이트가 필요한 상황으로, 개발팀에서는 사장님들께 문제없이 신규 콘텐츠 제공해 드리기 위해 평소와 동일한 일정, 동일한 방식으로 업데이트를 준비했습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c063b23a-95aa-469d-b0eb-01258ad14b3a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-53dd907d-e42d-4dc8-b6bf-d82a4d5ab520\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ee67f336-44e1-49ca-8ede-987929043065\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-320544e5-9733-47eb-8268-0399da0a0219\">다만 현재 앱스토어의 신규 앱 검수가 다소 지연되고 있어, 일부 콘텐츠의 업데이트 연기가 불가피하게 되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ddbda8e2-50f2-4d58-a0ca-e9e804b692a0\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e2c75c8b-66bf-451c-af15-9c722c21cb93\">이로 인해 패치노트를 통해 안내해 드린 모든 콘텐츠를 바로 사장님들께 선보이지 못하게 된 점 사과의 말씀드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9afd1b64-0b52-47db-b128-bf6f12fe5563\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-bb283e24-595a-49f8-9ce5-7a4932db2f80\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-02cb67f8-bd27-4933-b68c-0ae8f805eb5e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-18cd677d-d294-4855-9e12-6665c9e95bc4\">검수 지연으로 인해 업데이트가 연기되는 콘텐츠는 다음과 같습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c6dfb0be-cb20-426b-a292-a2c4145d51aa\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-72353f45-0a2d-49a2-9a2f-e5a1013a52c3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1b683f15-f34a-4405-8e27-4a6389746c62\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e73d300b-a5f5-4c66-af54-861458ad97bf\"><b>▣ 검수 지연으로 인해 반영되지 않는 콘텐츠</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-01383b61-220a-4395-a00d-f045b3574d90\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-138e2a71-5c89-43bd-acab-7140e417cccf\">- 정원의 샛별 솔로베의 전용 장비</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9917086f-bd81-45eb-b43c-460a6cad1207\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-3c2d1ed6-ab7b-4747-bf1c-334ef44df694\">- 서브스트림 에피소드 [겨울방학] 어려움 스테이지</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-881bb18e-ef0b-46a1-8ed4-95302597bdfb\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-df6d6f5b-6a07-464b-9517-ea0c8051736f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2b2287e4-b233-4afe-9a8c-bcb28fcd1753\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c148f4cc-9d77-4b83-b79f-9f1b091b3a00\">전용 장비 관련 업데이트가 연기되어, 전용장비를 획득할 수 있는 겨울방학 어려움 스테이지는 앱 검수가 완료될 때까지 이용할 수 없습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-507cd657-61c9-4ea5-a0ae-3704b5b1f6f2\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d51cdad6-4144-43e7-907a-a71111b5194a\">※ 전용 장비 및 어려움 스테이지를 제외한 신규로 업데이트될 각성 사원, 서브스트림 등은 정상적으로 이용하실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-13b440d3-f884-41ea-b3b1-53f2b4b8c7ac\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9eb687a8-50bc-4523-907e-674b5d34d9c2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-be4c3bbe-3ce3-4c9e-b3dd-afae610a4506\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1619001a-7fc2-4cc2-859c-e59f8360cef5\"><b>▣ 앱 업데이트가 필요한 오류 수정 사항</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-177261c7-a9f1-434d-a4b9-feb2b9a20fbe\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c85733e6-9aee-462a-a86b-ce7c46e2c4ad\">- 일부 환경에서 관리부  UI가 비정상적으로 보이는 오류</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-81236aef-b007-444a-b624-a0faf2d40f6b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e917ad91-1656-4d5f-aa01-0218343ba52c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9fc07ea7-5281-49fc-9b0f-ac84a0117f4d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-98753379-b66d-4035-9064-72cd14b3f407\">현재 개발팀에서는 앱스토어 측에 긴급 심사 등 다양한 방법을 통해 빠르게 검수 결과를 받을 수 있도록 노력하고 있으며, 앱 검수가 완료되면 임시 점검 등을 통하여 연기된 콘텐츠를 이용하실 수 있도록 진행할 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d8ebae6-4fbb-400e-8f48-bf5c094d91d6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f4637845-1934-4c50-afb8-d8607aea4717\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2dcc5d22-4428-4cea-bff2-2ec6e5c39e46\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6a266dde-d0b8-4b0e-958e-648958c738a8\">검수 완료 후 진행되는 임시 점검에 대해서는 별도의 공지를 통해 안내해 드릴 수 있도록 하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-569ab4ca-9fa0-448f-9dc8-1a34b6152b19\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3570a88b-ef8d-495a-ba38-a1a830c2f77a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0203201a-9f43-4094-9812-36baab48e55c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6d1b1ff2-d7af-4173-b130-df5f28590ec3\">아울러, 패치노트를 통해 안내해 드린 정원의 샛별 솔로베의 전용 장비의 세트 옵션 목록이 수정될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0ecef5c2-f78d-4926-9109-7ae2c762e1ad\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-13461411-3aa8-4dee-9a66-883b907823eb\">수정되는 목록은 아래를 참고해 주시기를 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-248a15fe-8fec-4e9a-bb99-b63b9b186355\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-22a91d31-dcfe-4bf8-b2b7-4734a0e6767e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3b102ab9-38f2-445c-8239-27c3c93e4f91\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-86c1f2fd-0bae-4b46-9ddc-40e1bd08ddb1\"><b>[정원의 샛별 솔로베 전용 장비 세트 옵션]</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-be9c8640-2e62-4a22-8440-1101f0c82e82\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:215px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-be9c8640-2e62-4a22-8440-1101f0c82e82\", \"src\" : \"https://i.imgur.com/Glw6ESf.png\", \"originalWidth\" : \"215\", \"originalHeight\" : \"400\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/Glw6ESf.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-bc98e05f-3c13-4191-bca7-532419470290\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-825829f7-a426-4649-9c1a-01bb7980b49a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-220b9f3e-cb9d-45ab-8657-e518d33ad43c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-29b4a47c-1dcf-4c31-9835-782417f62b89\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-050eb8f3-9c6d-4900-af3c-44e71a851f5b\">검수 지연으로 인해 안내해 드린 모든 업데이트 내역을 바로 제공해 드리지 못하게 된 점 다시 한번 사과의 말씀드리며, 최대한 빠르게 검수가 완료될 수 있도록 조치하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1e84ce03-93e9-4112-bdd5-a55251679eaf\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-df02ed10-23e2-4734-b985-0ae980873632\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ae350e92-2915-4dc1-a42d-6edf15216b27\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ae9f9ba3-5571-4c12-81a5-c6df1db5fd3d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 1,
+        "commentCount": 1,
+        "replyCount": 0,
+        "exposeCount": 1
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5645269",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/5645269"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 6,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 633,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 5588724,
+      "postFeedId": 5645551,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 5645269
+    }
+  }
+}

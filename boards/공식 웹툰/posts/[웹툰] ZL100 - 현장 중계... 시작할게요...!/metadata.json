@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3149314,
+  "folder": "[웹툰] ZL100 - 현장 중계... 시작할게요...!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 현장 중계... 시작할게요...!/index.html",
+  "title": "[웹툰] ZL100 - 현장 중계... 시작할게요...!",
+  "author": "GM 이수연",
+  "created_at": "2023-11-22T14:00:39",
+  "updated_at": "2023-11-22T15:03:17",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3149314",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/yJdwQEx.jpg",
+      "resolved_source_url": "https://i.imgur.com/yJdwQEx.jpg",
+      "asset_path": "assets/24-official-webtoon/3149314-1/b280d14eed8733ceb46b40e92340a146e0b00448a3e36a1478a68320261338a2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3149314-1/b280d14eed8733ceb46b40e92340a146e0b00448a3e36a1478a68320261338a2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3149314-1/b280d14eed8733ceb46b40e92340a146e0b00448a3e36a1478a68320261338a2.jpg",
+      "bytes": 770251,
+      "sha256": "b280d14eed8733ceb46b40e92340a146e0b00448a3e36a1478a68320261338a2",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://i.imgur.com/VOozd3h.jpg",
+      "resolved_source_url": "https://i.imgur.com/VOozd3h.jpg",
+      "asset_path": "assets/24-official-webtoon/3149314-2/e4cd43bbae50915fd303c881b12b663c3538145a70950257e0cfddf78de838a1.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3149314-2/e4cd43bbae50915fd303c881b12b663c3538145a70950257e0cfddf78de838a1.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3149314-2/e4cd43bbae50915fd303c881b12b663c3538145a70950257e0cfddf78de838a1.jpg",
+      "bytes": 173848,
+      "sha256": "e4cd43bbae50915fd303c881b12b663c3538145a70950257e0cfddf78de838a1",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "629b33042d7c4b3c84cdef3ab8d3fd870ebfb6eb3669f24470d792593b7b58e9",
+  "localized_body_sha256": "4fd5e24d6b445ba64026bb8a7bb91843d91c4303073993c84896eeb48d1723f0"
+}

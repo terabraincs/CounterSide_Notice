@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544115,
+  "folder": "[웹툰] 순수한 불순물 - 본사의 기능",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 본사의 기능/index.html",
+  "title": "[웹툰] 순수한 불순물 - 본사의 기능",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:28:46",
+  "updated_at": "2023-02-08T18:28:46",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544115",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTMw/MDAxNjc1ODQ4NTExNTc3.25QTYC_hv4A0e1mdRXq1-4qP8zfbaVaydBhQWs8x7-Yg.4604mQKbFU1ZAiYqDZn6ZgB9MjCPus3jP6KQaPoQq8Mg.JPEG/8%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTMw/MDAxNjc1ODQ4NTExNTc3.25QTYC_hv4A0e1mdRXq1-4qP8zfbaVaydBhQWs8x7-Yg.4604mQKbFU1ZAiYqDZn6ZgB9MjCPus3jP6KQaPoQq8Mg.JPEG/8%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544115-1/9f3ba17dd19f4cd93e65c40c72e0ffa09f32e27604e44af2c5c575fca70d1285.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544115-1/9f3ba17dd19f4cd93e65c40c72e0ffa09f32e27604e44af2c5c575fca70d1285.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544115-1/9f3ba17dd19f4cd93e65c40c72e0ffa09f32e27604e44af2c5c575fca70d1285.jpg",
+      "bytes": 188183,
+      "sha256": "9f3ba17dd19f4cd93e65c40c72e0ffa09f32e27604e44af2c5c575fca70d1285",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "20c5d262e97e675389703212a31b31720d87e749001887fad584d7a7f217d019",
+  "localized_body_sha256": "f1405cca76c38a99fb9461b72b3b22e1818c09c0ce2c4f22eea9e3a26cebd06c"
+}

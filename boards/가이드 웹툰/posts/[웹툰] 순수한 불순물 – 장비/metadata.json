@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544135,
+  "folder": "[웹툰] 순수한 불순물 – 장비",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 – 장비/index.html",
+  "title": "[웹툰] 순수한 불순물 – 장비",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:32:04",
+  "updated_at": "2023-02-08T18:32:04",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544135",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjIw/MDAxNjc1ODQ4Njg4Mzky.iy_S90W1guYdO0bpGQL-WUzBJj6CKxzQ09syvC0tHLog.UBsEmfN-OhOlM5HPHWDZQmg-EVLAk140ukW7F8ZAP5Eg.JPEG/16%ED%99%94%EC%9E%A5%EB%B9%84.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjIw/MDAxNjc1ODQ4Njg4Mzky.iy_S90W1guYdO0bpGQL-WUzBJj6CKxzQ09syvC0tHLog.UBsEmfN-OhOlM5HPHWDZQmg-EVLAk140ukW7F8ZAP5Eg.JPEG/16%ED%99%94%EC%9E%A5%EB%B9%84.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544135-1/1223038ac0945b0fcfcf9a41a25ac6f5ac6faa70e57f0952dea1e1ed7ca50551.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544135-1/1223038ac0945b0fcfcf9a41a25ac6f5ac6faa70e57f0952dea1e1ed7ca50551.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544135-1/1223038ac0945b0fcfcf9a41a25ac6f5ac6faa70e57f0952dea1e1ed7ca50551.jpg",
+      "bytes": 244396,
+      "sha256": "1223038ac0945b0fcfcf9a41a25ac6f5ac6faa70e57f0952dea1e1ed7ca50551",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "52628a18c0f6516ba8b4414cca2e04bcd62175a019ff6e4894e29d5ede6dcf8b",
+  "localized_body_sha256": "c0ab7cd8d00d1969ed6f50020afbdb6d9ad431cf07546e0b917a8d2a2aad82d1"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3593648,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3593648",
+      "title": "LANI:SIDE 생방송 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 5,
+      "nerf": 0,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20240215170039",
+      "updatedDate": "20240215170039",
+      "contents": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HPNQP7BFJE8N93HY3ZV8Z3KN\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":269,\"sk\":0}}]},\"components\":[{\"id\":\"SE-d1ac6218-6dec-44bd-a2a3-d5138bc27f9f\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":443709,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"네이버_라운지썸네일_라니방송_960x540.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f3425b06-cb71-462d-9585-909629220a39\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-ff4d8117-fdad-4d24-8588-f9c7e8484ab7\",\"nodes\":[{\"id\":\"SE-317b1745-ca99-4203-9196-5e15308714a1\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6c6e2cc1-ebca-479d-b8e4-3370b81b5f71\",\"nodes\":[{\"id\":\"SE-dc11085a-9b06-41d0-8caf-ed9b25f51ae0\",\"value\":\"카운터사이드 운영팀 입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1bbd251d-66a1-4bc9-9765-e8b3d9d15c48\",\"nodes\":[{\"id\":\"SE-6c8ee966-cc51-44d4-9ad3-098005d52cad\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7d40404f-86ad-480f-b0ff-e6150d8e5c7a\",\"nodes\":[{\"id\":\"SE-957c6d39-2ede-448b-bc02-d7c1fd393373\",\"value\":\"잠시 후 2/15(목) 18시, 라니의 복귀 방송이 진행됩니다!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e3b0164a-84c6-48b5-a3d8-250bf43cd7c6\",\"nodes\":[{\"id\":\"SE-580bed11-a9ba-4b8f-bd05-f619f0e645f6\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4d8acd2f-b620-4294-a2a9-8a8b1de30326\",\"nodes\":[{\"id\":\"SE-597092d3-d00a-4bae-bb2c-7376716d9f81\",\"value\":\"오랜만에 만나게 되어 무척 반가우실 텐데요.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-eec3f90f-c387-411a-95ad-fb60cc7d8d3c\",\"nodes\":[{\"id\":\"SE-1732d4b3-a175-4801-ba09-bf6409e2b5f0\",\"value\":\"특별한 이벤트도 예정되어 있으니 모두 라니를 생방송에서 환영해 주세요!!\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-2c137f0b-3467-4a78-a2b4-0064af86cdd1\",\"nodes\":[{\"id\":\"SE-624c201e-097f-45d1-a3f1-9dd08841d901\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c7888bb0-ccae-4e5d-b7d4-627bb49ce62e\",\"nodes\":[{\"id\":\"SE-d56e3090-4996-4d9d-84af-094aa5880798\",\"value\":\"▣ 생방송 일정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fda5f101-0951-4864-aa9a-e0010fd21e7a\",\"nodes\":[{\"id\":\"SE-c52839e7-bf33-4a11-ad7d-ed9d6aecf41b\",\"value\":\"- 2024.2.15(목) 18:00\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f672a49b-16da-4f50-9b51-747f715fc9fa\",\"nodes\":[{\"id\":\"SE-a9630905-ecd9-4040-900e-0290387a7628\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f4972094-bc77-4349-b5df-e434a960b04c\",\"nodes\":[{\"id\":\"SE-8ebcadb5-67ce-46e7-b3d9-69105624c05d\",\"value\":\"▷ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-eaeb387b-8ffc-4976-8912-2a35ffa8216d\",\"value\":\"[LANI:SIDE]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.youtube.com/watch?v=gXhahffiWTk\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-4a69e063-7f67-4579-aabc-5b88090c4abb\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-48caf39d-2f9b-490c-a531-195ed5c0ec7b\",\"value\":\"바로가기\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3b9e6d45-6ac1-4cac-aa75-943d2da3eac7\",\"nodes\":[{\"id\":\"SE-f763d548-7c9e-4c1b-95a6-5aa39893b1e0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-44adf5ce-85b1-4fa2-a2f8-3b8978a985d4\",\"nodes\":[{\"id\":\"SE-43c0d2b3-f2d1-42de-a8b5-40707bc8de7d\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 1,
+      "commentCount": 1,
+      "replyCount": 0,
+      "exposeCount": 1
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3593648",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3593648"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 13,
+      "boardName": "GM노트",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 5,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 489,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3593648
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3593648,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3593648",
+        "title": "LANI:SIDE 생방송 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 5,
+        "nerf": 0,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20240215170039",
+        "updatedDate": "20240215170039",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-d1ac6218-6dec-44bd-a2a3-d5138bc27f9f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-d1ac6218-6dec-44bd-a2a3-d5138bc27f9f\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNDAyMTVfMjc4/MDAxNzA3OTc5MjYwNzEx.csF2-2Uy-vX4zzINDhw8rX2UXa9VxCbwAda5UbMOySYg.pn-VlNB-4s-4hVr_-OVhGg_8yGg1foEgLWOKDNd4oMwg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%9D%BC%EB%8B%88%EB%B0%A9%EC%86%A1_960x540.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f3425b06-cb71-462d-9585-909629220a39\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ff4d8117-fdad-4d24-8588-f9c7e8484ab7\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-317b1745-ca99-4203-9196-5e15308714a1\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6c6e2cc1-ebca-479d-b8e4-3370b81b5f71\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-dc11085a-9b06-41d0-8caf-ed9b25f51ae0\">카운터사이드 운영팀 입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1bbd251d-66a1-4bc9-9765-e8b3d9d15c48\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6c8ee966-cc51-44d4-9ad3-098005d52cad\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7d40404f-86ad-480f-b0ff-e6150d8e5c7a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-957c6d39-2ede-448b-bc02-d7c1fd393373\">잠시 후 2/15(목) 18시, 라니의 복귀 방송이 진행됩니다!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e3b0164a-84c6-48b5-a3d8-250bf43cd7c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-580bed11-a9ba-4b8f-bd05-f619f0e645f6\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4d8acd2f-b620-4294-a2a9-8a8b1de30326\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-597092d3-d00a-4bae-bb2c-7376716d9f81\">오랜만에 만나게 되어 무척 반가우실 텐데요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-eec3f90f-c387-411a-95ad-fb60cc7d8d3c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1732d4b3-a175-4801-ba09-bf6409e2b5f0\">특별한 이벤트도 예정되어 있으니 모두 라니를 생방송에서 환영해 주세요!!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2c137f0b-3467-4a78-a2b4-0064af86cdd1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-624c201e-097f-45d1-a3f1-9dd08841d901\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c7888bb0-ccae-4e5d-b7d4-627bb49ce62e\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-d56e3090-4996-4d9d-84af-094aa5880798\"><b>▣ 생방송 일정</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fda5f101-0951-4864-aa9a-e0010fd21e7a\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-c52839e7-bf33-4a11-ad7d-ed9d6aecf41b\">- 2024.2.15(목) 18:00</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f672a49b-16da-4f50-9b51-747f715fc9fa\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a9630905-ecd9-4040-900e-0290387a7628\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f4972094-bc77-4349-b5df-e434a960b04c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-8ebcadb5-67ce-46e7-b3d9-69105624c05d\">▷ </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-eaeb387b-8ffc-4976-8912-2a35ffa8216d\"><a href=\"https://www.youtube.com/watch?v&#x3D;gXhahffiWTk\" class=\"se-link\" target=\"_blank\"><b>[LANI:SIDE]</b></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4a69e063-7f67-4579-aabc-5b88090c4abb\"><b> </b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-48caf39d-2f9b-490c-a531-195ed5c0ec7b\">바로가기</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3b9e6d45-6ac1-4cac-aa75-943d2da3eac7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f763d548-7c9e-4c1b-95a6-5aa39893b1e0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-44adf5ce-85b1-4fa2-a2f8-3b8978a985d4\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-43c0d2b3-f2d1-42de-a8b5-40707bc8de7d\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 1,
+        "commentCount": 1,
+        "replyCount": 0,
+        "exposeCount": 1
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3593648",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3593648"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 13,
+        "boardName": "GM노트",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 5,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 489,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3549971,
+      "postFeedId": 3598153,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3593648
+    }
+  }
+}

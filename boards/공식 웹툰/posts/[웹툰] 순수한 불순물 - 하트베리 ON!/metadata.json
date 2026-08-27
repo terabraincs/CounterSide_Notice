@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575823,
+  "folder": "[웹툰] 순수한 불순물 - 하트베리 ON!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 하트베리 ON!/index.html",
+  "title": "[웹툰] 순수한 불순물 - 하트베리 ON!",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:07:08",
+  "updated_at": "2023-02-15T15:07:08",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575823",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk3/MDAxNjc2NDQxMjE0ODcx.AXYNkck-mKoAegLIp4PwMezmSiMvpm9U17PjNMPiX2sg.inCLeIH6_t5uF_P4a6j3eTMLEBGtIs_-m2j2u9s1oeYg.JPEG/200429%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_6%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk3/MDAxNjc2NDQxMjE0ODcx.AXYNkck-mKoAegLIp4PwMezmSiMvpm9U17PjNMPiX2sg.inCLeIH6_t5uF_P4a6j3eTMLEBGtIs_-m2j2u9s1oeYg.JPEG/200429%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_6%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575823-1/ec37fc355b87da6a94033784c4c572b2a3c9c39fc2ecf2e647a51400bf668247.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575823-1/ec37fc355b87da6a94033784c4c572b2a3c9c39fc2ecf2e647a51400bf668247.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575823-1/ec37fc355b87da6a94033784c4c572b2a3c9c39fc2ecf2e647a51400bf668247.jpg",
+      "bytes": 683847,
+      "sha256": "ec37fc355b87da6a94033784c4c572b2a3c9c39fc2ecf2e647a51400bf668247",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "348b81ff6fb31bd35b489815967ace18561c604b77b578b38a1a12460a1db7d1",
+  "localized_body_sha256": "57f36fe99ad67dcdd875806a335597c216e75bf32a0843e5e345769f6b3f85f9"
+}

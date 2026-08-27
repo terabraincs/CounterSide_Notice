@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675371,
+  "folder": "[일러스트] 라파엘라",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 라파엘라/index.html",
+  "title": "[일러스트] 라파엘라",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:15:10",
+  "updated_at": "2023-03-10T14:15:10",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675371",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjU0/MDAxNjc4MzY5NTE3Mzg3.Mpfj4FokRnbW0CuhjzyCFWo9cs8bdsFOHBgbCwfdZ44g.zX57civ7ZR9eN764E901d0dDIB1SShjQpOMvhB1cv4sg.PNG/%EB%9D%BC%ED%8C%8C%EC%97%98%EB%9D%BC.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjU0/MDAxNjc4MzY5NTE3Mzg3.Mpfj4FokRnbW0CuhjzyCFWo9cs8bdsFOHBgbCwfdZ44g.zX57civ7ZR9eN764E901d0dDIB1SShjQpOMvhB1cv4sg.PNG/%EB%9D%BC%ED%8C%8C%EC%97%98%EB%9D%BC.png",
+      "asset_path": "assets/30-illustration-profile/1675371-1/4e92d74e77399e0aeed35867a529fb8d7c0bb63b57a4bde11d695d9fa5f504ba.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675371-1/4e92d74e77399e0aeed35867a529fb8d7c0bb63b57a4bde11d695d9fa5f504ba.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675371-1/4e92d74e77399e0aeed35867a529fb8d7c0bb63b57a4bde11d695d9fa5f504ba.png",
+      "bytes": 763464,
+      "sha256": "4e92d74e77399e0aeed35867a529fb8d7c0bb63b57a4bde11d695d9fa5f504ba",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "875e54a0eac0c7cf4c85d88745922f3aeb645ae6ff6b6a66749e288247f41dab",
+  "localized_body_sha256": "4df65fb55dc90d700ba9163c938cf352415ef8132821f5e56afa0a35e70c09d0"
+}

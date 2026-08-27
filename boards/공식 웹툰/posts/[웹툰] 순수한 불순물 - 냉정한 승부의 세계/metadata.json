@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576058,
+  "folder": "[웹툰] 순수한 불순물 - 냉정한 승부의 세계",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 냉정한 승부의 세계/index.html",
+  "title": "[웹툰] 순수한 불순물 - 냉정한 승부의 세계",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:53:30",
+  "updated_at": "2023-02-15T15:53:30",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576058",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTUx/MDAxNjc2NDQ0MDAxODE3.c1vS-faR5C08VfyaWxV1dGglupzmb6ZVkCFOVJF9W3Yg.HpRNnMJl3N87MjBJo0ZP_RJ2bPHAQtxSZYWUJxw-nZUg.JPEG/4%EC%BB%B7%EB%A7%8C%ED%99%941%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTUx/MDAxNjc2NDQ0MDAxODE3.c1vS-faR5C08VfyaWxV1dGglupzmb6ZVkCFOVJF9W3Yg.HpRNnMJl3N87MjBJo0ZP_RJ2bPHAQtxSZYWUJxw-nZUg.JPEG/4%EC%BB%B7%EB%A7%8C%ED%99%941%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1576058-1/d0f7a46dec18fef4dd0287c12890790a1cfa715ddd1972bda95751df794b9853.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576058-1/d0f7a46dec18fef4dd0287c12890790a1cfa715ddd1972bda95751df794b9853.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576058-1/d0f7a46dec18fef4dd0287c12890790a1cfa715ddd1972bda95751df794b9853.jpg",
+      "bytes": 267020,
+      "sha256": "d0f7a46dec18fef4dd0287c12890790a1cfa715ddd1972bda95751df794b9853",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "deb0cd64f4680e4a7b0cda1a5cee6ed928cbdc8772a67919f235c033bb4224b6",
+  "localized_body_sha256": "c0a5f7e906ce9de78100849fee0e6b9f1face46820847897343b2ad6580105f5"
+}

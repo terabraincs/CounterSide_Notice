@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2814592,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2814592",
+      "title": "[완료] 9/21(목) 임시 점검 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 0,
+      "nerf": 0,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230921120528",
+      "updatedDate": "20230921130107",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-be469cc9-de31-4986-b20c-acc6c6ce779c\",\"layout\":\"default\",\"src\":\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg\",\"domain\":\"https://www.counterside.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"13799a235b10a03183c8157d2416de84_1682496425_0602.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-ce457f93-8f00-4618-9531-ef15d238bfae\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-2ac57177-5776-4681-91c3-374a53055f9a\",\"nodes\":[{\"id\":\"SE-df39be55-da7a-4d23-ba2d-737dc7a2167f\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-41f89b18-3515-49aa-bae7-741c2f4dc081\",\"nodes\":[{\"id\":\"SE-38356599-e35e-49c1-8f3e-fabdac23314f\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-352c51fc-4372-4846-ada1-8854a7950641\",\"nodes\":[{\"id\":\"SE-9511da52-68bf-4b90-823f-1142a5609f87\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-06ca8c6e-8801-4a98-a01e-b584deb48625\",\"nodes\":[{\"id\":\"SE-5bf8ee84-9e52-408c-8bc1-807191adeed3\",\"value\":\"게임 접속 불가 현상을 수정하기 위해 2023.9.21(목) 12시 10분에 임시 점검이 진행됩니다.\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-1421c429-df10-42a3-ac0c-696a0e1b2bf9\",\"value\":\"\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-33603819-b0ff-47b2-9861-973972de92fb\",\"value\":\"\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ca96d6db-d896-4a40-951e-96a2bec5a1fe\",\"nodes\":[{\"id\":\"SE-0b7c6fa5-d7f8-421a-ae9d-3daa88f61b54\",\"value\":\"자세한 점검 소요 시간과 수정되는 내역은 점검 시 본 공지를 통해 안내해 드릴 예정입니다.\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1a25e91e-50eb-409b-ae5a-6da90a6b4662\",\"nodes\":[{\"id\":\"SE-549d1ca0-6250-4a39-a84f-e29e2be6effa\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f98e80f6-13e3-4a6a-ac10-498a343c5812\",\"nodes\":[{\"id\":\"SE-d2a5d70f-6153-4122-b134-dabd55c9a684\",\"value\":\"점검이 진행되는 중에는 \",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-63216e09-b037-4dab-9fde-3b3434e0e8f4\",\"value\":\"게임 접속 서비스가 중단\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-0cc9472e-bf05-4b2d-b3f4-44d63db7f631\",\"value\":\"되니 이를 참고하여 게임 이용에 불편이 없으시길 바랍니다.\",\"style\":{\"fontColor\":\"#333333\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-132a138a-95bd-493e-b003-b1e106f927d5\",\"nodes\":[{\"id\":\"SE-6cd4d47a-c296-48e0-a8d5-e5da310d8fff\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0d071d58-fdab-460f-8c0a-5c30d3b1651e\",\"nodes\":[{\"id\":\"SE-ced56ac5-7532-46d9-9497-3e24b84ada13\",\"value\":\"[9/21(목) 임시 점검 안내] \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-36c22ff2-94a0-4712-943c-d13fa2935256\",\"nodes\":[{\"id\":\"SE-5473212c-dba1-4193-9b21-b92dadbd8c1b\",\"value\":\"▣ 시간\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-290bfa7c-1820-460f-910e-f76be7992231\",\"value\":\": 2023.9.21(목) \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-265edec4-0c80-40dd-b7bc-d6a699444a57\",\"value\":\"12:10 ~ 13:10 \",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-0760a4b6-4111-42e5-b7d8-e6ef65a111f5\",\"value\":\"( 13:00 조기 종료 )\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6a3e1495-cd32-416a-851c-a6d9feff38df\",\"nodes\":[{\"id\":\"SE-f81ebfa8-354b-40c2-9b15-97e503cf4a3d\",\"value\":\"▣ 영향\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-0884c8f5-382e-4e9e-8def-0335c5959998\",\"value\":\": 게임 접속 불가\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e8c307a0-92c1-4c78-90a1-47176f6ced45\",\"nodes\":[{\"id\":\"SE-2bb6c7bb-194c-4176-b434-f8a06b0ed388\",\"value\":\"▣ 보상: \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-52e18a10-f805-45ee-b891-ed49013f5d7b\",\"value\":\"30 * 렐릭 바이너리\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b518a674-db79-4b50-8db9-0074990369f6\",\"nodes\":[{\"id\":\"SE-adc11d80-ab9d-4d29-85a0-fb502797c01a\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-60fe2be1-369d-4251-a184-4286e0e98392\",\"nodes\":[{\"id\":\"SE-15823735-2740-49bf-be7c-8f94e6bc837b\",\"value\":\"[점검사유]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6d159174-13b6-41b8-890e-464459fae16a\",\"nodes\":[{\"id\":\"SE-a2c877f5-0681-45ff-9e79-faedb2bdf400\",\"value\":\"- 게임 접속 불가현상 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fdf9d463-57a3-4f29-bcf7-331835a54d8c\",\"nodes\":[{\"id\":\"SE-5f249aeb-9719-4abd-a9f8-442c3f534c81\",\"value\":\"\",\"style\":{\"fontSizeCode\":\"fs13\",\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aec5c6d8-da24-42ab-a483-8b7fbab7aeb1\",\"nodes\":[{\"id\":\"SE-305cd088-2968-4ed3-8376-621df2e838f2\",\"value\":\"[유의사항]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.8,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-c0656dac-1916-448e-b36b-02a5128d0b69\",\"nodes\":[{\"id\":\"SE-b4ea38c7-d478-4499-9bdf-9844e9f21cfb\",\"value\":\"- 점검 소요 시간과 수정 내역은 본 공지로 추가 안내를 드리겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-572f2af1-b2f7-4b2c-b60f-a658b07cb7a9\",\"nodes\":[{\"id\":\"SE-31147705-1435-4c8a-a221-04bf42b9de73\",\"value\":\"- 점검 시작 시 순차적으로 접속이 종료됩니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ccbf9acc-8be6-445a-bf4e-311ce68a2584\",\"nodes\":[{\"id\":\"SE-97262ac1-bc3e-4c78-9e22-671406524d69\",\"value\":\"- 재접속 시 패치 다운로드를 위한 데이터 사용이 필요할 수 있으니 Wi-Fi 이용을 권해드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs13\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2814592",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2814592"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 12,
+      "boardName": "업데이트&점검",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 0,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 953,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2814592
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2814592,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2814592",
+        "title": "[완료] 9/21(목) 임시 점검 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 0,
+        "nerf": 0,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230921120528",
+        "updatedDate": "20230921130107",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-be469cc9-de31-4986-b20c-acc6c6ce779c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-be469cc9-de31-4986-b20c-acc6c6ce779c\", \"src\" : \"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1682496425_0602.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ce457f93-8f00-4618-9531-ef15d238bfae\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-2ac57177-5776-4681-91c3-374a53055f9a\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-df39be55-da7a-4d23-ba2d-737dc7a2167f\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-41f89b18-3515-49aa-bae7-741c2f4dc081\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-38356599-e35e-49c1-8f3e-fabdac23314f\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-352c51fc-4372-4846-ada1-8854a7950641\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-9511da52-68bf-4b90-823f-1142a5609f87\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-06ca8c6e-8801-4a98-a01e-b584deb48625\"><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-5bf8ee84-9e52-408c-8bc1-807191adeed3\">게임 접속 불가 현상을 수정하기 위해 2023.9.21(목) 12시 10분에 임시 점검이 진행됩니다.</span><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-1421c429-df10-42a3-ac0c-696a0e1b2bf9\">​</span><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-33603819-b0ff-47b2-9861-973972de92fb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ca96d6db-d896-4a40-951e-96a2bec5a1fe\"><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-0b7c6fa5-d7f8-421a-ae9d-3daa88f61b54\">자세한 점검 소요 시간과 수정되는 내역은 점검 시 본 공지를 통해 안내해 드릴 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1a25e91e-50eb-409b-ae5a-6da90a6b4662\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-549d1ca0-6250-4a39-a84f-e29e2be6effa\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f98e80f6-13e3-4a6a-ac10-498a343c5812\"><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-d2a5d70f-6153-4122-b134-dabd55c9a684\">점검이 진행되는 중에는 </span><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-63216e09-b037-4dab-9fde-3b3434e0e8f4\"><b>게임 접속 서비스가 중단</b></span><span style=\"color:#333333;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-0cc9472e-bf05-4b2d-b3f4-44d63db7f631\">되니 이를 참고하여 게임 이용에 불편이 없으시길 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-132a138a-95bd-493e-b003-b1e106f927d5\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-6cd4d47a-c296-48e0-a8d5-e5da310d8fff\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0d071d58-fdab-460f-8c0a-5c30d3b1651e\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-ced56ac5-7532-46d9-9497-3e24b84ada13\"><b>[9/21(목) 임시 점검 안내] </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-36c22ff2-94a0-4712-943c-d13fa2935256\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-5473212c-dba1-4193-9b21-b92dadbd8c1b\"><b>▣ 시간</b></span><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-290bfa7c-1820-460f-910e-f76be7992231\">: 2023.9.21(목) </span><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-  se-style-unset \" id=\"SE-265edec4-0c80-40dd-b7bc-d6a699444a57\">12:10 ~ 13:10 </span><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-0760a4b6-4111-42e5-b7d8-e6ef65a111f5\"><b>( 13:00 조기 종료 )</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6a3e1495-cd32-416a-851c-a6d9feff38df\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-f81ebfa8-354b-40c2-9b15-97e503cf4a3d\"><b>▣ 영향</b></span><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-0884c8f5-382e-4e9e-8def-0335c5959998\">: 게임 접속 불가</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e8c307a0-92c1-4c78-90a1-47176f6ced45\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-2bb6c7bb-194c-4176-b434-f8a06b0ed388\"><b>▣ 보상: </b></span><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-52e18a10-f805-45ee-b891-ed49013f5d7b\">30 * 렐릭 바이너리</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b518a674-db79-4b50-8db9-0074990369f6\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-adc11d80-ab9d-4d29-85a0-fb502797c01a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-60fe2be1-369d-4251-a184-4286e0e98392\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-15823735-2740-49bf-be7c-8f94e6bc837b\"><b>[점검사유]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-6d159174-13b6-41b8-890e-464459fae16a\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-a2c877f5-0681-45ff-9e79-faedb2bdf400\">- 게임 접속 불가현상 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-fdf9d463-57a3-4f29-bcf7-331835a54d8c\"><span style=\"\" class=\"se-fs-fs13 se-ff-   \" id=\"SE-5f249aeb-9719-4abd-a9f8-442c3f534c81\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.8;\" id=\"SE-aec5c6d8-da24-42ab-a483-8b7fbab7aeb1\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-305cd088-2968-4ed3-8376-621df2e838f2\"><b>[유의사항]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-c0656dac-1916-448e-b36b-02a5128d0b69\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-b4ea38c7-d478-4499-9bdf-9844e9f21cfb\">- 점검 소요 시간과 수정 내역은 본 공지로 추가 안내를 드리겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-572f2af1-b2f7-4b2c-b60f-a658b07cb7a9\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-31147705-1435-4c8a-a221-04bf42b9de73\">- 점검 시작 시 순차적으로 접속이 종료됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ccbf9acc-8be6-445a-bf4e-311ce68a2584\"><span style=\"color:#000000;\" class=\"se-fs-fs13 se-ff-system  se-style-unset \" id=\"SE-97262ac1-bc3e-4c78-9e22-671406524d69\">- 재접속 시 패치 다운로드를 위한 데이터 사용이 필요할 수 있으니 Wi-Fi 이용을 권해드립니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2814592",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2814592"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 12,
+        "boardName": "업데이트&점검",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 0,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 953,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2802204,
+      "postFeedId": 2838860,
+      "tags": "",
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2814592
+    }
+  }
+}

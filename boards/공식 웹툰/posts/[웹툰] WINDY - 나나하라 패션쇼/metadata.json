@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2184943,
+  "folder": "[웹툰] WINDY - 나나하라 패션쇼",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 나나하라 패션쇼/index.html",
+  "title": "[웹툰] WINDY - 나나하라 패션쇼",
+  "author": "GM 이수연",
+  "created_at": "2023-06-14T15:00:40",
+  "updated_at": "2023-06-14T15:00:40",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2184943",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MTRfOTAg/MDAxNjg2NzEwNjE0NjU5._tgXWB_IKsY81i_t7Dh36-mL4wZCT1S6Xe0uKaH-tNcg.rsYkANb9i8QB8oo4AByidG2QuudPnwOu2RIkmSL3ui8g.PNG/23%ED%99%94_%EC%99%84%EC%84%B1_230227_PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MTRfOTAg/MDAxNjg2NzEwNjE0NjU5._tgXWB_IKsY81i_t7Dh36-mL4wZCT1S6Xe0uKaH-tNcg.rsYkANb9i8QB8oo4AByidG2QuudPnwOu2RIkmSL3ui8g.PNG/23%ED%99%94_%EC%99%84%EC%84%B1_230227_PNG.png",
+      "asset_path": "assets/24-official-webtoon/2184943-1/fb7c4bb117cf505bfca501d9da88cd3ba26a8729496519334c355f5f814c4367.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2184943-1/fb7c4bb117cf505bfca501d9da88cd3ba26a8729496519334c355f5f814c4367.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2184943-1/fb7c4bb117cf505bfca501d9da88cd3ba26a8729496519334c355f5f814c4367.png",
+      "bytes": 5152732,
+      "sha256": "fb7c4bb117cf505bfca501d9da88cd3ba26a8729496519334c355f5f814c4367",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "35e39b4b8a1fa31a585e14a4344104fed19bb37b88b6f13c67dc3ed7bc9e21b7",
+  "localized_body_sha256": "48d2c168e3367c3486c96607452ab432486049c15376604edde420f0f952a9fa"
+}

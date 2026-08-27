@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3480613,
+  "folder": "[웹툰] windy - 전대장님은 요리사",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 전대장님은 요리사/index.html",
+  "title": "[웹툰] windy - 전대장님은 요리사",
+  "author": "GM 이수연",
+  "created_at": "2024-01-24T14:00:35",
+  "updated_at": "2024-01-24T14:00:35",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3480613",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "bytes": 206990,
+      "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "common-board-header"
+    },
+    {
+      "source_url": "https://i.imgur.com/jz8lZcA.jpg",
+      "resolved_source_url": "https://i.imgur.com/jz8lZcA.jpg",
+      "asset_path": "assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "bytes": 643824,
+      "sha256": "69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7983f12e4a41c08a1d9fcf0303d345bbf7022639e9dabc533a46c446a5aa7f1f",
+  "localized_body_sha256": "411399644a20ecc3ca92dc424a7fd964b4156a0d0ffbe8c78231776769105329"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544133,
+  "folder": "[웹툰] 순수한 불순물 - 스킬훈련",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 스킬훈련/index.html",
+  "title": "[웹툰] 순수한 불순물 - 스킬훈련",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:31:20",
+  "updated_at": "2023-02-08T18:31:20",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544133",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjM1/MDAxNjc1ODQ4NjU5MTI1._7199klUjhh8eVzK_97ObqPoKDeOHeZTNBxM3ZYyWiEg.BPr4XohiiMCtT5q72fVuygL17wNtbDENjgDvXjciKhog.JPEG/15%ED%99%94%EC%8A%A4%ED%82%AC%ED%9B%88%EB%A0%A8.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjM1/MDAxNjc1ODQ4NjU5MTI1._7199klUjhh8eVzK_97ObqPoKDeOHeZTNBxM3ZYyWiEg.BPr4XohiiMCtT5q72fVuygL17wNtbDENjgDvXjciKhog.JPEG/15%ED%99%94%EC%8A%A4%ED%82%AC%ED%9B%88%EB%A0%A8.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544133-1/84e8b2b81aa3ddc6d03f5d351fbd2febf2254a26aed845d72caf1eb2c18a7e3d.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544133-1/84e8b2b81aa3ddc6d03f5d351fbd2febf2254a26aed845d72caf1eb2c18a7e3d.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544133-1/84e8b2b81aa3ddc6d03f5d351fbd2febf2254a26aed845d72caf1eb2c18a7e3d.jpg",
+      "bytes": 242078,
+      "sha256": "84e8b2b81aa3ddc6d03f5d351fbd2febf2254a26aed845d72caf1eb2c18a7e3d",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "5765294811941607bf5309697428782a891b25822b4c56510d827b83b7703036",
+  "localized_body_sha256": "7510912edd5c57b8d8c2ef0965d93a3e12efd7b4f6a870fe7992da8853241893"
+}

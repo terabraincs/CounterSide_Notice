@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 1675512,
+  "folder": "[일러스트] 갬블러",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 갬블러/index.html",
+  "title": "[일러스트] 갬블러",
+  "author": "GM 이수연",
+  "created_at": "2023-03-10T14:51:25",
+  "updated_at": "2023-03-10T14:51:25",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1675512",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTM3/MDAxNjc4MzcxMDMwNjk3.DtO3c_YYH9JwNxrXQ9GJZyOMfG0ZBN1PCcXeC_rss74g.9qYQHg7yTLhAaj0QIjv9R2C6Go-2x4FZikuFkNs1FBcg.PNG/%EA%B0%AC%EB%B8%94%EB%9F%AC.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTM3/MDAxNjc4MzcxMDMwNjk3.DtO3c_YYH9JwNxrXQ9GJZyOMfG0ZBN1PCcXeC_rss74g.9qYQHg7yTLhAaj0QIjv9R2C6Go-2x4FZikuFkNs1FBcg.PNG/%EA%B0%AC%EB%B8%94%EB%9F%AC.png",
+      "asset_path": "assets/30-illustration-profile/1675512-1/4693ef528a3a0be279b673fca3ecfc28a779c82d28c1417cd83c7e5442ad141f.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675512-1/4693ef528a3a0be279b673fca3ecfc28a779c82d28c1417cd83c7e5442ad141f.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675512-1/4693ef528a3a0be279b673fca3ecfc28a779c82d28c1417cd83c7e5442ad141f.png",
+      "bytes": 1199725,
+      "sha256": "4693ef528a3a0be279b673fca3ecfc28a779c82d28c1417cd83c7e5442ad141f",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "cc5ae87ffa01ea11297242724e184e7e0c381f2f363f40be2b420b08c01d33dd",
+  "localized_body_sha256": "cc204a62bbce9040e0a0ff4276bb9c89e68bad838b808b6635700dd75a237661"
+}

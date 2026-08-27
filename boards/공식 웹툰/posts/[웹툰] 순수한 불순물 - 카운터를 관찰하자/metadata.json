@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576061,
+  "folder": "[웹툰] 순수한 불순물 - 카운터를 관찰하자",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 카운터를 관찰하자/index.html",
+  "title": "[웹툰] 순수한 불순물 - 카운터를 관찰하자",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:54:34",
+  "updated_at": "2023-02-15T15:54:34",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576061",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk5/MDAxNjc2NDQ0MDI1NTA4.lB49rmonpgs9W8SGaSeSEZtYgoazZHlBVaOD5WAP8kwg.XZ6WZooP3RIxsjW92hvt1dV-rm4WgX-zaHA8ZyXZhygg.JPEG/4%EC%BB%B7%EB%A7%8C%ED%99%942%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk5/MDAxNjc2NDQ0MDI1NTA4.lB49rmonpgs9W8SGaSeSEZtYgoazZHlBVaOD5WAP8kwg.XZ6WZooP3RIxsjW92hvt1dV-rm4WgX-zaHA8ZyXZhygg.JPEG/4%EC%BB%B7%EB%A7%8C%ED%99%942%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1576061-1/99548d590a4e1cff18325196ce65009df15f66a0ba18d0c21480728e79ca049b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576061-1/99548d590a4e1cff18325196ce65009df15f66a0ba18d0c21480728e79ca049b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576061-1/99548d590a4e1cff18325196ce65009df15f66a0ba18d0c21480728e79ca049b.jpg",
+      "bytes": 244873,
+      "sha256": "99548d590a4e1cff18325196ce65009df15f66a0ba18d0c21480728e79ca049b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f4d2fdeb087e4856c252c710c7cd61dc5a9e1e2a41c4bf9bea6691b2eb0e414b",
+  "localized_body_sha256": "7d939d5a0af2b3dd00bc649bd19eecc5a27119365f22a6b046b80fe9a4fb9b2e"
+}

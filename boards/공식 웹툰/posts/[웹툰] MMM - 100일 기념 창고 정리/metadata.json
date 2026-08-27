@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575843,
+  "folder": "[웹툰] MMM - 100일 기념 창고 정리",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] MMM - 100일 기념 창고 정리/index.html",
+  "title": "[웹툰] MMM - 100일 기념 창고 정리",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:10:30",
+  "updated_at": "2023-02-15T15:10:30",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575843",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzAg/MDAxNjc2NDQxNDA1NDkz.FNm5c_Izs36jDtgYBvxp1JceFD489JRhY1ELQ0UtjVwg.O71BfbWwJHuFRvNiboFd894xXhCbTUQpaA9w_ygzCPgg.PNG/200518MMM_%EC%9B%B9%ED%88%B0_3%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzAg/MDAxNjc2NDQxNDA1NDkz.FNm5c_Izs36jDtgYBvxp1JceFD489JRhY1ELQ0UtjVwg.O71BfbWwJHuFRvNiboFd894xXhCbTUQpaA9w_ygzCPgg.PNG/200518MMM_%EC%9B%B9%ED%88%B0_3%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1575843-1/1400737f1989909e7fba2e6a10317af1f3d210cd6d6384b172a9616f0bf5ada0.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575843-1/1400737f1989909e7fba2e6a10317af1f3d210cd6d6384b172a9616f0bf5ada0.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575843-1/1400737f1989909e7fba2e6a10317af1f3d210cd6d6384b172a9616f0bf5ada0.png",
+      "bytes": 5677261,
+      "sha256": "1400737f1989909e7fba2e6a10317af1f3d210cd6d6384b172a9616f0bf5ada0",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "03d7553d1a286e85344d00165ac6664ab75e211d4e3550b56f2b9a24727a55dc",
+  "localized_body_sha256": "495e16312da4e9d5481b031b71b33bf801434acb96567e68fa5e58945244c9b4"
+}

@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 2442782,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-2442782",
+      "title": "게임 내 청약철회 규정 관련 오류 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 2,
+      "nerf": 0,
+      "repImageUrl": "https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20230727103031",
+      "updatedDate": "20230727103031",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-9b4f8ef8-5c59-440d-a144-7a6009ee14da\",\"layout\":\"default\",\"src\":\"https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg\",\"domain\":\"https://www.counterside.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"13799a235b10a03183c8157d2416de84_1690420867_34.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-a4ec2e03-5ebd-4f5d-8395-8155434ef822\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-fff62ef0-eea8-4748-a0e9-3579d8120156\",\"nodes\":[{\"id\":\"SE-24f73cc2-3aef-4401-8c86-bebe679ec2ce\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-4a575658-12bc-49a1-a1ba-152efa72d4f3\",\"nodes\":[{\"id\":\"SE-6c08ba84-6d46-4575-9aeb-4e59b0da5d62\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8726386d-ef39-4a10-888b-6397a1ea32d7\",\"nodes\":[{\"id\":\"SE-e5fb923e-43d1-4c8a-af55-8e6ab8adb4c4\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-84a641de-a4dd-499e-94de-9c309cbecf27\",\"nodes\":[{\"id\":\"SE-e3ddc2d6-2ba7-46a2-85b4-59d6537b75ca\",\"value\":\"보다 쾌적한 서비스 제공을 위해 2023년 4월 12일 홈페이지 개편으로 인해 서비스 이용약관의 URL이 변경되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-21408862-19d0-422e-92ac-311cb99b833d\",\"nodes\":[{\"id\":\"SE-1449f8b5-d46e-403e-bf9e-ed2adee0a2de\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-aa4e35c1-ec56-4a4e-86b8-370e3e99b0f9\",\"nodes\":[{\"id\":\"SE-f8491f5b-8627-4956-988d-01ed6e1ab1d2\",\"value\":\"다만 게임 내 인앱 상품 구매 시 노출되는 청약철회 규정 버튼에는 변경된 URL이 적용되지 않아 게임 내에서 청약철회 규정을 확인하기 어려운 문제가 발생하고 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f6ff5dbb-20b0-45e8-ab84-9344bd91db53\",\"nodes\":[{\"id\":\"SE-d744e1c6-35e1-4b3d-b0c2-08bb5951825c\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-968b8b19-488b-4748-9fef-7b34cbd5e555\",\"nodes\":[{\"id\":\"SE-e5468d8e-a1cf-4e81-b5e2-56d2ce25fb1e\",\"value\":\"현재 청약철회 규정이 포함된 서비스 이용약관은 카운터사이드 공식 홈페이지를 통해서 확인하실 수 있으며, \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b3a0c93c-5e8c-4529-90d4-baa219147dcd\",\"nodes\":[{\"id\":\"SE-aa09849a-921a-4ee8-9923-6bd51fdf8b5f\",\"value\":\"청약철회 규정 버튼이 정상적으로 작동하지 않는 문제는 8월 1일 정기점검 시 수정될 예정입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-72371cf0-0862-4774-8487-5aaad493f450\",\"nodes\":[{\"id\":\"SE-0e57f565-4f42-45c8-8b1f-29e51bb11618\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-ad8f1b5f-15e4-4fed-8b77-d7c80b7c8151\",\"nodes\":[{\"id\":\"SE-2c9c8e3f-511b-422c-9f8e-28bc7e35a2e5\",\"value\":\"청약철회를 포함한 이용약관은 아래의 링크에서 확인하실 수 있습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b1a75501-5bed-4045-bf27-4eee9f618efe\",\"nodes\":[{\"id\":\"SE-9ab9f4ef-86f6-4a7b-a508-973d49e9cd09\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-30ceb3c3-af9c-46ec-a6dd-80fb06b3a9fe\",\"nodes\":[{\"id\":\"SE-2b8994f4-62e0-4460-8b6b-fd4a501d9207\",\"value\":\"▷ \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-a6514509-a4fa-478c-988c-c9f0427d5cb9\",\"value\":\"[카운터사이드 서비스 이용약관]\",\"style\":{\"fontColor\":\"#1155cc\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"underline\":true,\"@ctype\":\"nodeStyle\"},\"link\":{\"url\":\"https://www.counterside.com/terms/item/ct/kr/chk/terms\",\"@ctype\":\"urlLink\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-e4e7ef26-6630-4907-8f8d-be907572c68a\",\"value\":\" 바로가기\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b643f437-9a9a-4879-ae88-88588a6824c0\",\"nodes\":[{\"id\":\"SE-e5deba99-9557-4b49-ba65-9487f80e45b8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-68504aa7-b377-42ea-bb1f-3e7a960b368d\",\"nodes\":[{\"id\":\"SE-6c779ae9-138c-4d6c-ac64-9f03311bfa2f\",\"value\":\"사장님께 불편을 드린 점 고개 숙여 사과드리며,\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-13917195-6509-4216-b2c6-5f3a6630b768\",\"nodes\":[{\"id\":\"SE-31f117c9-3916-447a-a101-56e5679d63b0\",\"value\":\"앞으로 더 쾌적한 게임 환경을 제공해 드릴 수 있도록 최선을 다하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0b5559b2-6ac7-4c57-ab9f-ce3b17b32b23\",\"nodes\":[{\"id\":\"SE-a7a813e6-6dc6-4c36-affe-8f5e3603f0d3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-58e679cc-3d80-4221-b4fd-e031710c0e33\",\"nodes\":[{\"id\":\"SE-f35323fa-7e50-4272-9012-2d007eba3912\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2442782",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2442782"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 2,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 305,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 2442782
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 2442782,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-2442782",
+        "title": "게임 내 청약철회 규정 관련 오류 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 2,
+        "nerf": 0,
+        "repImageUrl": "https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20230727103031",
+        "updatedDate": "20230727103031",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-9b4f8ef8-5c59-440d-a144-7a6009ee14da\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-9b4f8ef8-5c59-440d-a144-7a6009ee14da\", \"src\" : \"https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1690420867_34.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a4ec2e03-5ebd-4f5d-8395-8155434ef822\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fff62ef0-eea8-4748-a0e9-3579d8120156\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-24f73cc2-3aef-4401-8c86-bebe679ec2ce\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-4a575658-12bc-49a1-a1ba-152efa72d4f3\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6c08ba84-6d46-4575-9aeb-4e59b0da5d62\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-8726386d-ef39-4a10-888b-6397a1ea32d7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e5fb923e-43d1-4c8a-af55-8e6ab8adb4c4\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-84a641de-a4dd-499e-94de-9c309cbecf27\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e3ddc2d6-2ba7-46a2-85b4-59d6537b75ca\">보다 쾌적한 서비스 제공을 위해 2023년 4월 12일 홈페이지 개편으로 인해 서비스 이용약관의 URL이 변경되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-21408862-19d0-422e-92ac-311cb99b833d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1449f8b5-d46e-403e-bf9e-ed2adee0a2de\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aa4e35c1-ec56-4a4e-86b8-370e3e99b0f9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f8491f5b-8627-4956-988d-01ed6e1ab1d2\">다만 게임 내 인앱 상품 구매 시 노출되는 청약철회 규정 버튼에는 변경된 URL이 적용되지 않아 게임 내에서 청약철회 규정을 확인하기 어려운 문제가 발생하고 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f6ff5dbb-20b0-45e8-ab84-9344bd91db53\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d744e1c6-35e1-4b3d-b0c2-08bb5951825c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-968b8b19-488b-4748-9fef-7b34cbd5e555\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e5468d8e-a1cf-4e81-b5e2-56d2ce25fb1e\">현재 청약철회 규정이 포함된 서비스 이용약관은 카운터사이드 공식 홈페이지를 통해서 확인하실 수 있으며, </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b3a0c93c-5e8c-4529-90d4-baa219147dcd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-aa09849a-921a-4ee8-9923-6bd51fdf8b5f\">청약철회 규정 버튼이 정상적으로 작동하지 않는 문제는 8월 1일 정기점검 시 수정될 예정입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-72371cf0-0862-4774-8487-5aaad493f450\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0e57f565-4f42-45c8-8b1f-29e51bb11618\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ad8f1b5f-15e4-4fed-8b77-d7c80b7c8151\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2c9c8e3f-511b-422c-9f8e-28bc7e35a2e5\">청약철회를 포함한 이용약관은 아래의 링크에서 확인하실 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-b1a75501-5bed-4045-bf27-4eee9f618efe\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9ab9f4ef-86f6-4a7b-a508-973d49e9cd09\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-30ceb3c3-af9c-46ec-a6dd-80fb06b3a9fe\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2b8994f4-62e0-4460-8b6b-fd4a501d9207\">▷ </span><span style=\"color:#1155cc;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a6514509-a4fa-478c-988c-c9f0427d5cb9\"><a href=\"https://www.counterside.com/terms/item/ct/kr/chk/terms\" class=\"se-link\" target=\"_blank\"><u><b>[카운터사이드 서비스 이용약관]</b></u></a></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-e4e7ef26-6630-4907-8f8d-be907572c68a\"> 바로가기</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-b643f437-9a9a-4879-ae88-88588a6824c0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e5deba99-9557-4b49-ba65-9487f80e45b8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-68504aa7-b377-42ea-bb1f-3e7a960b368d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-6c779ae9-138c-4d6c-ac64-9f03311bfa2f\">사장님께 불편을 드린 점 고개 숙여 사과드리며,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-13917195-6509-4216-b2c6-5f3a6630b768\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-31f117c9-3916-447a-a101-56e5679d63b0\">앞으로 더 쾌적한 게임 환경을 제공해 드릴 수 있도록 최선을 다하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-0b5559b2-6ac7-4c57-ab9f-ce3b17b32b23\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a7a813e6-6dc6-4c36-affe-8f5e3603f0d3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-58e679cc-3d80-4221-b4fd-e031710c0e33\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f35323fa-7e50-4272-9012-2d007eba3912\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2442782",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/2442782"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 2,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 305,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 2420543,
+      "postFeedId": 2494294,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 2442782
+    }
+  }
+}

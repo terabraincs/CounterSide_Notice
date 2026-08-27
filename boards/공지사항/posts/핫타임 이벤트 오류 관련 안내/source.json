@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 7492424,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-7492424",
+      "title": "핫타임 이벤트 오류 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 0,
+      "nerf": 1,
+      "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20260401182951",
+      "updatedDate": "20260401182951",
+      "contents": "{\"document\":{\"version\":\"2.8.11\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01KN45Y4941AWC3QZA3KNKW5J1\",\"components\":[{\"id\":\"SE-3574e8d3-c869-478b-a6cc-3ce8fa951eda\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":436343,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"KR일반공지_본문_썸넬_공지사항_960X540.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"ai\":false,\"@ctype\":\"image\"},{\"id\":\"SE-022425eb-f839-4125-8891-314854a41a47\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-ecfba5f6-3a13-43b5-8cbd-0289ea9dfd3b\",\"nodes\":[{\"id\":\"SE-fc039cd7-b605-4a4c-9ea8-775bd8e58cc8\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-70d60bfc-3efb-4384-8da6-387fe250c2bd\",\"nodes\":[{\"id\":\"SE-ec252be5-0e0e-49aa-b359-33418654013c\",\"value\":\"카운터사이드 운영팀입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a020eccb-5cec-4e9a-b9ce-afe947314435\",\"nodes\":[{\"id\":\"SE-44e9bf1e-ec85-4bab-8792-effc731b67c8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-36272dff-3ac4-4a1f-a93c-ff50aa214343\",\"nodes\":[{\"id\":\"SE-f642d9cd-7b10-4cbe-9305-55539721c2cc\",\"value\":\"현재 진행 중인 핫타임 이벤트가 적용되지 않는 오류가 발생한 것을 확인하였습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-44e26e0c-31fb-4123-b39f-5692bcbf98b8\",\"nodes\":[{\"id\":\"SE-7e7d1774-8d27-48de-88dc-90b7f89a83ac\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ad652781-b11c-4dcb-8a3b-e976f0ee5e74\",\"nodes\":[{\"id\":\"SE-157d75ce-d80b-457f-ba38-b76a5e8fd808\",\"value\":\"이로 인해 사장님들께 불편을 드린 점 진심으로 사과드리며, 2026 디보션 시즌 기념 온/핫타임 이벤트의 핫타임 버프는 4월 2일부터 8일까지 진행되도록 조치하였으니 참고해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ba181e73-517f-49ca-95d6-7b0df2d2e6ae\",\"nodes\":[{\"id\":\"SE-c296bb26-1249-46fa-80a3-506a28cb3834\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-8b440e72-1058-4467-9321-ee587f8a5328\",\"nodes\":[{\"id\":\"SE-4584758f-ad3b-4ca8-9fc4-1eed5ea44f68\",\"value\":\"[2026 디보션 시즌 기념 핫타임 이벤트]\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-a3c9f5bd-d6cb-4bc6-918d-c2db8273f503\",\"nodes\":[{\"id\":\"SE-36656900-20e2-4087-b875-617b8cd66c88\",\"value\":\"- 진행기간:\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"},{\"id\":\"SE-67a3495c-dc5d-47da-a57e-ce6732bb7da8\",\"value\":\"  2026.4.2(목) 00:00 ~ 2026.4.8(수) 23:59\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-df833992-3e27-46eb-8fbc-b7d8d50add26\",\"nodes\":[{\"id\":\"SE-abc37c08-9683-4b3f-858f-9c58267e65eb\",\"value\":\"- 핫타임 버프\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-d12136db-a282-49b7-bc9a-565cded5ea67\",\"nodes\":[{\"id\":\"SE-575dc678-62a3-4414-8986-3f5c56225550\",\"value\":\"▷ 장비 제작 크레딧 감소 20%\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-baa932ee-b460-4ff1-970b-b6db33613eac\",\"nodes\":[{\"id\":\"SE-be615c33-f9f9-405f-8498-6bd551efd1f4\",\"value\":\"▷ 장비 튜닝/정밀화 크레딧 감소 20%\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-bd8cc25c-d929-4c30-bac4-fc4ce015bec9\",\"nodes\":[{\"id\":\"SE-58322ab6-21d3-4d72-b3db-267085b66993\",\"value\":\"▷ 잠재 옵션 크레딧 비용 할인 20%\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-886c8cdf-d19f-4700-8739-5955f64d15f7\",\"nodes\":[{\"id\":\"SE-ff631ddc-8f43-4cdf-810b-400a1abab715\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-1114d3f8-b224-4f7b-9f89-1ed07df5a285\",\"nodes\":[{\"id\":\"SE-a36450e1-878d-4810-a1cd-547315f1b48f\",\"value\":\"다시 한번 사장님들께 심려를 끼친 점 사과의 말씀을 드리며, 앞으로 더 쾌적한 게임 환경을 제공해 드릴 수 있도록 노력하겠습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ff65441e-6ad2-4acc-8229-04c028d3bf01\",\"nodes\":[{\"id\":\"SE-4811b268-33f6-416d-b2be-629bbc899e11\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ba7dc86d-f901-4fe3-83ee-5e3e9e0addbf\",\"nodes\":[{\"id\":\"SE-75b6da8f-b252-495d-8ba8-1fb32f1bfc90\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":108,\"sk\":0}}]}},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 1,
+      "commentCount": 1,
+      "replyCount": 0,
+      "exposeCount": 1
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7492424",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7492424"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 0,
+      "nerfCount": 1,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 182,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 7492424
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 7492424,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-7492424",
+        "title": "핫타임 이벤트 오류 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 0,
+        "nerf": 1,
+        "repImageUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20260401182951",
+        "updatedDate": "20260401182951",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-3574e8d3-c869-478b-a6cc-3ce8fa951eda\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-3574e8d3-c869-478b-a6cc-3ce8fa951eda\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\", \"fileSize\": \"436343\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNjA0MDFfMjgy/MDAxNzc1MDM1NzAyMjY3.vkDUKHiQV20HkK19Td3z5EKyQJINLIohIOuOXAxBYyUg.iZKYMiZFuGpIxB6ekXtRBGiAEm_49JkSLXoGmp3eecUg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_960X540.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-3574e8d3-c869-478b-a6cc-3ce8fa951eda\", \"data\": {\"ctype\": \"image\", \"ai\": \"false\", \"fileSize\": \"436343\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-022425eb-f839-4125-8891-314854a41a47\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ecfba5f6-3a13-43b5-8cbd-0289ea9dfd3b\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-fc039cd7-b605-4a4c-9ea8-775bd8e58cc8\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-70d60bfc-3efb-4384-8da6-387fe250c2bd\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-ec252be5-0e0e-49aa-b359-33418654013c\">카운터사이드 운영팀입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a020eccb-5cec-4e9a-b9ce-afe947314435\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-44e9bf1e-ec85-4bab-8792-effc731b67c8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-36272dff-3ac4-4a1f-a93c-ff50aa214343\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f642d9cd-7b10-4cbe-9305-55539721c2cc\">현재 진행 중인 핫타임 이벤트가 적용되지 않는 오류가 발생한 것을 확인하였습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-44e26e0c-31fb-4123-b39f-5692bcbf98b8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7e7d1774-8d27-48de-88dc-90b7f89a83ac\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ad652781-b11c-4dcb-8a3b-e976f0ee5e74\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-157d75ce-d80b-457f-ba38-b76a5e8fd808\">이로 인해 사장님들께 불편을 드린 점 진심으로 사과드리며, 2026 디보션 시즌 기념 온/핫타임 이벤트의 핫타임 버프는 4월 2일부터 8일까지 진행되도록 조치하였으니 참고해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ba181e73-517f-49ca-95d6-7b0df2d2e6ae\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c296bb26-1249-46fa-80a3-506a28cb3834\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-8b440e72-1058-4467-9321-ee587f8a5328\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4584758f-ad3b-4ca8-9fc4-1eed5ea44f68\"><b>[2026 디보션 시즌 기념 핫타임 이벤트]</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a3c9f5bd-d6cb-4bc6-918d-c2db8273f503\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-36656900-20e2-4087-b875-617b8cd66c88\"><b>- 진행기간:</b></span><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-67a3495c-dc5d-47da-a57e-ce6732bb7da8\">  2026.4.2(목) 00:00 ~ 2026.4.8(수) 23:59</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-df833992-3e27-46eb-8fbc-b7d8d50add26\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-abc37c08-9683-4b3f-858f-9c58267e65eb\"><b>- 핫타임 버프</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-d12136db-a282-49b7-bc9a-565cded5ea67\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-575dc678-62a3-4414-8986-3f5c56225550\">▷ 장비 제작 크레딧 감소 20%</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-baa932ee-b460-4ff1-970b-b6db33613eac\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-be615c33-f9f9-405f-8498-6bd551efd1f4\">▷ 장비 튜닝/정밀화 크레딧 감소 20%</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-bd8cc25c-d929-4c30-bac4-fc4ce015bec9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-58322ab6-21d3-4d72-b3db-267085b66993\">▷ 잠재 옵션 크레딧 비용 할인 20%</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-886c8cdf-d19f-4700-8739-5955f64d15f7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ff631ddc-8f43-4cdf-810b-400a1abab715\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-1114d3f8-b224-4f7b-9f89-1ed07df5a285\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-a36450e1-878d-4810-a1cd-547315f1b48f\">다시 한번 사장님들께 심려를 끼친 점 사과의 말씀을 드리며, 앞으로 더 쾌적한 게임 환경을 제공해 드릴 수 있도록 노력하겠습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ff65441e-6ad2-4acc-8229-04c028d3bf01\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4811b268-33f6-416d-b2be-629bbc899e11\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ba7dc86d-f901-4fe3-83ee-5e3e9e0addbf\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-75b6da8f-b252-495d-8ba8-1fb32f1bfc90\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-022425eb-f839-4125-8891-314854a41a47\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 1,
+        "commentCount": 1,
+        "replyCount": 0,
+        "exposeCount": 1
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/7492424",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/7492424"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 0,
+        "nerfCount": 1,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 182,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 7461225,
+      "postFeedId": 7513192,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 7492424
+    }
+  }
+}

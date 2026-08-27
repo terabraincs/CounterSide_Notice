@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1657102,
+  "folder": "[웹툰] WINDY - 추억의 팬케이크",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 추억의 팬케이크/index.html",
+  "title": "[웹툰] WINDY - 추억의 팬케이크",
+  "author": "GM 이수연",
+  "created_at": "2023-03-05T16:00:30",
+  "updated_at": "2023-03-05T16:00:30",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1657102",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDNfMyAg/MDAxNjc3ODA5NDYwMTU4.-BIWmfS4FGyyL9Fn3z1_rqngXH2NaNSmFVCuKeUrl4Mg.2C-fbFgyI3AM2iq-KwVC5EIwA5-YeyvqA4LwENQEhw0g.PNG/19%ED%99%94_%EC%88%98%EC%A0%95_230103_PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDNfMyAg/MDAxNjc3ODA5NDYwMTU4.-BIWmfS4FGyyL9Fn3z1_rqngXH2NaNSmFVCuKeUrl4Mg.2C-fbFgyI3AM2iq-KwVC5EIwA5-YeyvqA4LwENQEhw0g.PNG/19%ED%99%94_%EC%88%98%EC%A0%95_230103_PNG.png",
+      "asset_path": "assets/24-official-webtoon/1657102-1/0590a7a1858cf11144044e69cb5afeeb991ddfc867acf515f887ae3d36b4783c.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1657102-1/0590a7a1858cf11144044e69cb5afeeb991ddfc867acf515f887ae3d36b4783c.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1657102-1/0590a7a1858cf11144044e69cb5afeeb991ddfc867acf515f887ae3d36b4783c.png",
+      "bytes": 4333594,
+      "sha256": "0590a7a1858cf11144044e69cb5afeeb991ddfc867acf515f887ae3d36b4783c",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "268b51effdf02899ba21799fc02335d2dec6f4d26e694840b68511f77b5c559d",
+  "localized_body_sha256": "41b038b7cfbed592aaed32b659a35378933b3400f46f7baee2518b0d1d0b5c4e"
+}

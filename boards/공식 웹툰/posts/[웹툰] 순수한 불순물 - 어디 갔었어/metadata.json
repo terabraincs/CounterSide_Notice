@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576528,
+  "folder": "[웹툰] 순수한 불순물 - 어디 갔었어",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 어디 갔었어/index.html",
+  "title": "[웹툰] 순수한 불순물 - 어디 갔었어",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T17:25:26",
+  "updated_at": "2023-02-15T17:25:26",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576528",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQz/MDAxNjc2NDQ5NDkzMDQ3.Kj_eksidPp2qaQvbcn-BPqR7OOtDGD_2nX0nd4p-zzgg.7qalA9E-WcdCl_JPb4j9BcqY-hXnJB9VsE2UmKNyq9cg.JPEG/size11.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjQz/MDAxNjc2NDQ5NDkzMDQ3.Kj_eksidPp2qaQvbcn-BPqR7OOtDGD_2nX0nd4p-zzgg.7qalA9E-WcdCl_JPb4j9BcqY-hXnJB9VsE2UmKNyq9cg.JPEG/size11.jpg",
+      "asset_path": "assets/24-official-webtoon/1576528-1/6e545277575a9b1c1473218df02535506a4bc6d02b8dc21b3542e828afed738c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576528-1/6e545277575a9b1c1473218df02535506a4bc6d02b8dc21b3542e828afed738c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576528-1/6e545277575a9b1c1473218df02535506a4bc6d02b8dc21b3542e828afed738c.jpg",
+      "bytes": 183756,
+      "sha256": "6e545277575a9b1c1473218df02535506a4bc6d02b8dc21b3542e828afed738c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "0f8ef9ffd566dad64c1e2102c354dbcc0e94ec76995cd1322f8188006cffc6a0",
+  "localized_body_sha256": "891f98a43734adc5ca8b8b4e934332d313969e7c634ae2e6c7d6e512168c7133"
+}

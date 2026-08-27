@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 23,
+  "board_name": "가이드 웹툰",
+  "board_folder": "가이드 웹툰",
+  "feed_id": 1544164,
+  "folder": "[웹툰] 순수한 불순물 – 스카우트",
+  "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 – 스카우트/index.html",
+  "title": "[웹툰] 순수한 불순물 – 스카우트",
+  "author": "GM 오르카",
+  "created_at": "2023-02-08T18:37:53",
+  "updated_at": "2023-02-08T18:37:53",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544164",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTMz/MDAxNjc1ODQ5MDYxNzU3.-e1xJChpQJ92PRrhLO4QQ8N_QYaT6WGp7t-GBMYNsxkg.34THUT15gswzvFrqPR3X-6KGlG4_y-MbRylEG1MKlvcg.JPEG/20%ED%99%94%EC%8A%A4%EC%B9%B4%EC%9A%B0%ED%8A%B8.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTMz/MDAxNjc1ODQ5MDYxNzU3.-e1xJChpQJ92PRrhLO4QQ8N_QYaT6WGp7t-GBMYNsxkg.34THUT15gswzvFrqPR3X-6KGlG4_y-MbRylEG1MKlvcg.JPEG/20%ED%99%94%EC%8A%A4%EC%B9%B4%EC%9A%B0%ED%8A%B8.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544164-1/f7adedd42f60d4db0541c7b41f2f6fa91ebeb7834f0cc86a594ba16d7ffd6067.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544164-1/f7adedd42f60d4db0541c7b41f2f6fa91ebeb7834f0cc86a594ba16d7ffd6067.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544164-1/f7adedd42f60d4db0541c7b41f2f6fa91ebeb7834f0cc86a594ba16d7ffd6067.jpg",
+      "bytes": 233543,
+      "sha256": "f7adedd42f60d4db0541c7b41f2f6fa91ebeb7834f0cc86a594ba16d7ffd6067",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "03151687b1f54982a62ce2bf09a3d09dac942dc4670aa49e247b35cb00abdec1",
+  "localized_body_sha256": "d8031458b944a9433aa5b404f1c04904abba31dc4408ff6d27f06f93c6567956"
+}

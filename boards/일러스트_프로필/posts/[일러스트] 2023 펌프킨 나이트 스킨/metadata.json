@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371497,
+  "folder": "[일러스트] 2023 펌프킨 나이트 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2023 펌프킨 나이트 스킨/index.html",
+  "title": "[일러스트] 2023 펌프킨 나이트 스킨",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T10:55:04",
+  "updated_at": "2024-01-02T10:55:04",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371497",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/tWkWDpZ.jpg",
+      "resolved_source_url": "https://i.imgur.com/tWkWDpZ.jpg",
+      "asset_path": "assets/30-illustration-profile/3371497-1/4b19d47ace633a3057226c07bd802335484bf9ee9f68dd084e4ca7e9632cc6f6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371497-1/4b19d47ace633a3057226c07bd802335484bf9ee9f68dd084e4ca7e9632cc6f6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371497-1/4b19d47ace633a3057226c07bd802335484bf9ee9f68dd084e4ca7e9632cc6f6.jpg",
+      "bytes": 249571,
+      "sha256": "4b19d47ace633a3057226c07bd802335484bf9ee9f68dd084e4ca7e9632cc6f6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://i.imgur.com/7s1T8xX.jpg",
+      "resolved_source_url": "https://i.imgur.com/7s1T8xX.jpg",
+      "asset_path": "assets/30-illustration-profile/3371497-2/57c90d2476b60d86a42dd1ee694b0f7b40845f432fbe07ba117fe723bd57612c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371497-2/57c90d2476b60d86a42dd1ee694b0f7b40845f432fbe07ba117fe723bd57612c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371497-2/57c90d2476b60d86a42dd1ee694b0f7b40845f432fbe07ba117fe723bd57612c.jpg",
+      "bytes": 264734,
+      "sha256": "57c90d2476b60d86a42dd1ee694b0f7b40845f432fbe07ba117fe723bd57612c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "0904b4168caeb50c9ca22f2921bba074da9a7404c48a572f645fa6fd67cccdf8",
+  "localized_body_sha256": "5f1921c01903ae8828fb660f78a45320db7eb5f788c8af238d6da169bbb059bc"
+}

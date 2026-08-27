@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 5832345,
+  "folder": "[일러스트] 2025 메모리얼 스킨",
+  "local_url": "boards/일러스트_프로필/posts/[일러스트] 2025 메모리얼 스킨/index.html",
+  "title": "[일러스트] 2025 메모리얼 스킨",
+  "author": "GM 이수연",
+  "created_at": "2025-04-01T16:44:52",
+  "updated_at": "2025-04-01T16:44:52",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5832345",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfMjc2/MDAxNzQzNDkzNDczMzQ5.meLsyuPNQHIQSmTHH_7evBMUNreZvdzbpWD_hvPUKvEg.3iU4jB4UVWRQFtYIC0XkbQ8OaUZ2qG6bD27QeigX4WEg.JPEG/re_%EB%A6%B4%EB%A6%AC_%EB%B6%84%EC%A0%88.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfMjc2/MDAxNzQzNDkzNDczMzQ5.meLsyuPNQHIQSmTHH_7evBMUNreZvdzbpWD_hvPUKvEg.3iU4jB4UVWRQFtYIC0XkbQ8OaUZ2qG6bD27QeigX4WEg.JPEG/re_%EB%A6%B4%EB%A6%AC_%EB%B6%84%EC%A0%88.jpg",
+      "asset_path": "assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+      "bytes": 669436,
+      "sha256": "cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "76b81281340df91b670062db1d342f5a9166b56d2e5c09e52ce74588e47df02b",
+  "localized_body_sha256": "5f808d5944b72ffce7461ce5a8216f4b357cb66ced05de35b46498a64f63affb"
+}

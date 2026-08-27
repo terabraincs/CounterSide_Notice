@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1682755,
+  "folder": "[웹툰] MMST - 올해의 연애운",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] MMST - 올해의 연애운/index.html",
+  "title": "[웹툰] MMST - 올해의 연애운",
+  "author": "GM 이수연",
+  "created_at": "2023-03-12T16:00:31",
+  "updated_at": "2023-03-12T16:00:31",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1682755",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTBfMjg3/MDAxNjc4NDUzNzM2NDEx.8crHVWENUvkfjc2O7VidztufRbFS2EKUjLvN_yTF2i4g.P1G7OquBIcEN5ts04w-q0ta1bnmTp5svVeGqD9joggIg.PNG/1%ED%9A%8C_%EC%98%AC%ED%95%B4%EC%9D%98%EC%97%B0%EC%95%A0%EC%9A%B4_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTBfMjg3/MDAxNjc4NDUzNzM2NDEx.8crHVWENUvkfjc2O7VidztufRbFS2EKUjLvN_yTF2i4g.P1G7OquBIcEN5ts04w-q0ta1bnmTp5svVeGqD9joggIg.PNG/1%ED%9A%8C_%EC%98%AC%ED%95%B4%EC%9D%98%EC%97%B0%EC%95%A0%EC%9A%B4_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "asset_path": "assets/24-official-webtoon/1682755-1/3387a7333e4138884266d95a8326a917fc14f8d6a3eb6e5915616cb64b0c34b4.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1682755-1/3387a7333e4138884266d95a8326a917fc14f8d6a3eb6e5915616cb64b0c34b4.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1682755-1/3387a7333e4138884266d95a8326a917fc14f8d6a3eb6e5915616cb64b0c34b4.png",
+      "bytes": 2323664,
+      "sha256": "3387a7333e4138884266d95a8326a917fc14f8d6a3eb6e5915616cb64b0c34b4",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "597ae1a405b487282f2a3ccded6ffa7ad0f510fd9a641e152331f9a331cdc839",
+  "localized_body_sha256": "36de5bc3ffe6548e78b0fdf60036eed2a02e60196d0243823b1adc55bdac77e9"
+}

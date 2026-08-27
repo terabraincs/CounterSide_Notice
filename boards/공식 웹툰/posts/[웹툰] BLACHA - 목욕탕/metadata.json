@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1709247,
+  "folder": "[웹툰] BLACHA - 목욕탕",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 목욕탕/index.html",
+  "title": "[웹툰] BLACHA - 목욕탕",
+  "author": "GM 이수연",
+  "created_at": "2023-03-19T16:00:32",
+  "updated_at": "2023-05-30T17:11:58",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1709247",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MzBfMTMy/MDAxNjg1NDM0MjQzMjMx.9xcISUT-GIIGPDKH4fut_dNav2AMpjYe8zFfTmOOhz0g.JHNgxEkR1qkBAEcFvyodJnUBo-wi9-Kjc77GrSzyvt0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_001%ED%99%94_.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MzBfMTMy/MDAxNjg1NDM0MjQzMjMx.9xcISUT-GIIGPDKH4fut_dNav2AMpjYe8zFfTmOOhz0g.JHNgxEkR1qkBAEcFvyodJnUBo-wi9-Kjc77GrSzyvt0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_001%ED%99%94_.png",
+      "asset_path": "assets/24-official-webtoon/1709247-1/390353d78e5f451bbd51e829dbb8d96276057b81dbe09fba6331b88f8b014f9c.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1709247-1/390353d78e5f451bbd51e829dbb8d96276057b81dbe09fba6331b88f8b014f9c.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1709247-1/390353d78e5f451bbd51e829dbb8d96276057b81dbe09fba6331b88f8b014f9c.png",
+      "bytes": 1551459,
+      "sha256": "390353d78e5f451bbd51e829dbb8d96276057b81dbe09fba6331b88f8b014f9c",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTdfMjA0/MDAxNjc5MDM3ODQ2MjI0.3Ndu8VOiDLnjh_gt_r1LS9-oc-9C21-aEP7kC1bSFh8g.gF9VbQtDXEnX0nlawJ-7kRejs5vubdT9D1GdyOBDokgg.PNG/001_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTdfMjA0/MDAxNjc5MDM3ODQ2MjI0.3Ndu8VOiDLnjh_gt_r1LS9-oc-9C21-aEP7kC1bSFh8g.gF9VbQtDXEnX0nlawJ-7kRejs5vubdT9D1GdyOBDokgg.PNG/001_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+      "asset_path": "assets/24-official-webtoon/1709247-2/3b8fcdfaf5610ea10baa8ff27ece76a940bce52d97fc22a8160ed19db952cc81.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1709247-2/3b8fcdfaf5610ea10baa8ff27ece76a940bce52d97fc22a8160ed19db952cc81.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1709247-2/3b8fcdfaf5610ea10baa8ff27ece76a940bce52d97fc22a8160ed19db952cc81.png",
+      "bytes": 380056,
+      "sha256": "3b8fcdfaf5610ea10baa8ff27ece76a940bce52d97fc22a8160ed19db952cc81",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "91f4f38eca79d1f8ea92946c3da6c257962e798c6592429a567ab77a0d2770c0",
+  "localized_body_sha256": "0bd370d32aff36fed83f45bbf108f86f6e53e6f845e2979e58d1b8de76b31bee"
+}

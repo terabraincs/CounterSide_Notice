@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576253,
+  "folder": "[웹툰] 순수한 불순물 – 친목을 다져요",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 – 친목을 다져요/index.html",
+  "title": "[웹툰] 순수한 불순물 – 친목을 다져요",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T16:34:49",
+  "updated_at": "2023-02-15T16:34:49",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576253",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzEg/MDAxNjc2NDQ2NDU0MDUw.I70-7u8HxnK6qi6N5hW5mlZh24V50k_NTwiEwmw-KnYg._4oBz3GGUy5RUT94vVG7287Ym9oNYvg4ytOf3GHZo3kg.JPEG/7.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzEg/MDAxNjc2NDQ2NDU0MDUw.I70-7u8HxnK6qi6N5hW5mlZh24V50k_NTwiEwmw-KnYg._4oBz3GGUy5RUT94vVG7287Ym9oNYvg4ytOf3GHZo3kg.JPEG/7.jpg",
+      "asset_path": "assets/24-official-webtoon/1576253-1/7b2145e12d221f27eed9dbaa44e3685a94e33fe48e9c5b1d660183d91096a034.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576253-1/7b2145e12d221f27eed9dbaa44e3685a94e33fe48e9c5b1d660183d91096a034.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576253-1/7b2145e12d221f27eed9dbaa44e3685a94e33fe48e9c5b1d660183d91096a034.jpg",
+      "bytes": 229283,
+      "sha256": "7b2145e12d221f27eed9dbaa44e3685a94e33fe48e9c5b1d660183d91096a034",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f1dda23d316317be7ba4548bba94626d78be85853d6de45e3214ab31d4263d4a",
+  "localized_body_sha256": "075d41a7853d8250eaeebb353d2a78d5750d586d93b4653f863d7fcb121b0adb"
+}

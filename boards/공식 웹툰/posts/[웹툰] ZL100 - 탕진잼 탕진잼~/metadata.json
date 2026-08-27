@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3306430,
+  "folder": "[웹툰] ZL100 - 탕진잼 탕진잼~",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] ZL100 - 탕진잼 탕진잼~/index.html",
+  "title": "[웹툰] ZL100 - 탕진잼 탕진잼~",
+  "author": "GM 이수연",
+  "created_at": "2023-12-20T14:00:32",
+  "updated_at": "2023-12-20T14:00:32",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3306430",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/yBfi7nF.jpg",
+      "resolved_source_url": "https://i.imgur.com/yBfi7nF.jpg",
+      "asset_path": "assets/24-official-webtoon/3306430-1/d268801168ced837c857747fe03f42a5aba3a4c96730d84eaa517bd37b636706.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3306430-1/d268801168ced837c857747fe03f42a5aba3a4c96730d84eaa517bd37b636706.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3306430-1/d268801168ced837c857747fe03f42a5aba3a4c96730d84eaa517bd37b636706.jpg",
+      "bytes": 804539,
+      "sha256": "d268801168ced837c857747fe03f42a5aba3a4c96730d84eaa517bd37b636706",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://i.imgur.com/22dSWh3.jpg",
+      "resolved_source_url": "https://i.imgur.com/22dSWh3.jpg",
+      "asset_path": "assets/24-official-webtoon/3306430-2/772f6438067b72a4ca4897ce58e55ed320bbf94fc2d011779e04cdcc430e4415.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3306430-2/772f6438067b72a4ca4897ce58e55ed320bbf94fc2d011779e04cdcc430e4415.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3306430-2/772f6438067b72a4ca4897ce58e55ed320bbf94fc2d011779e04cdcc430e4415.jpg",
+      "bytes": 140689,
+      "sha256": "772f6438067b72a4ca4897ce58e55ed320bbf94fc2d011779e04cdcc430e4415",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "fef36813599d09853d890e73e1a21673411535a459f6e11c3e05363d5b1de57c",
+  "localized_body_sha256": "d7d1004c6819b08013a21d4ffe7b97dfb677c30bf6823822aa68c2ab82ca8926"
+}

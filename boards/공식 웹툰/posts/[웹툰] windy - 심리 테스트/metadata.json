@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 2895642,
+  "folder": "[웹툰] windy - 심리 테스트",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 심리 테스트/index.html",
+  "title": "[웹툰] windy - 심리 테스트",
+  "author": "GM 이수연",
+  "created_at": "2023-10-11T14:00:36",
+  "updated_at": "2023-10-11T14:00:36",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2895642",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/6GpcjwB.jpg",
+      "resolved_source_url": "https://i.imgur.com/6GpcjwB.jpg",
+      "asset_path": "assets/24-official-webtoon/2895642-1/9ec49df0768039b73f3e45ad990e67a1e236253b597b3f60724954429eb66568.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2895642-1/9ec49df0768039b73f3e45ad990e67a1e236253b597b3f60724954429eb66568.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2895642-1/9ec49df0768039b73f3e45ad990e67a1e236253b597b3f60724954429eb66568.jpg",
+      "bytes": 850084,
+      "sha256": "9ec49df0768039b73f3e45ad990e67a1e236253b597b3f60724954429eb66568",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "adfccb1cad1526327c6a4f67b1bf3ccd48ca8be1aabe3b3305f166ee8825de27",
+  "localized_body_sha256": "78c88c92d871d69c5b78ed85ff3584e27dff2c58ee5e28f13df5eaa8a940a8d9"
+}

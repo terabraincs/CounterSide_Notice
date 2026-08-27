@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3995261,
+  "folder": "[웹툰] windy - 졸업",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 졸업/index.html",
+  "title": "[웹툰] windy - 졸업",
+  "author": "GM 이수연",
+  "created_at": "2024-05-01T14:00:35",
+  "updated_at": "2024-05-01T14:00:35",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3995261",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/p17cvXX.jpeg",
+      "resolved_source_url": "https://i.imgur.com/p17cvXX.jpeg",
+      "asset_path": "assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+      "bytes": 78644,
+      "sha256": "da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "common-board-header"
+    },
+    {
+      "source_url": "https://i.imgur.com/stCuKig.jpeg",
+      "resolved_source_url": "https://i.imgur.com/stCuKig.jpeg",
+      "asset_path": "assets/24-official-webtoon/3995261-2/770b10d42077d96a0627325d31a3dd33e23c3ca6d1e1346ca45b9dca28f17414.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3995261-2/770b10d42077d96a0627325d31a3dd33e23c3ca6d1e1346ca45b9dca28f17414.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3995261-2/770b10d42077d96a0627325d31a3dd33e23c3ca6d1e1346ca45b9dca28f17414.jpg",
+      "bytes": 340369,
+      "sha256": "770b10d42077d96a0627325d31a3dd33e23c3ca6d1e1346ca45b9dca28f17414",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "62ab98860317c0819dbb75ffb807b8de4dd6ed0a76181d98c8780de4721e525c",
+  "localized_body_sha256": "e8a34633c13ce1d2d79066e1f8a583107a2c5ff93e3245ecd1c841132cf62c39"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1734866,
+  "folder": "[웹툰] MMST - 청소시간",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] MMST - 청소시간/index.html",
+  "title": "[웹툰] MMST - 청소시간",
+  "author": "GM 이수연",
+  "created_at": "2023-03-26T16:00:32",
+  "updated_at": "2023-03-26T16:00:32",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1734866",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMjRfMTM4/MDAxNjc5NjY2ODU5OTQ5.VQJrjCbbx-Tfa3i6pJHrimk2xkcIC8kz_SI4q3kEJwog.3VqRZImT3phgMySyVprtToKIHxhJgCm4HsJY6sZOt5sg.PNG/2%ED%9A%8C_%EC%B2%AD%EC%86%8C%EC%8B%9C%EA%B0%84_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMjRfMTM4/MDAxNjc5NjY2ODU5OTQ5.VQJrjCbbx-Tfa3i6pJHrimk2xkcIC8kz_SI4q3kEJwog.3VqRZImT3phgMySyVprtToKIHxhJgCm4HsJY6sZOt5sg.PNG/2%ED%9A%8C_%EC%B2%AD%EC%86%8C%EC%8B%9C%EA%B0%84_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "asset_path": "assets/24-official-webtoon/1734866-1/acde0b923e45f4f74868b498b3ce37ad47764dedc68226f8050b925764a4f94c.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1734866-1/acde0b923e45f4f74868b498b3ce37ad47764dedc68226f8050b925764a4f94c.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1734866-1/acde0b923e45f4f74868b498b3ce37ad47764dedc68226f8050b925764a4f94c.png",
+      "bytes": 2576152,
+      "sha256": "acde0b923e45f4f74868b498b3ce37ad47764dedc68226f8050b925764a4f94c",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "95df26c3b3e4b8e374cae041d8f22d8821eb733b0aeb342b5b513d34914326c0",
+  "localized_body_sha256": "6ff0be2a18f1e71d3394ce5544f3e140ff40cdb377b3863e39a255d51dc8a525"
+}

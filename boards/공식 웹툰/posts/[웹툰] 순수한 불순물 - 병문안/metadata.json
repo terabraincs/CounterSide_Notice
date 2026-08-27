@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575765,
+  "folder": "[웹툰] 순수한 불순물 - 병문안",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 병문안/index.html",
+  "title": "[웹툰] 순수한 불순물 - 병문안",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T14:57:06",
+  "updated_at": "2023-02-15T14:57:06",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575765",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfOTUg/MDAxNjc2NDQwNjA5Mzg5.8OviqheEj31AnvZq6WqvgyndYHFs4unxpo90kAynhEMg.WLygcs-Ktijymb8IPNFtzGRbtTrhNwbfK8SDd2sxp_Qg.JPEG/20200326_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_2%ED%99%94(%EB%B3%91%EB%AC%B8%EC%95%88).jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfOTUg/MDAxNjc2NDQwNjA5Mzg5.8OviqheEj31AnvZq6WqvgyndYHFs4unxpo90kAynhEMg.WLygcs-Ktijymb8IPNFtzGRbtTrhNwbfK8SDd2sxp_Qg.JPEG/20200326_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_2%ED%99%94(%EB%B3%91%EB%AC%B8%EC%95%88).jpg",
+      "asset_path": "assets/24-official-webtoon/1575765-1/b0355eb5cf5d760062bed80b5aabcfec51290d25b15689d80e09251a7296f0a6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575765-1/b0355eb5cf5d760062bed80b5aabcfec51290d25b15689d80e09251a7296f0a6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575765-1/b0355eb5cf5d760062bed80b5aabcfec51290d25b15689d80e09251a7296f0a6.jpg",
+      "bytes": 2471351,
+      "sha256": "b0355eb5cf5d760062bed80b5aabcfec51290d25b15689d80e09251a7296f0a6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "35a814549213590f3958e59efb39cfc5f5d38155b11eb87e8fdd74cd4852faa8",
+  "localized_body_sha256": "d1e1e97db75fdceb9bbd73919b585b315011d8137f92c708b714c317bc9a5211"
+}

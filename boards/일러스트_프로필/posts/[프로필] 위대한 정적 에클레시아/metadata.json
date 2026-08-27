@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3371525,
+  "folder": "[프로필] 위대한 정적 에클레시아",
+  "local_url": "boards/일러스트_프로필/posts/[프로필] 위대한 정적 에클레시아/index.html",
+  "title": "[프로필] 위대한 정적 에클레시아",
+  "author": "GM 이수연",
+  "created_at": "2024-01-02T11:02:07",
+  "updated_at": "2024-01-02T11:02:07",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3371525",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/ysAAFyV.jpg",
+      "resolved_source_url": "https://i.imgur.com/ysAAFyV.jpg",
+      "asset_path": "assets/30-illustration-profile/3371525-1/ed905bc1412a09e30170db2e9ec06a4c5d3af2871a710cc5fa195260eb161644.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371525-1/ed905bc1412a09e30170db2e9ec06a4c5d3af2871a710cc5fa195260eb161644.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371525-1/ed905bc1412a09e30170db2e9ec06a4c5d3af2871a710cc5fa195260eb161644.jpg",
+      "bytes": 522723,
+      "sha256": "ed905bc1412a09e30170db2e9ec06a4c5d3af2871a710cc5fa195260eb161644",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "30a92fe5dae3af89fdfc264b70fb2147f383bd0017697ab2de90e8068e05b116",
+  "localized_body_sha256": "464f23b4c02e5e959dab1015a5e6bfe8d3af3a900d9435606d4f41e2f4ceb8f2"
+}

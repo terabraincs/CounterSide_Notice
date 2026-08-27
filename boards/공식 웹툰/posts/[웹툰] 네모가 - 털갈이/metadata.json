@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1577838,
+  "folder": "[웹툰] 네모가 - 털갈이",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 털갈이/index.html",
+  "title": "[웹툰] 네모가 - 털갈이",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T20:45:48",
+  "updated_at": "2023-02-15T20:45:48",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577838",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNyAg/MDAxNjc2NDYxNDk5NTU3.GODnJcz1y_xoCsLmZ6MKxkfZYiA_-q68Jdc9gPKD_Dgg.Tqmryy6uo6Z5UJ-fFvWv17fuhj1QBS_o1a1X5lHpXQkg.PNG/17%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNyAg/MDAxNjc2NDYxNDk5NTU3.GODnJcz1y_xoCsLmZ6MKxkfZYiA_-q68Jdc9gPKD_Dgg.Tqmryy6uo6Z5UJ-fFvWv17fuhj1QBS_o1a1X5lHpXQkg.PNG/17%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1577838-1/96f515b59deefaee72f6694bc0a0564fc6be15e65d78a6f05d39664eb60c9f3c.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577838-1/96f515b59deefaee72f6694bc0a0564fc6be15e65d78a6f05d39664eb60c9f3c.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577838-1/96f515b59deefaee72f6694bc0a0564fc6be15e65d78a6f05d39664eb60c9f3c.png",
+      "bytes": 733296,
+      "sha256": "96f515b59deefaee72f6694bc0a0564fc6be15e65d78a6f05d39664eb60c9f3c",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNzIg/MDAxNjc2NDYxNTAyMzc1.aFETL0uqpiWDP_jX4ioCtXxMuGsF97nliG22V1NdrPMg.BaRiRtg-ajWlQLvMXUoRHgYZR21_-8MuznprYC3NBiYg.PNG/17%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNzIg/MDAxNjc2NDYxNTAyMzc1.aFETL0uqpiWDP_jX4ioCtXxMuGsF97nliG22V1NdrPMg.BaRiRtg-ajWlQLvMXUoRHgYZR21_-8MuznprYC3NBiYg.PNG/17%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1577838-2/449cc0696a8173086b769390bf286d2abef7192978c9d5452e6ae662a82b6e40.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577838-2/449cc0696a8173086b769390bf286d2abef7192978c9d5452e6ae662a82b6e40.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577838-2/449cc0696a8173086b769390bf286d2abef7192978c9d5452e6ae662a82b6e40.png",
+      "bytes": 149309,
+      "sha256": "449cc0696a8173086b769390bf286d2abef7192978c9d5452e6ae662a82b6e40",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "67f822f0d9c6504b64fbee97d737d3beeca45afde44386c683719084182edbfe",
+  "localized_body_sha256": "cf48a0630bd760e0dc729a12d5b970b6674eda5af4d7c1f7fc19a65445a66a77"
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1575892,
+  "folder": "[웹툰] 순수한 불순물 - 1주년 파티에 어서오세요",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 1주년 파티에 어서오세요/index.html",
+  "title": "[웹툰] 순수한 불순물 - 1주년 파티에 어서오세요",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T15:20:20",
+  "updated_at": "2023-02-15T15:20:20",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575892",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjEx/MDAxNjc2NDQyMDAwNTgx.2MQzojvvvjcmZfb-35eGSdnM_rN3-My7GJjZuQnJHqUg.2FmeGcjLqJT88qnpy3qxyeuHn6lpfQgkrvj28dWBvYQg.JPEG/20210128%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_1%ED%99%94%ED%94%8C%EB%9E%9C%EB%B9%84740.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjEx/MDAxNjc2NDQyMDAwNTgx.2MQzojvvvjcmZfb-35eGSdnM_rN3-My7GJjZuQnJHqUg.2FmeGcjLqJT88qnpy3qxyeuHn6lpfQgkrvj28dWBvYQg.JPEG/20210128%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_1%ED%99%94%ED%94%8C%EB%9E%9C%EB%B9%84740.jpg",
+      "asset_path": "assets/24-official-webtoon/1575892-1/b91c49786f463e18affc54fa296260976def7cf0a3260f3efc1d42ed90baff32.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575892-1/b91c49786f463e18affc54fa296260976def7cf0a3260f3efc1d42ed90baff32.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575892-1/b91c49786f463e18affc54fa296260976def7cf0a3260f3efc1d42ed90baff32.jpg",
+      "bytes": 688762,
+      "sha256": "b91c49786f463e18affc54fa296260976def7cf0a3260f3efc1d42ed90baff32",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjEx/MDAxNjc2NDQyMDAyOTI5.-YM3vtVj8N8J1-raCo7ciTCvenN37An3RoRN6E37CsAg.jUjZNXsVTmvUIr0wo1WcI72MSRyFjkEaYJv6l8ISl8og.JPEG/202101281%EC%A3%BC%EB%85%84_%EC%B6%95%ED%95%98%EC%BB%B7%ED%94%8C%EB%9E%9C%EB%B9%84740.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjEx/MDAxNjc2NDQyMDAyOTI5.-YM3vtVj8N8J1-raCo7ciTCvenN37An3RoRN6E37CsAg.jUjZNXsVTmvUIr0wo1WcI72MSRyFjkEaYJv6l8ISl8og.JPEG/202101281%EC%A3%BC%EB%85%84_%EC%B6%95%ED%95%98%EC%BB%B7%ED%94%8C%EB%9E%9C%EB%B9%84740.jpg",
+      "asset_path": "assets/24-official-webtoon/1575892-2/508c45134678eb50f1edb18f81d2d8ccd930caca1b6c3acf9253dc043e39d198.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575892-2/508c45134678eb50f1edb18f81d2d8ccd930caca1b6c3acf9253dc043e39d198.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575892-2/508c45134678eb50f1edb18f81d2d8ccd930caca1b6c3acf9253dc043e39d198.jpg",
+      "bytes": 111418,
+      "sha256": "508c45134678eb50f1edb18f81d2d8ccd930caca1b6c3acf9253dc043e39d198",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "036cce6eda40f19bfb1debc82ee08ab661ed5b52b1b2d54c083c96fdddf50688",
+  "localized_body_sha256": "4194cd415b0256b28905204b5bb80c39f9f7344aada06f388cb0c76df4904ac7"
+}

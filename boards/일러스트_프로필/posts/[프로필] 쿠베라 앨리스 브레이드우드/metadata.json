@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 30,
+  "board_name": "일러스트/프로필",
+  "board_folder": "일러스트_프로필",
+  "feed_id": 3588141,
+  "folder": "[프로필] 쿠베라 앨리스 브레이드우드",
+  "local_url": "boards/일러스트_프로필/posts/[프로필] 쿠베라 앨리스 브레이드우드/index.html",
+  "title": "[프로필] 쿠베라 앨리스 브레이드우드",
+  "author": "GM 이수연",
+  "created_at": "2024-02-14T15:46:29",
+  "updated_at": "2024-02-14T15:46:48",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3588141",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDAyMTRfMTY1/MDAxNzA3ODkzMTUyOTk2.mDgUnrvA0i1RWa4pERivHLE8fMgOQER5gelp6MM2nHUg.cs2_h7k6sks3nTgs2yFjixq9cT2-r7Lco91pBtM4azkg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%81%EC%84%B1_%EC%95%A8%EB%A6%AC%EC%8A%A4_%EB%B0%98%ED%94%84%EB%A1%9C%ED%95%84_960x540.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNDAyMTRfMTY1/MDAxNzA3ODkzMTUyOTk2.mDgUnrvA0i1RWa4pERivHLE8fMgOQER5gelp6MM2nHUg.cs2_h7k6sks3nTgs2yFjixq9cT2-r7Lco91pBtM4azkg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%81%EC%84%B1_%EC%95%A8%EB%A6%AC%EC%8A%A4_%EB%B0%98%ED%94%84%EB%A1%9C%ED%95%84_960x540.jpg",
+      "asset_path": "assets/30-illustration-profile/3588141-1/d505c3c86d2cce4e11d0422fc3bd62b4c108850f74cdabe84494caefe079f194.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588141-1/d505c3c86d2cce4e11d0422fc3bd62b4c108850f74cdabe84494caefe079f194.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588141-1/d505c3c86d2cce4e11d0422fc3bd62b4c108850f74cdabe84494caefe079f194.jpg",
+      "bytes": 174057,
+      "sha256": "d505c3c86d2cce4e11d0422fc3bd62b4c108850f74cdabe84494caefe079f194",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    },
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyNDAyMTRfMjE5/MDAxNzA3ODkzMTYxMzc2.X7Sij_U_DOm9PlSwcHk3Nvqqb6tO9gJAZNNwKkXsNlYg._ZG7qOZoECtQthvts4DpamY051cAOB_1Qmy7RTjs9_8g.JPEG/KR%ED%94%84%EB%A1%9C%ED%95%84_%EA%B0%81%EC%84%B1_%EC%95%A8%EB%A6%AC%EC%8A%A4.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNDAyMTRfMjE5/MDAxNzA3ODkzMTYxMzc2.X7Sij_U_DOm9PlSwcHk3Nvqqb6tO9gJAZNNwKkXsNlYg._ZG7qOZoECtQthvts4DpamY051cAOB_1Qmy7RTjs9_8g.JPEG/KR%ED%94%84%EB%A1%9C%ED%95%84_%EA%B0%81%EC%84%B1_%EC%95%A8%EB%A6%AC%EC%8A%A4.jpg",
+      "asset_path": "assets/30-illustration-profile/3588141-2/d9ddde7f4e6b2d54373beb20afce711fa7bcc989c879bc56516e477dc2f12f92.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588141-2/d9ddde7f4e6b2d54373beb20afce711fa7bcc989c879bc56516e477dc2f12f92.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588141-2/d9ddde7f4e6b2d54373beb20afce711fa7bcc989c879bc56516e477dc2f12f92.jpg",
+      "bytes": 480280,
+      "sha256": "d9ddde7f4e6b2d54373beb20afce711fa7bcc989c879bc56516e477dc2f12f92",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 2,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "bee1eccb758e7b0d67efdc36fc84c65b60bf4b6876d3a3e7feb05e34aa55dfae",
+  "localized_body_sha256": "aa4b4b59516a6b6dc93f31bd56ba9f2fc025df81bc9ca170449e28fe294b31d6"
+}

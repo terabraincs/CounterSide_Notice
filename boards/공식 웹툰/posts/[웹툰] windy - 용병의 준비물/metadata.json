@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 3005566,
+  "folder": "[웹툰] windy - 용병의 준비물",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 용병의 준비물/index.html",
+  "title": "[웹툰] windy - 용병의 준비물",
+  "author": "GM 이수연",
+  "created_at": "2023-11-01T14:21:16",
+  "updated_at": "2023-11-01T14:21:16",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3005566",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://i.imgur.com/EhW8Sen.png",
+      "resolved_source_url": "https://i.imgur.com/EhW8Sen.png",
+      "asset_path": "assets/24-official-webtoon/3005566-1/98666937fe0aef83438efa551155e112a075e1a208cc3d60d1ae42995a0462ef.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3005566-1/98666937fe0aef83438efa551155e112a075e1a208cc3d60d1ae42995a0462ef.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3005566-1/98666937fe0aef83438efa551155e112a075e1a208cc3d60d1ae42995a0462ef.png",
+      "bytes": 5124945,
+      "sha256": "98666937fe0aef83438efa551155e112a075e1a208cc3d60d1ae42995a0462ef",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "4178ba3acc59dcc6823a44df5404dd544529a79d141da90837d6edb8315d296d",
+  "localized_body_sha256": "02d794581603262f391a306c56466eba28efb4b6641a2eb068c84e01e5fd6eb2"
+}

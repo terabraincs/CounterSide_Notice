@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576579,
+  "folder": "[웹툰] WINDY - 최후의 발키리",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 최후의 발키리/index.html",
+  "title": "[웹툰] WINDY - 최후의 발키리",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T17:33:13",
+  "updated_at": "2023-02-15T17:33:13",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576579",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTM2/MDAxNjc2NDQ5OTg0NDcy.Bt3kahWuloPkg0xRlutmyKNwTa0AyZ7xtFe9eE32lHwg.OonfCKlUoWgcTChA36ToSA6LQzju0PHRKnQIql_-dEIg.PNG/2%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTM2/MDAxNjc2NDQ5OTg0NDcy.Bt3kahWuloPkg0xRlutmyKNwTa0AyZ7xtFe9eE32lHwg.OonfCKlUoWgcTChA36ToSA6LQzju0PHRKnQIql_-dEIg.PNG/2%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1576579-1/1967517210dc5966f031ffc79007180b68abcb08550875cbd099a115ac60d27f.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576579-1/1967517210dc5966f031ffc79007180b68abcb08550875cbd099a115ac60d27f.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576579-1/1967517210dc5966f031ffc79007180b68abcb08550875cbd099a115ac60d27f.png",
+      "bytes": 1099731,
+      "sha256": "1967517210dc5966f031ffc79007180b68abcb08550875cbd099a115ac60d27f",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "3cfba560a0f66fd9a475ff9fbbe9160ec318f5fca57c3d634ccd77b02e16dcd8",
+  "localized_body_sha256": "d31f9d19443b0ba5826f4c4eaf18238ba0d7dd4bcbda5520e0e6137d8abce621"
+}

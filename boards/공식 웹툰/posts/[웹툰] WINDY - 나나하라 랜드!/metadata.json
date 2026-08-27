@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source_type": "external-media-repository",
+  "group_name": "공식 미디어",
+  "board_id": 24,
+  "board_name": "공식 웹툰",
+  "board_folder": "공식 웹툰",
+  "feed_id": 1576861,
+  "folder": "[웹툰] WINDY - 나나하라 랜드!",
+  "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 나나하라 랜드!/index.html",
+  "title": "[웹툰] WINDY - 나나하라 랜드!",
+  "author": "GM 이수연",
+  "created_at": "2023-02-15T18:15:26",
+  "updated_at": "2023-02-15T18:15:26",
+  "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576861",
+  "content_text": "",
+  "images": [
+    {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMx/MDAxNjc2NDUyMzYyNTcz.Lan7XVyivOR9Zt8YawFD4Voqj7bfaypAFKZBvkgL6swg.NtyG0f1HRP4itAffS-PL0JJqRMKo3TGgL_wne11f6P8g.PNG/7%ED%99%94%EC%99%84%EC%84%B1220718PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMx/MDAxNjc2NDUyMzYyNTcz.Lan7XVyivOR9Zt8YawFD4Voqj7bfaypAFKZBvkgL6swg.NtyG0f1HRP4itAffS-PL0JJqRMKo3TGgL_wne11f6P8g.PNG/7%ED%99%94%EC%99%84%EC%84%B1220718PNG.png",
+      "asset_path": "assets/24-official-webtoon/1576861-1/3e01cab861194f2dabd0ce0240cab32aca14a8e5fb6e5a52151f2450bdcb5b35.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576861-1/3e01cab861194f2dabd0ce0240cab32aca14a8e5fb6e5a52151f2450bdcb5b35.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576861-1/3e01cab861194f2dabd0ce0240cab32aca14a8e5fb6e5a52151f2450bdcb5b35.png",
+      "bytes": 1570987,
+      "sha256": "3e01cab861194f2dabd0ce0240cab32aca14a8e5fb6e5a52151f2450bdcb5b35",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
+    }
+  ],
+  "image_count": 1,
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "6a5a0d6fd4733c3096a9f286b754a12dea1de6c00221f0439b01e2b13d1b4aaf",
+  "localized_body_sha256": "4201083489dbed097c2e27a4d89df5511043a6306d646d8fe4444ab219b9d9f6"
+}

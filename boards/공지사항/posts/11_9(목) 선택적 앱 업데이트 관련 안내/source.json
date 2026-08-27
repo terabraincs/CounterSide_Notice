@@ -1,0 +1,173 @@
+{
+  "list_item": {
+    "feed": {
+      "feedId": 3065887,
+      "originalLoungeId": "COUNTERSIDE",
+      "loungeId": "COUNTERSIDE",
+      "gameId": "GM_NCR_003759",
+      "contentId": "nng-COUNTERSIDE-3065887",
+      "title": "11/9(목) 선택적 앱 업데이트 관련 안내",
+      "iconTypes": [
+        "PHOTO"
+      ],
+      "feedType": "FEED",
+      "buff": 2,
+      "nerf": 0,
+      "repImageUrl": "https://i.imgur.com/CRuEyKM.jpeg",
+      "attachCount": 1,
+      "attachIconType": "PHOTO",
+      "createdDate": "20231109110024",
+      "updatedDate": "20231109110024",
+      "contents": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-320460ae-c37b-4fe4-b4c5-b5b4426a8547\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/CRuEyKM.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/CRuEyKM.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":441,\"originalWidth\":1200,\"originalHeight\":630,\"fileName\":\"CRuEyKM.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-91d03cc1-7675-4c1d-a957-cf2e1d7a487c\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-a3b185cc-48a8-4c98-bd81-9e42da5f86db\",\"nodes\":[{\"id\":\"SE-1f9aa76e-3d06-49eb-974e-2be2ea478575\",\"value\":\"안녕하세요, 사장님.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aab9cec5-6fdc-40f2-a359-4797e18f35d9\",\"nodes\":[{\"id\":\"SE-4559dfe5-9d54-47d0-ab1b-68d48ec910d5\",\"value\":\"카운터사이드 운영팀 입니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-3373c027-6b82-48eb-ade9-7534a26f1b19\",\"nodes\":[{\"id\":\"SE-8d36a089-92d6-484f-a371-2f56512b0f23\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-20ce942a-ac4e-48c7-ad54-51660d209ecf\",\"nodes\":[{\"id\":\"SE-0723a46f-cae0-4ae1-ac92-2fe97e0b2002\",\"value\":\"11/9(목) 11시에 현재 발생하고 있는 일부 오류 수정을 위한 최신 버전 앱이 배포되었습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f6d690f2-52e8-4df3-a12e-b01b66e0ef1c\",\"nodes\":[{\"id\":\"SE-52d72be1-4096-4e73-a883-c2b0d8495b12\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-abcd3c80-b3fa-49cb-84fd-a646fb120682\",\"nodes\":[{\"id\":\"SE-f09deae9-69cb-4894-93b4-9b0fd5f583c9\",\"value\":\"배포된 앱은 선택적으로 업데이트하실 수 있으며, 게임 플레이에는 영향을 주지 않으니 참고해 주시기 바랍니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-927cced5-96cf-460d-814c-87dad1d9137b\",\"nodes\":[{\"id\":\"SE-56577d49-c9b7-460a-87bb-a13f8ff1fe2f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-aefa63c4-531a-409b-8ff4-0895a070a8db\",\"nodes\":[{\"id\":\"SE-bc1040b4-a144-475a-a036-1e79ac76ca44\",\"value\":\"자세한 사항은 아래 내용을 살펴봐 주시길 부탁드립니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-300d0529-1013-4ffc-b501-8e1f815881eb\",\"nodes\":[{\"id\":\"SE-e05b4ffd-a93e-4b3f-acc6-13bcfc43a751\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-5f2cce10-9d4a-45bf-b68b-559c5eb41a57\",\"nodes\":[{\"id\":\"SE-4d752f46-652d-423f-8fae-07cca82566e8\",\"value\":\"▣ 앱 업데이트 가능 일시\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-fd62b99f-411d-4cd4-bf89-c500fa4e27c6\",\"nodes\":[{\"id\":\"SE-618029da-bb1f-4c36-afba-be89bb6beeef\",\"value\":\"- 2023.11.9(목) 11:00 이후\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-ae0d50ab-0e6e-485e-b9d6-8e099c80540a\",\"nodes\":[{\"id\":\"SE-2792f33f-f61e-4d3c-b864-af2bb69109cf\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-0ba8e071-3540-43d2-b43b-32e626b53499\",\"nodes\":[{\"id\":\"SE-4087775f-840c-43b0-b3ad-5ed5647d401a\",\"value\":\"▣ 수정 및 변경 사항\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"bold\":true,\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-7be7d3ab-ecba-47e1-978b-250183ac43de\",\"nodes\":[{\"id\":\"SE-53f50f21-d1cb-46a3-8066-ea2aa061b869\",\"value\":\"- 모바일 환경에서 버프/디버프의 효과 메시지가 출력되지 않는 오류 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-6def830a-0fc9-4597-b7b7-45b4a994d97c\",\"nodes\":[{\"id\":\"SE-1fdb817a-b4d3-4cb0-a8f2-1fea3dada399\",\"value\":\"- 안드로이드 환경에서 스킬 컷인 트로피의 배경이 비정상적으로 출력되는 오류 수정\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-e55398f5-410d-4d7c-9b89-f6b21ffe1a15\",\"nodes\":[{\"id\":\"SE-b4ddf380-26bd-45b8-a12d-9476b92f07af\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-9afc3956-977f-47f4-9a3b-3a677bfa6337\",\"nodes\":[{\"id\":\"SE-2f63df81-6f71-439d-96c5-7c3b3a90078b\",\"value\":\"※ 앱 업데이트 진행 여부는 게임 이용에 영향을 주지 않습니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-f322682e-2a97-4ab0-80b8-d2704be83b81\",\"nodes\":[{\"id\":\"SE-66275df1-4726-4cc8-8ea2-7c69d02617b9\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"},{\"id\":\"SE-b9ceb1df-6705-40dd-9060-d690527f4c2d\",\"nodes\":[{\"id\":\"SE-5ea60d69-cf8a-4aac-a934-50fbd55bfc85\",\"value\":\"감사합니다.\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs15\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"style\":{\"lineHeight\":1.38,\"@ctype\":\"paragraphStyle\"},\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+      "bodyExposureYN": "N",
+      "readOnlyJoinUser": "N",
+      "allowComment": "Y",
+      "deviceType": "PC",
+      "menuId": 12,
+      "boardType": "BOARD",
+      "pinned": false,
+      "hideByCleanBot": false
+    },
+    "user": {
+      "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+      "nickname": "GM 이수연",
+      "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+      "userRoleCode": "game_manager",
+      "badge": {
+        "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+      },
+      "title": {
+        "name": "라운지 관리자",
+        "color": "#FF6A00"
+      },
+      "verifiedMark": false,
+      "level": 15
+    },
+    "comment": {
+      "totalCount": 0,
+      "commentCount": 0,
+      "replyCount": 0,
+      "exposeCount": 0
+    },
+    "clientBuffStatus": {
+      "vote": 0
+    },
+    "feedLink": {
+      "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3065887",
+      "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3065887"
+    },
+    "lounge": {
+      "loungeName": "카운터사이드",
+      "loungeEnglishName": "COUNTERSIDE",
+      "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+    },
+    "board": {
+      "boardId": 11,
+      "boardName": "공지사항",
+      "exposure": true,
+      "type": "COMMON"
+    },
+    "series": null,
+    "season": null,
+    "buff": {
+      "buffCount": 2,
+      "nerfCount": 0,
+      "vote": 0
+    },
+    "score": 0.0,
+    "readCount": 433,
+    "bookmark": null,
+    "privateUserBlock": false,
+    "feedId": 3065887
+  },
+  "detail_response": {
+    "code": 200,
+    "message": null,
+    "content": {
+      "feed": {
+        "feedId": 3065887,
+        "originalLoungeId": "COUNTERSIDE",
+        "loungeId": "COUNTERSIDE",
+        "gameId": "GM_NCR_003759",
+        "contentId": "nng-COUNTERSIDE-3065887",
+        "title": "11/9(목) 선택적 앱 업데이트 관련 안내",
+        "iconTypes": [
+          "PHOTO"
+        ],
+        "feedType": "FEED",
+        "buff": 2,
+        "nerf": 0,
+        "repImageUrl": "https://i.imgur.com/CRuEyKM.jpeg",
+        "attachCount": 1,
+        "attachIconType": "PHOTO",
+        "createdDate": "20231109110024",
+        "updatedDate": "20231109110024",
+        "contents": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-320460ae-c37b-4fe4-b4c5-b5b4426a8547\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-320460ae-c37b-4fe4-b4c5-b5b4426a8547\", \"src\" : \"https://i.imgur.com/CRuEyKM.jpeg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"630\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/CRuEyKM.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-91d03cc1-7675-4c1d-a957-cf2e1d7a487c\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-a3b185cc-48a8-4c98-bd81-9e42da5f86db\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1f9aa76e-3d06-49eb-974e-2be2ea478575\">안녕하세요, 사장님.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aab9cec5-6fdc-40f2-a359-4797e18f35d9\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4559dfe5-9d54-47d0-ab1b-68d48ec910d5\">카운터사이드 운영팀 입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-3373c027-6b82-48eb-ade9-7534a26f1b19\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8d36a089-92d6-484f-a371-2f56512b0f23\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-20ce942a-ac4e-48c7-ad54-51660d209ecf\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-0723a46f-cae0-4ae1-ac92-2fe97e0b2002\">11/9(목) 11시에 현재 발생하고 있는 일부 오류 수정을 위한 최신 버전 앱이 배포되었습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f6d690f2-52e8-4df3-a12e-b01b66e0ef1c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-52d72be1-4096-4e73-a883-c2b0d8495b12\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-abcd3c80-b3fa-49cb-84fd-a646fb120682\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-f09deae9-69cb-4894-93b4-9b0fd5f583c9\">배포된 앱은 선택적으로 업데이트하실 수 있으며, 게임 플레이에는 영향을 주지 않으니 참고해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-927cced5-96cf-460d-814c-87dad1d9137b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-56577d49-c9b7-460a-87bb-a13f8ff1fe2f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-aefa63c4-531a-409b-8ff4-0895a070a8db\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-bc1040b4-a144-475a-a036-1e79ac76ca44\">자세한 사항은 아래 내용을 살펴봐 주시길 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-300d0529-1013-4ffc-b501-8e1f815881eb\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e05b4ffd-a93e-4b3f-acc6-13bcfc43a751\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-5f2cce10-9d4a-45bf-b68b-559c5eb41a57\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4d752f46-652d-423f-8fae-07cca82566e8\"><b>▣ 앱 업데이트 가능 일시</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-fd62b99f-411d-4cd4-bf89-c500fa4e27c6\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-618029da-bb1f-4c36-afba-be89bb6beeef\">- 2023.11.9(목) 11:00 이후</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-ae0d50ab-0e6e-485e-b9d6-8e099c80540a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2792f33f-f61e-4d3c-b864-af2bb69109cf\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-0ba8e071-3540-43d2-b43b-32e626b53499\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-4087775f-840c-43b0-b3ad-5ed5647d401a\"><b>▣ 수정 및 변경 사항</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-7be7d3ab-ecba-47e1-978b-250183ac43de\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-53f50f21-d1cb-46a3-8066-ea2aa061b869\">- 모바일 환경에서 버프/디버프의 효과 메시지가 출력되지 않는 오류 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-6def830a-0fc9-4597-b7b7-45b4a994d97c\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-1fdb817a-b4d3-4cb0-a8f2-1fea3dada399\">- 안드로이드 환경에서 스킬 컷인 트로피의 배경이 비정상적으로 출력되는 오류 수정</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-e55398f5-410d-4d7c-9b89-f6b21ffe1a15\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b4ddf380-26bd-45b8-a12d-9476b92f07af\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-9afc3956-977f-47f4-9a3b-3a677bfa6337\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-2f63df81-6f71-439d-96c5-7c3b3a90078b\">※ 앱 업데이트 진행 여부는 게임 이용에 영향을 주지 않습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-f322682e-2a97-4ab0-80b8-d2704be83b81\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-66275df1-4726-4cc8-8ea2-7c69d02617b9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.38;\" id=\"SE-b9ceb1df-6705-40dd-9060-d690527f4c2d\"><span style=\"color:#000000;\" class=\"se-fs-fs15 se-ff-system  se-style-unset \" id=\"SE-5ea60d69-cf8a-4aac-a934-50fbd55bfc85\">감사합니다.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+        "bodyExposureYN": "N",
+        "readOnlyJoinUser": "N",
+        "allowComment": "Y",
+        "deviceType": "PC",
+        "menuId": 12,
+        "boardType": "BOARD",
+        "pinned": false,
+        "hideByCleanBot": false
+      },
+      "user": {
+        "userIdHash": "3985e2d4e2c6c67bf279227a11e670d2",
+        "nickname": "GM 이수연",
+        "profileImageUrl": "https://nng-phinf.pstatic.net/MjAyMzAzMDdfMjYy/MDAxNjc4MTUyMzYwNjcw.pc81FizbTTMm-G3e88xD3cKSczoTX9IAXCRHsgduyYog.6iwygxMePL-0JCBCRcmbGnSxtxr6sT6lInDleK12kLMg.JPEG/%EC%9D%B4%EC%88%98%EC%97%B0prof.jpg",
+        "userRoleCode": "game_manager",
+        "badge": {
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/game_manager.png"
+        },
+        "title": {
+          "name": "라운지 관리자",
+          "color": "#FF6A00"
+        },
+        "verifiedMark": false,
+        "level": 15
+      },
+      "comment": {
+        "totalCount": 0,
+        "commentCount": 0,
+        "replyCount": 0,
+        "exposeCount": 0
+      },
+      "clientBuffStatus": {
+        "vote": 0
+      },
+      "feedLink": {
+        "pc": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3065887",
+        "mobile": "https://m.game.naver.com/lounge/COUNTERSIDE/board/detail/3065887"
+      },
+      "lounge": {
+        "loungeName": "카운터사이드",
+        "loungeEnglishName": "COUNTERSIDE",
+        "logoImageSquareUrl": "https://nng-phinf.pstatic.net/MjAyNjA0MTVfMjg3/MDAxNzc2MjE1NjkzMDEz.PytCpOJ3NUjclyxccbY5dmit_hHV-LeHTpQX3UmuOkMg.dmQ2hoDLcGI1mvq-sJnul17t0QA40RdTEKovaFyV5VUg.PNG/1024x1024_%286%29.png"
+      },
+      "board": {
+        "boardId": 11,
+        "boardName": "공지사항",
+        "exposure": true,
+        "type": "COMMON"
+      },
+      "series": null,
+      "season": null,
+      "buff": {
+        "buffCount": 2,
+        "nerfCount": 0,
+        "vote": 0
+      },
+      "score": 0.0,
+      "readCount": 433,
+      "bookmark": null,
+      "privateUserBlock": false,
+      "preFeedId": 3061632,
+      "postFeedId": 3074358,
+      "tags": null,
+      "myFeed": false,
+      "feedEndBanner": null,
+      "feedId": 3065887
+    }
+  }
+}
