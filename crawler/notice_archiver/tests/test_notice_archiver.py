@@ -802,6 +802,11 @@ class ArchiveTests(unittest.TestCase):
                 ".lounge-tabs { position: sticky; z-index: 100; top: 0;",
                 archive_css,
             )
+            self.assertIn(
+                ".lounge-tabs a { position: relative; display: flex; flex: 0 0 auto;",
+                archive_css,
+            )
+            self.assertIn("white-space: nowrap;", archive_css)
             self.assertIn(".post-category { display: flex; width: fit-content;", archive_css)
             self.assertIn("color: var(--lounge-red);", archive_css)
             self.assertNotIn(".lounge-lnb { position: sticky", archive_css)
