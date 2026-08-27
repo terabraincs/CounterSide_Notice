@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 4998566,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 도와줘요 제이시 워커!",
+    "folder": "[웹툰] ZL100 - 도와줘요 제이시 워커!",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 도와줘요 제이시 워커!",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-10-30T14:00:33+09:00",
-    "updated_at": "2024-10-30T14:00:33+09:00",
-    "view_count": 2106,
+    "created_at": "2024-10-30T14:00:33",
+    "updated_at": "2024-10-30T14:00:33",
+    "read_count": 2119,
     "comment_count": 4,
     "buff_count": 29,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/72a3nk8.jpeg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JBBSGA1X5YS1XEK6ZDD132Z9\",\"components\":[{\"id\":\"SE-a3487ecb-e554-4231-b2da-4c646cf5a735\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/72a3nk8.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/72a3nk8.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"72a3nk8.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-7774cfb3-8d00-43ce-a098-7121ad2f866e\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/u4RZtSa.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/u4RZtSa.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":1773,\"originalWidth\":3600,\"originalHeight\":7600,\"fileName\":\"u4RZtSa.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-e3cb13ab-d779-455d-9855-84368f291d3b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-26bf8cac-d923-4298-b20a-858055a2dc7d\",\"nodes\":[{\"id\":\"SE-58241508-fa78-4428-9a9a-c0dbb69fa2e3\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-893c30c8-159c-4b8d-a8a6-30fe0fac9989\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/bsS9PFX.png\",\"internalResource\":false,\"represent\":false,\"path\":\"/bsS9PFX.png\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":918,\"originalWidth\":3200,\"originalHeight\":3500,\"fileName\":\"bsS9PFX.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-90bfe75d-db32-4881-9949-cd45347cc543\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-bf8a18f7-8936-45a2-b0f4-23eb784a4532\",\"nodes\":[{\"id\":\"SE-0437e901-5756-48c8-a905-142a46ffb3d1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":117,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4998566",
+    "local_url": "posts/[웹툰] ZL100 - 도와줘요 제이시 워커!/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/72a3nk8.jpeg"
+        "source_url": "https://i.imgur.com/72a3nk8.jpeg",
+        "resolved_source_url": "https://i.imgur.com/72a3nk8.jpeg",
+        "asset_path": "assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "bytes": 181780,
+        "sha256": "a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/u4RZtSa.jpeg"
+        "source_url": "https://i.imgur.com/u4RZtSa.jpeg",
+        "resolved_source_url": "https://i.imgur.com/u4RZtSa.jpeg",
+        "asset_path": "assets/24-official-webtoon/4998566-2/08772b08849365e91e4188ab3e0e8f7e8a0853ed6a5d4d633ea7e3c1b0fbebfa.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4998566-2/08772b08849365e91e4188ab3e0e8f7e8a0853ed6a5d4d633ea7e3c1b0fbebfa.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4998566-2/08772b08849365e91e4188ab3e0e8f7e8a0853ed6a5d4d633ea7e3c1b0fbebfa.jpg",
+        "bytes": 2710511,
+        "sha256": "08772b08849365e91e4188ab3e0e8f7e8a0853ed6a5d4d633ea7e3c1b0fbebfa",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://i.imgur.com/bsS9PFX.png"
+        "source_url": "https://i.imgur.com/bsS9PFX.png",
+        "resolved_source_url": "https://i.imgur.com/bsS9PFX.png",
+        "asset_path": "assets/24-official-webtoon/4998566-3/d157e06a07c8d9b0eafef872b3be2aea767a597edece8d630b2fba4feccfdefa.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4998566-3/d157e06a07c8d9b0eafef872b3be2aea767a597edece8d630b2fba4feccfdefa.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4998566-3/d157e06a07c8d9b0eafef872b3be2aea767a597edece8d630b2fba4feccfdefa.png",
+        "bytes": 1238623,
+        "sha256": "d157e06a07c8d9b0eafef872b3be2aea767a597edece8d630b2fba4feccfdefa",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4998566",
-    "title_folder": "[웹툰] ZL100 - 도와줘요 제이시 워커!"
+    "image_count": 3,
+    "source_body_sha256": "a5d687d2fecd5ab06afe748b2c52ba8d59cebca99ec4cdc71186fe272bf14036",
+    "localized_body_sha256": "a5d687d2fecd5ab06afe748b2c52ba8d59cebca99ec4cdc71186fe272bf14036",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a3487ecb-e554-4231-b2da-4c646cf5a735\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a3487ecb-e554-4231-b2da-4c646cf5a735\", \"src\" : \"https://i.imgur.com/72a3nk8.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/72a3nk8.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7774cfb3-8d00-43ce-a098-7121ad2f866e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-7774cfb3-8d00-43ce-a098-7121ad2f866e\", \"src\" : \"https://i.imgur.com/u4RZtSa.jpeg\", \"originalWidth\" : \"3600\", \"originalHeight\" : \"7600\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/u4RZtSa.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e3cb13ab-d779-455d-9855-84368f291d3b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-26bf8cac-d923-4298-b20a-858055a2dc7d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-58241508-fa78-4428-9a9a-c0dbb69fa2e3\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-893c30c8-159c-4b8d-a8a6-30fe0fac9989\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-893c30c8-159c-4b8d-a8a6-30fe0fac9989\", \"src\" : \"https://i.imgur.com/bsS9PFX.png\", \"originalWidth\" : \"3200\", \"originalHeight\" : \"3500\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/bsS9PFX.png\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-90bfe75d-db32-4881-9949-cd45347cc543\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-bf8a18f7-8936-45a2-b0f4-23eb784a4532\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0437e901-5756-48c8-a905-142a46ffb3d1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

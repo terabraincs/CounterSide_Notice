@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2025-02-12T15:31:31",
   "updated_at": "2025-02-12T15:31:31",
-  "read_count": 2213,
+  "read_count": 2217,
   "comment_count": 1,
   "buff_count": 10,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/kkNuGiL.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/19/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/5607189-1/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png",
       "bytes": 734866,
       "sha256": "19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94",
       "content_type": "image/png",
-      "asset_path": "assets/16-event-guide/19/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/19/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/5607189-1/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/5607189-1/19545e3f338a537d6aaa1d175f267d71cf1e2f4723a8e40239d4cc6b82fc8a94.png",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "57845dd3d92ab8f32c96d7fda4f7489a0d29d6b07f0ecd9555c2f52000e4fa0b",
-  "localized_body_sha256": "1695bc15fd1fcd88ed77ae34a95c032fa3c85a1684e4fa281c113b8d16b7117f",
+  "localized_body_sha256": "39a6078bf1b79fd069a816ff027b496f5fd632a51c01eee6d5991feffdd33443",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

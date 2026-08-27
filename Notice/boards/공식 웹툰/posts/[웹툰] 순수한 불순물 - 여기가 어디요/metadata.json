@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1575816,
   "folder": "[웹툰] 순수한 불순물 - 여기가 어디요",
-  "asset_folder": "[웹툰] 순수한 불순물 - 여기가 어디요",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 여기가 어디요/index.html",
   "title": "[웹툰] 순수한 불순물 - 여기가 어디요",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T15:06:01+09:00",
-  "updated_at": "2023-02-15T15:06:01+09:00",
+  "created_at": "2023-02-15T15:06:01",
+  "updated_at": "2023-02-15T15:06:01",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575816",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjgz/MDAxNjc2NDQxMTM3MjAw.r8_wG-ETVeRmIxmwXxBmD81sk_DL912FrwNGFJDLzzYg.waQ-yjDVMXp5NDpaAQA310Tkv1DzDn8YOGqed1NgxJ4g.JPEG/200420_%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_5%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjgz/MDAxNjc2NDQxMTM3MjAw.r8_wG-ETVeRmIxmwXxBmD81sk_DL912FrwNGFJDLzzYg.waQ-yjDVMXp5NDpaAQA310Tkv1DzDn8YOGqed1NgxJ4g.JPEG/200420_%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_5%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575816-1/53687d88b50a129ed3ee43f2d248b31ced7c00236f98494ed8a3457492bb48a6.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575816-1/53687d88b50a129ed3ee43f2d248b31ced7c00236f98494ed8a3457492bb48a6.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575816-1/53687d88b50a129ed3ee43f2d248b31ced7c00236f98494ed8a3457492bb48a6.jpg",
+      "bytes": 2092094,
+      "sha256": "53687d88b50a129ed3ee43f2d248b31ced7c00236f98494ed8a3457492bb48a6",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjgz/MDAxNjc2NDQxMTM3MjAw.r8_wG-ETVeRmIxmwXxBmD81sk_DL912FrwNGFJDLzzYg.waQ-yjDVMXp5NDpaAQA310Tkv1DzDn8YOGqed1NgxJ4g.JPEG/200420_%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_5%ED%99%94.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 여기가 어디요/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%97%AC%EA%B8%B0%EA%B0%80%20%EC%96%B4%EB%94%94%EC%9A%94/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%97%AC%EA%B8%B0%EA%B0%80%20%EC%96%B4%EB%94%94%EC%9A%94/1.jpg",
-      "bytes": 2092094
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "be051beff8b81b850fb23389075b0efdf44bbd63c73c1ca0687dd14402558856"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "ecc0f5c65141fcedc0fde43fe4f2c6f335e4299552d911fcc1e5fab8350da93e",
+  "localized_body_sha256": "8dbe1ae21d9de8211763ac8626e2f8b49b98599bc6f2aefdc409fb0f3a8d5862"
 }

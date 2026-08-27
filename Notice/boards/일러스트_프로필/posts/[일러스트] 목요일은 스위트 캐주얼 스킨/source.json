@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-01-02T11:34:13",
     "updated_at": "2024-01-02T11:34:13",
-    "read_count": 415,
+    "read_count": 421,
     "comment_count": 0,
     "buff_count": 2,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 목요일은 스위트 캐주얼 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/9PFLFBB.jpg",
-        "asset_path": "assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/dc/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+        "resolved_source_url": "https://i.imgur.com/9PFLFBB.jpg",
+        "asset_path": "assets/30-illustration-profile/3371644-1/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371644-1/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371644-1/dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e.jpg",
         "bytes": 344873,
         "sha256": "dcffafb3c3a3f97cb8218d25d58dca82026828777dcc809963b8bfc509c26b0e",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

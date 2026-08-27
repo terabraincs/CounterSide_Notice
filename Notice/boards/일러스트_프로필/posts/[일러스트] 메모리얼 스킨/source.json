@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-02-14T16:00:34",
     "updated_at": "2024-02-14T16:00:34",
-    "read_count": 1145,
+    "read_count": 1196,
     "comment_count": 3,
     "buff_count": 3,
     "nerf_count": 0,
@@ -17,28 +17,32 @@
     "local_url": "posts/[일러스트] 메모리얼 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/0OPRQaY.jpeg",
-        "asset_path": "assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/db/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+        "resolved_source_url": "https://i.imgur.com/0OPRQaY.jpeg",
+        "asset_path": "assets/30-illustration-profile/3588218-1/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588218-1/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588218-1/dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2.jpg",
         "bytes": 105956,
         "sha256": "dba834934e4aa32e5a59485f752acd7f947b9329e593ab6058ff7d88983903a2",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       },
       {
-        "number": 2,
         "source_url": "https://i.imgur.com/37URNxk.jpeg",
-        "asset_path": "assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/98/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+        "resolved_source_url": "https://i.imgur.com/37URNxk.jpeg",
+        "asset_path": "assets/30-illustration-profile/3588218-2/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588218-2/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3588218-2/98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9.jpg",
         "bytes": 115268,
         "sha256": "98b688f680a10dab2147d887f0d193920161da06669c69684a328c7bb74cf4c9",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 2,

@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 6794482,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] BLACHA - 여름 워크숍",
+    "folder": "[웹툰] BLACHA - 여름 워크숍",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] BLACHA - 여름 워크숍",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2025-10-15T10:00:30+09:00",
-    "updated_at": "2025-10-15T10:00:30+09:00",
-    "view_count": 1285,
+    "created_at": "2025-10-15T10:00:30",
+    "updated_at": "2025-10-15T10:00:30",
+    "read_count": 1317,
     "comment_count": 3,
-    "buff_count": 18,
+    "buff_count": 19,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01K7GRYFYZR70K5N4ZXP5JGPED\",\"components\":[{\"id\":\"SE-7db8cb88-35f6-43a5-93c1-5ee19da4210b\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":207876,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"네이버_라운지썸네일_공식웹툰_960x540.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-1068084a-2e1d-4efa-9837-d7729de1833d\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1663018,\"width\":840,\"widthPercentage\":0,\"height\":1316,\"originalWidth\":1200,\"originalHeight\":1880,\"fileName\":\"카운터_사이드_4컷_026화.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-c8d1836a-56ae-48e9-baf8-9f930df1b70e\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":385190,\"width\":840,\"widthPercentage\":0,\"height\":672,\"originalWidth\":1200,\"originalHeight\":960,\"fileName\":\"026_짜라시.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-15f06243-d9fc-4eff-9837-bd46e0ca5fe3\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-49ef4c0d-d21b-459b-8a53-7d9cea906771\",\"nodes\":[{\"id\":\"SE-7ebdfcb7-d536-4f9c-9db4-7cf03780b8ed\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":113,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6794482",
+    "local_url": "posts/[웹툰] BLACHA - 여름 워크숍/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "asset_path": "assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "bytes": 207876,
+        "sha256": "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png",
+        "asset_path": "assets/24-official-webtoon/6794482-2/3a52c5fa96d3aaee1562a1b2f2190778299639cb970f3ee80c0d20c572d95e85.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6794482-2/3a52c5fa96d3aaee1562a1b2f2190778299639cb970f3ee80c0d20c572d95e85.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6794482-2/3a52c5fa96d3aaee1562a1b2f2190778299639cb970f3ee80c0d20c572d95e85.png",
+        "bytes": 1663018,
+        "sha256": "3a52c5fa96d3aaee1562a1b2f2190778299639cb970f3ee80c0d20c572d95e85",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+        "asset_path": "assets/24-official-webtoon/6794482-3/2a62f7f548b34081c0e8a77bddb5794fb784d2b1e764af321a6f3452a654bb2b.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6794482-3/2a62f7f548b34081c0e8a77bddb5794fb784d2b1e764af321a6f3452a654bb2b.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6794482-3/2a62f7f548b34081c0e8a77bddb5794fb784d2b1e764af321a6f3452a654bb2b.png",
+        "bytes": 385190,
+        "sha256": "2a62f7f548b34081c0e8a77bddb5794fb784d2b1e764af321a6f3452a654bb2b",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6794482",
-    "title_folder": "[웹툰] BLACHA - 여름 워크숍"
+    "image_count": 3,
+    "source_body_sha256": "56d72f77ad8bb4c4b7161dbb8a9697cb3c30b0fe7f06587e5bd4b10b81975128",
+    "localized_body_sha256": "56d72f77ad8bb4c4b7161dbb8a9697cb3c30b0fe7f06587e5bd4b10b81975128",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7db8cb88-35f6-43a5-93c1-5ee19da4210b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-7db8cb88-35f6-43a5-93c1-5ee19da4210b\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfODYg/MDAxNzYwNDI1OTIyMzk3.NaPStfZjQAwMTk6dsO8xvjDc6dhUgKHOSD4nLY5Jq9Ag.Gb1nbKmamh_O0FJ3bDoBV-pz6VrM46UHrawn7nFzhscg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-7db8cb88-35f6-43a5-93c1-5ee19da4210b\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-1068084a-2e1d-4efa-9837-d7729de1833d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-1068084a-2e1d-4efa-9837-d7729de1833d\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"1880\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMjQg/MDAxNzYwNDI1OTQxMzEy.ArgHVvTlhOvYvQWahuZAnBhxDKYhZRvWebPNK_0MZlMg.cLp5LSO1355-w_GjT1ckSJ6jEZc3gY7rAy0srtpTzA0g.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_026%ED%99%94.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-1068084a-2e1d-4efa-9837-d7729de1833d\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c8d1836a-56ae-48e9-baf8-9f930df1b70e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-c8d1836a-56ae-48e9-baf8-9f930df1b70e\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"960\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMTRfMTc3/MDAxNzYwNDI1OTQxMjkz.BtKDX1Xc4bLBWCH7CszA8bBsUMIhWPEC4i-fJUf0dlsg.PdL_XPAq9zhTE2kiGYzTf723yUK1GGnPUy7lsxi-PIIg.PNG/026_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-c8d1836a-56ae-48e9-baf8-9f930df1b70e\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-15f06243-d9fc-4eff-9837-bd46e0ca5fe3\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-49ef4c0d-d21b-459b-8a53-7d9cea906771\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7ebdfcb7-d536-4f9c-9db4-7cf03780b8ed\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-15f06243-d9fc-4eff-9837-bd46e0ca5fe3\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

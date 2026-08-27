@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-01-02T11:00:16",
     "updated_at": "2024-01-02T11:00:16",
-    "read_count": 294,
+    "read_count": 299,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,28 +17,32 @@
     "local_url": "posts/[일러스트] 2023 산장 연회 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/jMLkQXA.jpg",
-        "asset_path": "assets/13-gm-note/93/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/93/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/93/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
+        "resolved_source_url": "https://i.imgur.com/jMLkQXA.jpg",
+        "asset_path": "assets/30-illustration-profile/3371515-1/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371515-1/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371515-1/93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf.jpg",
         "bytes": 287008,
         "sha256": "93287ac45ac93e52cd297452f70d3d879b2305b7426ab3ca369e25e7c1579abf",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       },
       {
-        "number": 2,
         "source_url": "https://i.imgur.com/7Ic9b9r.jpg",
-        "asset_path": "assets/13-gm-note/ac/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/ac/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/ac/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
+        "resolved_source_url": "https://i.imgur.com/7Ic9b9r.jpg",
+        "asset_path": "assets/30-illustration-profile/3371515-2/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371515-2/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371515-2/aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56.jpg",
         "bytes": 333577,
         "sha256": "aca2c020b2b605115c824222b98b80942f8e992f92d9c1c5c5862916f9598a56",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 2,

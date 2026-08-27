@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 2083112,
   "folder": "[웹툰] BLACHA - 트윈테일",
-  "asset_folder": "[웹툰] BLACHA - 트윈테일",
   "local_url": "boards/공식 웹툰/posts/[웹툰] BLACHA - 트윈테일/index.html",
   "title": "[웹툰] BLACHA - 트윈테일",
   "author": "GM 이수연",
-  "created_at": "2023-06-07T15:00:35+09:00",
-  "updated_at": "2023-06-09T10:06:37+09:00",
+  "created_at": "2023-06-07T15:00:35",
+  "updated_at": "2023-06-09T10:06:37",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2083112",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDhfMjg5/MDAxNjg2MTg3NTkwNzg2.t_yv94ARHd1MWUYapUM4aHQvwB7HCf3eBZjfZeGf8u0g.F8kec1ty39k89AvqfBeS5zCj-KST8TR8Y6lTV3DxskIg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_004%ED%99%94_%ED%9B%84%EB%B3%B4%EC%A0%95.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDhfMjg5/MDAxNjg2MTg3NTkwNzg2.t_yv94ARHd1MWUYapUM4aHQvwB7HCf3eBZjfZeGf8u0g.F8kec1ty39k89AvqfBeS5zCj-KST8TR8Y6lTV3DxskIg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_004%ED%99%94_%ED%9B%84%EB%B3%B4%EC%A0%95.png",
+      "asset_path": "assets/24-official-webtoon/2083112-1/f0ed4286e4dddc819ec08e782b3b7eda93fb1347fa3dbd5a9ed5a897b764c47e.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2083112-1/f0ed4286e4dddc819ec08e782b3b7eda93fb1347fa3dbd5a9ed5a897b764c47e.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2083112-1/f0ed4286e4dddc819ec08e782b3b7eda93fb1347fa3dbd5a9ed5a897b764c47e.png",
+      "bytes": 2061015,
+      "sha256": "f0ed4286e4dddc819ec08e782b3b7eda93fb1347fa3dbd5a9ed5a897b764c47e",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDhfMjg5/MDAxNjg2MTg3NTkwNzg2.t_yv94ARHd1MWUYapUM4aHQvwB7HCf3eBZjfZeGf8u0g.F8kec1ty39k89AvqfBeS5zCj-KST8TR8Y6lTV3DxskIg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_004%ED%99%94_%ED%9B%84%EB%B3%B4%EC%A0%95.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 트윈테일/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%ED%8A%B8%EC%9C%88%ED%85%8C%EC%9D%BC/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%ED%8A%B8%EC%9C%88%ED%85%8C%EC%9D%BC/1.png",
-      "bytes": 2061015
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDlfMTY4/MDAxNjg2MjcyNzkxMjEz.g_HABUQTPp9r9erjIKYmqwF8omjVbCJ06eCTk_waE2wg.Wsr0iPE_YZ8WRVoaHIiIVo6SMu_E0zi-cwohSUtYtw4g.PNG/004_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDlfMTY4/MDAxNjg2MjcyNzkxMjEz.g_HABUQTPp9r9erjIKYmqwF8omjVbCJ06eCTk_waE2wg.Wsr0iPE_YZ8WRVoaHIiIVo6SMu_E0zi-cwohSUtYtw4g.PNG/004_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+      "asset_path": "assets/24-official-webtoon/2083112-2/d5f2fc285cb8813cba0744c66086709dc6b7274def94d9702e3ca300e93d615b.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2083112-2/d5f2fc285cb8813cba0744c66086709dc6b7274def94d9702e3ca300e93d615b.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2083112-2/d5f2fc285cb8813cba0744c66086709dc6b7274def94d9702e3ca300e93d615b.png",
+      "bytes": 1052269,
+      "sha256": "d5f2fc285cb8813cba0744c66086709dc6b7274def94d9702e3ca300e93d615b",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MDlfMTY4/MDAxNjg2MjcyNzkxMjEz.g_HABUQTPp9r9erjIKYmqwF8omjVbCJ06eCTk_waE2wg.Wsr0iPE_YZ8WRVoaHIiIVo6SMu_E0zi-cwohSUtYtw4g.PNG/004_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] BLACHA - 트윈테일/2.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%ED%8A%B8%EC%9C%88%ED%85%8C%EC%9D%BC/2.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20BLACHA%20-%20%ED%8A%B8%EC%9C%88%ED%85%8C%EC%9D%BC/2.png",
-      "bytes": 1052269
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "82e16ff1f89eed41fe4b50072a7fdeb9b02da5f0a88e1bc7761fb4bdef82077d"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a6888ba352d760356988fffe161cb8d3699f5616a9264dc0ea0ab009236be326",
+  "localized_body_sha256": "ec73c070fb7d1c4093efa90c73e73d4e8da47e206de5a763af2d912b9976eb05"
 }

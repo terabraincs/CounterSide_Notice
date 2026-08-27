@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576001,
   "folder": "[웹툰] 순수한 불순물 - 파티에는 연주가 빠질 수 없지",
-  "asset_folder": "[웹툰] 순수한 불순물 - 파티에는 연주가 빠질 수 없지",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 파티에는 연주가 빠질 수 없지/index.html",
   "title": "[웹툰] 순수한 불순물 - 파티에는 연주가 빠질 수 없지",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T15:37:28+09:00",
-  "updated_at": "2023-02-15T15:37:28+09:00",
+  "created_at": "2023-02-15T15:37:28",
+  "updated_at": "2023-02-15T15:37:28",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576001",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODMg/MDAxNjc2NDQzMDMwNjIw.gFGn-AAmHNzQRk4x3wNLfyLf36-0VQZ081gPVMUxwTkg.6R8i1ckg3xgLzzme_hE2XG_mphXNbKXWhxDR6T7gGrAg.JPEG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_4%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODMg/MDAxNjc2NDQzMDMwNjIw.gFGn-AAmHNzQRk4x3wNLfyLf36-0VQZ081gPVMUxwTkg.6R8i1ckg3xgLzzme_hE2XG_mphXNbKXWhxDR6T7gGrAg.JPEG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_4%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1576001-1/86b0c685a2d080c0cc77946e4bf664a7ce08c2e670f346ab2c737ab9cf36a897.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576001-1/86b0c685a2d080c0cc77946e4bf664a7ce08c2e670f346ab2c737ab9cf36a897.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576001-1/86b0c685a2d080c0cc77946e4bf664a7ce08c2e670f346ab2c737ab9cf36a897.jpg",
+      "bytes": 682316,
+      "sha256": "86b0c685a2d080c0cc77946e4bf664a7ce08c2e670f346ab2c737ab9cf36a897",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODMg/MDAxNjc2NDQzMDMwNjIw.gFGn-AAmHNzQRk4x3wNLfyLf36-0VQZ081gPVMUxwTkg.6R8i1ckg3xgLzzme_hE2XG_mphXNbKXWhxDR6T7gGrAg.JPEG/%EC%B9%B4%EC%9A%B4%ED%84%B0%EC%82%AC%EC%9D%B4%EB%93%9C_%EC%9B%B9%ED%88%B0_4%ED%99%94.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 파티에는 연주가 빠질 수 없지/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%8C%8C%ED%8B%B0%EC%97%90%EB%8A%94%20%EC%97%B0%EC%A3%BC%EA%B0%80%20%EB%B9%A0%EC%A7%88%20%EC%88%98%20%EC%97%86%EC%A7%80/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%8C%8C%ED%8B%B0%EC%97%90%EB%8A%94%20%EC%97%B0%EC%A3%BC%EA%B0%80%20%EB%B9%A0%EC%A7%88%20%EC%88%98%20%EC%97%86%EC%A7%80/1.jpg",
-      "bytes": 682316
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "a2c177e3dd315afd49f05508a3b5bc5e5122dc08467779fcf045f6655ed0d57b"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "0ffdf829889e45bc7bfa8eab8bafac083fe08ef27df1a79c513adc9ce2f94ca1",
+  "localized_body_sha256": "5077dc1c92211cfe434b57a346ff9b23a77958099793aa4cad5aad4698c79212"
 }

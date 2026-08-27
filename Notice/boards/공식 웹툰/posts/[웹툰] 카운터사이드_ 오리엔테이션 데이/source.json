@@ -1,54 +1,141 @@
 {
   "metadata_post": {
     "feed_id": 1575733,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] 카운터사이드: 오리엔테이션 데이",
+    "folder": "[웹툰] 카운터사이드_ 오리엔테이션 데이",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] 카운터사이드: 오리엔테이션 데이",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2023-02-15T14:51:21+09:00",
-    "updated_at": "2023-02-15T14:58:21+09:00",
-    "view_count": 1637,
+    "created_at": "2023-02-15T14:51:21",
+    "updated_at": "2023-02-15T14:58:21",
+    "read_count": 1646,
     "comment_count": 1,
     "buff_count": 10,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-a76cd767-7347-487d-85bd-5a6398faddeb\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":476517,\"width\":689,\"widthPercentage\":0,\"height\":3000,\"originalWidth\":689,\"originalHeight\":3000,\"fileName\":\"001.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-187af75c-f927-45d5-bc1a-aaa76ed89f52\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":235651,\"width\":689,\"widthPercentage\":0,\"height\":928,\"originalWidth\":689,\"originalHeight\":928,\"fileName\":\"002.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-b261712f-4595-4b4c-9ada-57f9a76fb41c\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":711958,\"width\":689,\"widthPercentage\":0,\"height\":2376,\"originalWidth\":689,\"originalHeight\":2376,\"fileName\":\"003.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8929606e-3bf8-4220-a67c-68a1271ce056\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":271006,\"width\":682,\"widthPercentage\":0,\"height\":1611,\"originalWidth\":682,\"originalHeight\":1611,\"fileName\":\"004.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-ccd4cdd5-9d1f-4cbc-8de0-8b7d1916396b\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":461601,\"width\":689,\"widthPercentage\":0,\"height\":1787,\"originalWidth\":689,\"originalHeight\":1787,\"fileName\":\"005.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-5cce713b-6c6a-4065-9ce6-6aac5615f5ba\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1839815,\"width\":682,\"widthPercentage\":0,\"height\":9098,\"originalWidth\":682,\"originalHeight\":9098,\"fileName\":\"006.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-ac478be5-06f8-447d-882c-b136f9dcd82c\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":5262605,\"width\":690,\"widthPercentage\":0,\"height\":21216,\"originalWidth\":690,\"originalHeight\":21216,\"fileName\":\"007.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-6f67a512-cb20-4690-ade3-063f8c4a0cb6\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":5225328,\"width\":690,\"widthPercentage\":0,\"height\":22462,\"originalWidth\":690,\"originalHeight\":22462,\"fileName\":\"008.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-be96a936-9555-45e0-8a4f-c60c68ccc02b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-c867faa2-a16b-4e10-82fb-e8cef8156579\",\"nodes\":[{\"id\":\"SE-f68268e2-9bbe-4b36-949c-0986f79fc8e8\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575733",
+    "local_url": "posts/[웹툰] 카운터사이드_ 오리엔테이션 데이/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-1/a73bf5284493e02fe1f7bbe16de2a1623799411140d8b3644d2394cf1e27dd93.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-1/a73bf5284493e02fe1f7bbe16de2a1623799411140d8b3644d2394cf1e27dd93.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-1/a73bf5284493e02fe1f7bbe16de2a1623799411140d8b3644d2394cf1e27dd93.jpg",
+        "bytes": 476484,
+        "sha256": "a73bf5284493e02fe1f7bbe16de2a1623799411140d8b3644d2394cf1e27dd93",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-2/fbaa2f579b91f4d1a33915fe520ba541e7bc1f60b20bae151e38b04cc07435f8.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-2/fbaa2f579b91f4d1a33915fe520ba541e7bc1f60b20bae151e38b04cc07435f8.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-2/fbaa2f579b91f4d1a33915fe520ba541e7bc1f60b20bae151e38b04cc07435f8.jpg",
+        "bytes": 235618,
+        "sha256": "fbaa2f579b91f4d1a33915fe520ba541e7bc1f60b20bae151e38b04cc07435f8",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-3/439869f01ae02b299ac99e0bcef8bf0f38361bd2c5187e22501315a09f901fc0.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-3/439869f01ae02b299ac99e0bcef8bf0f38361bd2c5187e22501315a09f901fc0.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-3/439869f01ae02b299ac99e0bcef8bf0f38361bd2c5187e22501315a09f901fc0.jpg",
+        "bytes": 711925,
+        "sha256": "439869f01ae02b299ac99e0bcef8bf0f38361bd2c5187e22501315a09f901fc0",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-4/052b517b93e70e7c3bf3ca75463f9b7631f3402fda7037c64a2da1d4221ae0b6.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-4/052b517b93e70e7c3bf3ca75463f9b7631f3402fda7037c64a2da1d4221ae0b6.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-4/052b517b93e70e7c3bf3ca75463f9b7631f3402fda7037c64a2da1d4221ae0b6.jpg",
+        "bytes": 270973,
+        "sha256": "052b517b93e70e7c3bf3ca75463f9b7631f3402fda7037c64a2da1d4221ae0b6",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 4,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-5/68fb497a308b382180d6d961b35e871cdf8f07764174af5f9cb8622bcd37cc57.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-5/68fb497a308b382180d6d961b35e871cdf8f07764174af5f9cb8622bcd37cc57.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-5/68fb497a308b382180d6d961b35e871cdf8f07764174af5f9cb8622bcd37cc57.jpg",
+        "bytes": 461568,
+        "sha256": "68fb497a308b382180d6d961b35e871cdf8f07764174af5f9cb8622bcd37cc57",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 5,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-6/0b128fc8e005ef7a41768a9604ad87d6e80d4a8e8a19baa458f3176b5a60ae46.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-6/0b128fc8e005ef7a41768a9604ad87d6e80d4a8e8a19baa458f3176b5a60ae46.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-6/0b128fc8e005ef7a41768a9604ad87d6e80d4a8e8a19baa458f3176b5a60ae46.jpg",
+        "bytes": 1839782,
+        "sha256": "0b128fc8e005ef7a41768a9604ad87d6e80d4a8e8a19baa458f3176b5a60ae46",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 6,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-7/303672430f5f8aa6225e9d8a03ef903fa2f4e396ce1e886dfb56f145387f797b.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-7/303672430f5f8aa6225e9d8a03ef903fa2f4e396ce1e886dfb56f145387f797b.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-7/303672430f5f8aa6225e9d8a03ef903fa2f4e396ce1e886dfb56f145387f797b.jpg",
+        "bytes": 5262572,
+        "sha256": "303672430f5f8aa6225e9d8a03ef903fa2f4e396ce1e886dfb56f145387f797b",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 7,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg",
+        "asset_path": "assets/24-official-webtoon/1575733-8/fa25300a63315021c883acc957c75318d034d44a73e4ae2defaf300c02d2b9f9.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-8/fa25300a63315021c883acc957c75318d034d44a73e4ae2defaf300c02d2b9f9.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575733-8/fa25300a63315021c883acc957c75318d034d44a73e4ae2defaf300c02d2b9f9.jpg",
+        "bytes": 5225295,
+        "sha256": "fa25300a63315021c883acc957c75318d034d44a73e4ae2defaf300c02d2b9f9",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 8,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575733",
-    "title_folder": "[웹툰] 카운터사이드_ 오리엔테이션 데이"
+    "image_count": 8,
+    "source_body_sha256": "7d21584e2487212b1fc24d00f5e9a597e3fb8d7df4227aeed2bbe07e7aede501",
+    "localized_body_sha256": "7d21584e2487212b1fc24d00f5e9a597e3fb8d7df4227aeed2bbe07e7aede501",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a76cd767-7347-487d-85bd-5a6398faddeb\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:689px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a76cd767-7347-487d-85bd-5a6398faddeb\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg?type=w1678\", \"originalWidth\" : \"689\", \"originalHeight\" : \"3000\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc3/MDAxNjc2NDM4MzQ5NjQ2.VEGlyuSc-QNLhMnzs0YsLCmGc9J6AhThf08Bvj7Lui8g.h1_3P5xW2xzlthmptFtejPS4P6UJ4PG_ShkdAmZrb5Ug.JPEG/001.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-187af75c-f927-45d5-bc1a-aaa76ed89f52\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:689px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-187af75c-f927-45d5-bc1a-aaa76ed89f52\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg?type=w1678\", \"originalWidth\" : \"689\", \"originalHeight\" : \"928\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDM4MzUyOTky.Tu0ss2hTTRCC7DMCOcQ2vRNeoqPJLm7V10zWBLzeFLUg.I13mxZTnwHJUJTcmXJHjLkmf2673kJyZSTf04XeJWNkg.JPEG/002.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-b261712f-4595-4b4c-9ada-57f9a76fb41c\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:689px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-b261712f-4595-4b4c-9ada-57f9a76fb41c\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg?type=w1678\", \"originalWidth\" : \"689\", \"originalHeight\" : \"2376\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc2/MDAxNjc2NDM4MzU4ODUw.m68yx27bPW9Y8McEu0yd1n0BZXvILmMaljQ-gDj7cnMg.lgtVrEnjKMe8qqhImn4ziTwOgblc1Ge3YSe7AfzmeKEg.JPEG/003.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-8929606e-3bf8-4220-a67c-68a1271ce056\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:682px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-8929606e-3bf8-4220-a67c-68a1271ce056\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg?type=w1678\", \"originalWidth\" : \"682\", \"originalHeight\" : \"1611\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjI0/MDAxNjc2NDM4MzYyMTU0.y-e1rMH_nkTwOHU9bmDNTYUR-ZWRsRmg51DJIzz3vT0g.eqTdVU7o5FDphoHxD0xba1h_vGZUhKxrfwPWf2zLDIIg.JPEG/004.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-ccd4cdd5-9d1f-4cbc-8de0-8b7d1916396b\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:689px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-ccd4cdd5-9d1f-4cbc-8de0-8b7d1916396b\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg?type=w1678\", \"originalWidth\" : \"689\", \"originalHeight\" : \"1787\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTI1/MDAxNjc2NDM4MzY2MTQ1.6yf2991TManyyEdLZfIt1KI5EVtJ9sLJj44CFoTzYrMg.Jgblx9EAGVqqGhdHlVhG205EVsEOnRfdO1vWlBSzA1Yg.JPEG/005.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5cce713b-6c6a-4065-9ce6-6aac5615f5ba\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:682px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-5cce713b-6c6a-4065-9ce6-6aac5615f5ba\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg?type=w1678\", \"originalWidth\" : \"682\", \"originalHeight\" : \"9098\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEw/MDAxNjc2NDM4NjQ4NjM5.ZcuIE-523TX8dIvydn633b0ivrTw9A87uEbc4t8-VFYg.2lzHqudyl4Yqqu2BJkZ5xAYkfDYtyjQbOzWFj4jem-cg.JPEG/006.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-ac478be5-06f8-447d-882c-b136f9dcd82c\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:690px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-ac478be5-06f8-447d-882c-b136f9dcd82c\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg?type=w1678\", \"originalWidth\" : \"690\", \"originalHeight\" : \"21216\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfNjYg/MDAxNjc2NDM4NjUxNTAw.WQHb1AXX6FPXZJO_z8OQe2iP1szeLvPbYX6iGJBfzV0g.Q8LU2UyZj5oz05-XqjCeB3w5eyk0wv9RnSEzP3OKsLMg.JPEG/007.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-6f67a512-cb20-4690-ade3-063f8c4a0cb6\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:690px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-6f67a512-cb20-4690-ade3-063f8c4a0cb6\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg?type=w1678\", \"originalWidth\" : \"690\", \"originalHeight\" : \"22462\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjM5/MDAxNjc2NDM4NjUzOTAw._eJIouEwwzxb7UsUcm0XTzXfk8JC-g1KJUw9oMc4Gekg.lL62s4d3NVZAk38yz8j08wg_oKvafup7unEAwAJkVZIg.JPEG/008.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-be96a936-9555-45e0-8a4f-c60c68ccc02b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c867faa2-a16b-4e10-82fb-e8cef8156579\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f68268e2-9bbe-4b36-949c-0986f79fc8e8\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 8,
+    "failures": []
   }
 }

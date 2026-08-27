@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-01-03T15:00:35",
   "updated_at": "2024-01-03T15:00:35",
-  "read_count": 307,
+  "read_count": 311,
   "comment_count": 0,
   "buff_count": 6,
   "nerf_count": 0,
@@ -22,8 +22,11 @@
       "bytes": 147460,
       "sha256": "0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af",
       "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "asset_path": "assets/00-shared/0b/0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/0b/0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af.jpg"
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/0b/0bca698ccd3e4e2588b6b50b89d93f61fbe102f6a3ad84bd85f0752b45b7d8af.jpg",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
@@ -31,5 +34,6 @@
   "localized_body_sha256": "1ee9fd1498469bbd158b2d2622da1e5a1208798efe5911f0a6ad76f3c5481479",
   "group_name": "공지사항",
   "board_folder": "공지사항",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

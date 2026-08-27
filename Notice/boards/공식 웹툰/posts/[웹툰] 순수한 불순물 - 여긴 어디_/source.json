@@ -1,36 +1,57 @@
 {
   "metadata_post": {
     "feed_id": 3735543,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] 순수한 불순물 - 여긴 어디?",
+    "folder": "[웹툰] 순수한 불순물 - 여긴 어디_",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] 순수한 불순물 - 여긴 어디?",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-03-13T12:00:37+09:00",
-    "updated_at": "2024-03-13T12:00:37+09:00",
-    "view_count": 2087,
+    "created_at": "2024-03-13T12:00:37",
+    "updated_at": "2024-03-13T12:00:37",
+    "read_count": 2098,
     "comment_count": 6,
     "buff_count": 26,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/ovEwnkO.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HRS0NMKV6G53ER0KR41ZY7AY\",\"components\":[{\"id\":\"SE-10ef25dd-cb59-4f98-9f9a-4f8cb753100b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-11f1baac-3fcf-404c-bae2-caf4e69232ca\",\"nodes\":[{\"id\":\"SE-f0fc215d-9ba3-4134-83dc-879fbb591c04\",\"src\":\"https://i.imgur.com/ovEwnkO.jpg\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/ovEwnkO.jpg\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":472,\"fileName\":\"ovEwnkO.jpg\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-ca0c46cb-0105-4b09-80c5-2d9d3f98a31a\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-9a845fca-cdea-4e96-94ec-688b175913fb\",\"nodes\":[{\"id\":\"SE-776a42f3-c189-49f3-8be2-3295f5556a63\",\"src\":\"https://i.imgur.com/wqdA2xV.jpeg\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/wqdA2xV.jpeg\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":1246,\"fileName\":\"wqdA2xV.jpeg\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-c42c66a7-bc3a-4a98-bfc5-d9a4501cf727\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs16\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":6019,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3735543",
+    "local_url": "posts/[웹툰] 순수한 불순물 - 여긴 어디_/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/ovEwnkO.jpg"
+        "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "bytes": 206990,
+        "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/wqdA2xV.jpeg"
+        "source_url": "https://i.imgur.com/wqdA2xV.jpeg",
+        "resolved_source_url": "https://i.imgur.com/wqdA2xV.jpeg",
+        "asset_path": "assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3735543-2/9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee.jpg",
+        "bytes": 230311,
+        "sha256": "9e008113326649c926b48f95edcb359640dc05e80364b9c11336424e4912fcee",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3735543",
-    "title_folder": "[웹툰] 순수한 불순물 - 여긴 어디_"
+    "image_count": 2,
+    "source_body_sha256": "ea0faacc50945b483016c554fd47fe0e20bc95fd7dde8eb6e0adeaca63623865",
+    "localized_body_sha256": "ea0faacc50945b483016c554fd47fe0e20bc95fd7dde8eb6e0adeaca63623865",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-10ef25dd-cb59-4f98-9f9a-4f8cb753100b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-11f1baac-3fcf-404c-bae2-caf4e69232ca\"><span class=\"se-ff- se-fs-fs16 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-f0fc215d-9ba3-4134-83dc-879fbb591c04\", \"src\" : \"https://i.imgur.com/ovEwnkO.jpg\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/ovEwnkO.jpg\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-  se-style-unset \" id=\"SE-ca0c46cb-0105-4b09-80c5-2d9d3f98a31a\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9a845fca-cdea-4e96-94ec-688b175913fb\"><span class=\"se-ff- se-fs-fs16 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-776a42f3-c189-49f3-8be2-3295f5556a63\", \"src\" : \"https://i.imgur.com/wqdA2xV.jpeg\", \"originalWidth\" : \"840\", \"originalHeight\" : \"1246\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/wqdA2xV.jpeg\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs16 se-ff-  se-style-unset \" id=\"SE-c42c66a7-bc3a-4a98-bfc5-d9a4501cf727\"> </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 2,
+    "failures": []
   }
 }

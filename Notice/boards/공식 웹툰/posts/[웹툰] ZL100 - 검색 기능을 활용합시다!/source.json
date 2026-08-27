@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 6325819,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 검색 기능을 활용합시다!",
+    "folder": "[웹툰] ZL100 - 검색 기능을 활용합시다!",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 검색 기능을 활용합시다!",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2025-07-09T10:00:31+09:00",
-    "updated_at": "2025-07-09T10:00:31+09:00",
-    "view_count": 1170,
+    "created_at": "2025-07-09T10:00:31",
+    "updated_at": "2025-07-09T10:00:31",
+    "read_count": 1184,
     "comment_count": 2,
-    "buff_count": 19,
+    "buff_count": 20,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JZMKF4MH9DDK0523FMHG2JRG\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":48,\"sk\":0}}]},\"components\":[{\"id\":\"SE-e99010aa-bcd7-48ec-a56f-713c8fa815d4\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":207876,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"네이버_라운지썸네일_공식웹툰_960x540.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f4936d73-ef2a-43c9-b5d1-a40c0968f26e\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1528346,\"width\":840,\"widthPercentage\":0,\"height\":1772,\"originalWidth\":960,\"originalHeight\":2026,\"fileName\":\"ZL100_cswebtoon44.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-27278c1b-ff0d-4e09-ba2c-4329db16566d\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":477570,\"width\":840,\"widthPercentage\":0,\"height\":918,\"originalWidth\":960,\"originalHeight\":1050,\"fileName\":\"ZL100_cswebtoon44-2.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-3aaf2161-9918-477b-b66a-f19309d6e56a\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-52609be5-b780-4f7b-8aa9-a3dc81ea54ff\",\"nodes\":[{\"id\":\"SE-962efb42-964b-4d45-8267-b9b526fbd44f\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6325819",
+    "local_url": "posts/[웹툰] ZL100 - 검색 기능을 활용합시다!/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "asset_path": "assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "bytes": 207876,
+        "sha256": "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg",
+        "asset_path": "assets/24-official-webtoon/6325819-2/cd2cdcbe1b4b7923a7eb88bee0a00018c6aed3e63abaa353627ced65c1c4bbbc.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6325819-2/cd2cdcbe1b4b7923a7eb88bee0a00018c6aed3e63abaa353627ced65c1c4bbbc.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6325819-2/cd2cdcbe1b4b7923a7eb88bee0a00018c6aed3e63abaa353627ced65c1c4bbbc.jpg",
+        "bytes": 1528346,
+        "sha256": "cd2cdcbe1b4b7923a7eb88bee0a00018c6aed3e63abaa353627ced65c1c4bbbc",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg",
+        "asset_path": "assets/24-official-webtoon/6325819-3/860e2cccc806f7668723d689bb1a7f352749a8b79f2a446e17c839541814e1a9.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6325819-3/860e2cccc806f7668723d689bb1a7f352749a8b79f2a446e17c839541814e1a9.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6325819-3/860e2cccc806f7668723d689bb1a7f352749a8b79f2a446e17c839541814e1a9.jpg",
+        "bytes": 477570,
+        "sha256": "860e2cccc806f7668723d689bb1a7f352749a8b79f2a446e17c839541814e1a9",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6325819",
-    "title_folder": "[웹툰] ZL100 - 검색 기능을 활용합시다!"
+    "image_count": 3,
+    "source_body_sha256": "21ffe0e2439f604ad856257755cb0d638d617a36996fade580714f77067acda2",
+    "localized_body_sha256": "21ffe0e2439f604ad856257755cb0d638d617a36996fade580714f77067acda2",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-e99010aa-bcd7-48ec-a56f-713c8fa815d4\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-e99010aa-bcd7-48ec-a56f-713c8fa815d4\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMiAg/MDAxNzUxOTY0NDQ1NDA0.hZWtkoikS1dLqpS85aTfB_bdWqUY7tD5l4DUNxCFpeEg.FEVWIeZ15AmLPj49A6jGy-u2c8thlAvU6GeuOoDxpxYg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-e99010aa-bcd7-48ec-a56f-713c8fa815d4\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-f4936d73-ef2a-43c9-b5d1-a40c0968f26e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-f4936d73-ef2a-43c9-b5d1-a40c0968f26e\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"2026\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMjQ1/MDAxNzUxOTY0NDI5Mjg3._fNHs0fRV08jlDyCrapJga3BTEE1HePPaO_BkGtO4wsg.cXRpOhRVCcZIWbTJZ0jITfhC7CJaSJncJHsDkIDUuxAg.JPEG/ZL100_cswebtoon44.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-f4936d73-ef2a-43c9-b5d1-a40c0968f26e\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-27278c1b-ff0d-4e09-ba2c-4329db16566d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-27278c1b-ff0d-4e09-ba2c-4329db16566d\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"1050\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA3MDhfMTc1/MDAxNzUxOTY0NDI5Mjc3.1zfKNkAhpvrcePdttLkXOGim7rPo37kuymZ5zRBqgM4g.vKY6MmNgJaqK6QEGWuAPM0J4NtMU3tTiAJ36DqLFlmsg.JPEG/ZL100_cswebtoon44-2.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-27278c1b-ff0d-4e09-ba2c-4329db16566d\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3aaf2161-9918-477b-b66a-f19309d6e56a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-52609be5-b780-4f7b-8aa9-a3dc81ea54ff\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-962efb42-964b-4d45-8267-b9b526fbd44f\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-3aaf2161-9918-477b-b66a-f19309d6e56a\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

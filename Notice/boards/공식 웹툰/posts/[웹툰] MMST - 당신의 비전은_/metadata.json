@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1989143,
   "folder": "[웹툰] MMST - 당신의 비전은_",
-  "asset_folder": "[웹툰] MMST - 당신의 비전은_",
   "local_url": "boards/공식 웹툰/posts/[웹툰] MMST - 당신의 비전은_/index.html",
   "title": "[웹툰] MMST - 당신의 비전은?",
   "author": "GM 이수연",
-  "created_at": "2023-05-17T15:00:33+09:00",
-  "updated_at": "2023-05-17T15:00:33+09:00",
+  "created_at": "2023-05-17T15:00:33",
+  "updated_at": "2023-05-17T15:00:33",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1989143",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTdfMjQ1/MDAxNjg0MjkyNDI5Mzc3.yvQqO6-IICyR3q9LJR50E00I6g3C0VTy7IbJRAu6bJAg.vpL_h_tQUAzm6dkGo3ZpGkQEhaKqg6gV1O8uSkOMKmgg.PNG/4%ED%9A%8C_%EB%8B%B9%EC%8B%A0%EC%9D%98_%EB%B9%84%EC%A0%84%EC%9D%80_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTdfMjQ1/MDAxNjg0MjkyNDI5Mzc3.yvQqO6-IICyR3q9LJR50E00I6g3C0VTy7IbJRAu6bJAg.vpL_h_tQUAzm6dkGo3ZpGkQEhaKqg6gV1O8uSkOMKmgg.PNG/4%ED%9A%8C_%EB%8B%B9%EC%8B%A0%EC%9D%98_%EB%B9%84%EC%A0%84%EC%9D%80_%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "asset_path": "assets/24-official-webtoon/1989143-1/bd4f2e3fbf70ce77c695c8def2961c58431341bfe25a1e303880578c2c9e7764.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1989143-1/bd4f2e3fbf70ce77c695c8def2961c58431341bfe25a1e303880578c2c9e7764.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1989143-1/bd4f2e3fbf70ce77c695c8def2961c58431341bfe25a1e303880578c2c9e7764.png",
+      "bytes": 2535651,
+      "sha256": "bd4f2e3fbf70ce77c695c8def2961c58431341bfe25a1e303880578c2c9e7764",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTdfMjQ1/MDAxNjg0MjkyNDI5Mzc3.yvQqO6-IICyR3q9LJR50E00I6g3C0VTy7IbJRAu6bJAg.vpL_h_tQUAzm6dkGo3ZpGkQEhaKqg6gV1O8uSkOMKmgg.PNG/4%ED%9A%8C_%EB%8B%B9%EC%8B%A0%EC%9D%98_%EB%B9%84%EC%A0%84%EC%9D%80_%EC%99%84%EC%84%B1%EB%B3%B8.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] MMST - 당신의 비전은_/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20MMST%20-%20%EB%8B%B9%EC%8B%A0%EC%9D%98%20%EB%B9%84%EC%A0%84%EC%9D%80_/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20MMST%20-%20%EB%8B%B9%EC%8B%A0%EC%9D%98%20%EB%B9%84%EC%A0%84%EC%9D%80_/1.png",
-      "bytes": 2535651
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "b54a7d7fedc958575f6c4bba4ef8eacc3e794293db9c44ae6115b094473738ec"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "3c116dcef5e6dd1dcfdaa041c27fb0b47e594c653ef3d0224db7598f2b39409a",
+  "localized_body_sha256": "d1454e322a9ec845930c8cecc79158c203ee23d8185c0bdd63d34bbe9b316eaf"
 }

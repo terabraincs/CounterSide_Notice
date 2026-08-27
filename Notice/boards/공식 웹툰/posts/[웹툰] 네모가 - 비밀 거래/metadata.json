@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577643,
   "folder": "[웹툰] 네모가 - 비밀 거래",
-  "asset_folder": "[웹툰] 네모가 - 비밀 거래",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 비밀 거래/index.html",
   "title": "[웹툰] 네모가 - 비밀 거래",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:14:54+09:00",
-  "updated_at": "2023-02-15T20:14:54+09:00",
+  "created_at": "2023-02-15T20:14:54",
+  "updated_at": "2023-02-15T20:14:54",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577643",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDcg/MDAxNjc2NDU5NjcyNjY0.UVw3GyMr2QisFDCXqBNb9XhkFDCfoiK1KWzdjDGsDnMg.bVajnp2tchBdeajcx8FxTkYpvv_0qdyYKqgM6BEZq-4g.PNG/12%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDcg/MDAxNjc2NDU5NjcyNjY0.UVw3GyMr2QisFDCXqBNb9XhkFDCfoiK1KWzdjDGsDnMg.bVajnp2tchBdeajcx8FxTkYpvv_0qdyYKqgM6BEZq-4g.PNG/12%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1577643-1/44fe952828b5164ad479a2809b4072c96d5585d73ee75c5c7ced968ecb13c2b8.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577643-1/44fe952828b5164ad479a2809b4072c96d5585d73ee75c5c7ced968ecb13c2b8.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577643-1/44fe952828b5164ad479a2809b4072c96d5585d73ee75c5c7ced968ecb13c2b8.png",
+      "bytes": 972112,
+      "sha256": "44fe952828b5164ad479a2809b4072c96d5585d73ee75c5c7ced968ecb13c2b8",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNDcg/MDAxNjc2NDU5NjcyNjY0.UVw3GyMr2QisFDCXqBNb9XhkFDCfoiK1KWzdjDGsDnMg.bVajnp2tchBdeajcx8FxTkYpvv_0qdyYKqgM6BEZq-4g.PNG/12%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 비밀 거래/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/1.png",
-      "bytes": 972112
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzUg/MDAxNjc2NDU5Njc1MDA1.yVLlqHJ4LufwJ9qKcV2WvJATvTdDztd21l2IDLcjiswg.oRskiEk3BRKPqgxbPTAgFEpo2HOp7pX9yWHiM1kIkBIg.PNG/12%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzUg/MDAxNjc2NDU5Njc1MDA1.yVLlqHJ4LufwJ9qKcV2WvJATvTdDztd21l2IDLcjiswg.oRskiEk3BRKPqgxbPTAgFEpo2HOp7pX9yWHiM1kIkBIg.PNG/12%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png",
+      "asset_path": "assets/24-official-webtoon/1577643-2/1744cda796fadb1fd53c6deec06a81d9d91507702e6c744da46a4c74f18f1f5b.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577643-2/1744cda796fadb1fd53c6deec06a81d9d91507702e6c744da46a4c74f18f1f5b.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577643-2/1744cda796fadb1fd53c6deec06a81d9d91507702e6c744da46a4c74f18f1f5b.png",
+      "bytes": 209057,
+      "sha256": "1744cda796fadb1fd53c6deec06a81d9d91507702e6c744da46a4c74f18f1f5b",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMzUg/MDAxNjc2NDU5Njc1MDA1.yVLlqHJ4LufwJ9qKcV2WvJATvTdDztd21l2IDLcjiswg.oRskiEk3BRKPqgxbPTAgFEpo2HOp7pX9yWHiM1kIkBIg.PNG/12%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 비밀 거래/2.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/2.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%B9%84%EB%B0%80%20%EA%B1%B0%EB%9E%98/2.png",
-      "bytes": 209057
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "dc23d18743911e4e507bc8868806d666eef7fc332c9fbc0eba0605fb29d6cba9"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "fa8628ae3f23dcf664093b3fe84df4c0115cbb809b8f47f3e2ef1213f724cc8b",
+  "localized_body_sha256": "9896e57f94d533b5f0e56a02e3a8cabe3a7a3b2823542755accf720d76178df0"
 }

@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2025-06-11T17:59:35",
   "updated_at": "2025-06-11T17:59:35",
-  "read_count": 189,
+  "read_count": 194,
   "comment_count": 0,
   "buff_count": 1,
   "nerf_count": 0,
@@ -22,8 +22,11 @@
       "bytes": 494339,
       "sha256": "c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082",
       "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "asset_path": "assets/00-shared/c7/c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/c7/c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082.png"
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/c7/c765d7065197ef3134b8107bdd575b1ad76f7007a622ebb0e51905fb93526082.png",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
@@ -31,5 +34,6 @@
   "localized_body_sha256": "c45ed834fc4eb021bb4270ed3938113bc014fc8c79dcb21c7e4b31b5a94c75bd",
   "group_name": "공지사항",
   "board_folder": "업데이트&점검",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

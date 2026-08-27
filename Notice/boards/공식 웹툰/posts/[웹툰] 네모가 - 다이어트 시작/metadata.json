@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576601,
   "folder": "[웹툰] 네모가 - 다이어트 시작",
-  "asset_folder": "[웹툰] 네모가 - 다이어트 시작",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 다이어트 시작/index.html",
   "title": "[웹툰] 네모가 - 다이어트 시작",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:35:52+09:00",
-  "updated_at": "2023-02-15T17:35:52+09:00",
+  "created_at": "2023-02-15T17:35:52",
+  "updated_at": "2023-02-15T17:35:52",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576601",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNTMg/MDAxNjc2NDUwMTI5MjIz.IZw9sTLCX4Rng6gbyxktG4DvK0QH1Gk_ROaDz0vUJwUg.TTjCZGvDnkWtvQLlfnUf_TO0ubME9jtFYI9GnldsC50g.PNG/3%ED%99%942%EC%B0%A8%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNTMg/MDAxNjc2NDUwMTI5MjIz.IZw9sTLCX4Rng6gbyxktG4DvK0QH1Gk_ROaDz0vUJwUg.TTjCZGvDnkWtvQLlfnUf_TO0ubME9jtFYI9GnldsC50g.PNG/3%ED%99%942%EC%B0%A8%EC%99%84%EC%84%B1%EB%B3%B8.png",
+      "asset_path": "assets/24-official-webtoon/1576601-1/7547f2a6c371c5ecacaf6c4f2861be8c9bae9fda8b05d593a0550638272f5551.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576601-1/7547f2a6c371c5ecacaf6c4f2861be8c9bae9fda8b05d593a0550638272f5551.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576601-1/7547f2a6c371c5ecacaf6c4f2861be8c9bae9fda8b05d593a0550638272f5551.png",
+      "bytes": 1083937,
+      "sha256": "7547f2a6c371c5ecacaf6c4f2861be8c9bae9fda8b05d593a0550638272f5551",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNTMg/MDAxNjc2NDUwMTI5MjIz.IZw9sTLCX4Rng6gbyxktG4DvK0QH1Gk_ROaDz0vUJwUg.TTjCZGvDnkWtvQLlfnUf_TO0ubME9jtFYI9GnldsC50g.PNG/3%ED%99%942%EC%B0%A8%EC%99%84%EC%84%B1%EB%B3%B8.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 다이어트 시작/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%20%EC%8B%9C%EC%9E%91/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%20%EC%8B%9C%EC%9E%91/1.png",
-      "bytes": 1083937
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjc4/MDAxNjc2NDUwMTMxMjgy.kk02sDjm3wVgwt86JzGnPV4xiKS6V7X5DYsOybE2lVUg._edWmkUNNIhLNbhvDSpU8wlcPNnH7jt2v7N7tXa1ga0g.PNG/%EC%9B%B9%ED%88%B0%EB%84%A4%EB%AA%A8%EA%B0%80%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EC%8B%9C%EC%9E%91%EC%B6%94%EA%B0%80.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjc4/MDAxNjc2NDUwMTMxMjgy.kk02sDjm3wVgwt86JzGnPV4xiKS6V7X5DYsOybE2lVUg._edWmkUNNIhLNbhvDSpU8wlcPNnH7jt2v7N7tXa1ga0g.PNG/%EC%9B%B9%ED%88%B0%EB%84%A4%EB%AA%A8%EA%B0%80%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EC%8B%9C%EC%9E%91%EC%B6%94%EA%B0%80.png",
+      "asset_path": "assets/24-official-webtoon/1576601-2/c53e41bacb0995724fcdd0b267f42e630981361239eb4d25a83ec0f9a1f1feab.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576601-2/c53e41bacb0995724fcdd0b267f42e630981361239eb4d25a83ec0f9a1f1feab.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576601-2/c53e41bacb0995724fcdd0b267f42e630981361239eb4d25a83ec0f9a1f1feab.png",
+      "bytes": 216954,
+      "sha256": "c53e41bacb0995724fcdd0b267f42e630981361239eb4d25a83ec0f9a1f1feab",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjc4/MDAxNjc2NDUwMTMxMjgy.kk02sDjm3wVgwt86JzGnPV4xiKS6V7X5DYsOybE2lVUg._edWmkUNNIhLNbhvDSpU8wlcPNnH7jt2v7N7tXa1ga0g.PNG/%EC%9B%B9%ED%88%B0%EB%84%A4%EB%AA%A8%EA%B0%80%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EC%8B%9C%EC%9E%91%EC%B6%94%EA%B0%80.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 다이어트 시작/2.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%20%EC%8B%9C%EC%9E%91/2.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%20%EC%8B%9C%EC%9E%91/2.png",
-      "bytes": 216954
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "369deb3ea59c6ca581afb3f7504f504ea5fcd563b08a0899ada8b997ad8a7e8d"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a79823e2930d46385d40d314e843c72a7ba055a84605b9aa7dbe72342ba4c205",
+  "localized_body_sha256": "87275bef63b84d9a949cf8bcf539b207ac370bfd8afb6bdf74e214a83e900f40"
 }

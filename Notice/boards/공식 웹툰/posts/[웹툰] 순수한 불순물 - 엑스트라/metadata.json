@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1575738,
   "folder": "[웹툰] 순수한 불순물 - 엑스트라",
-  "asset_folder": "[웹툰] 순수한 불순물 - 엑스트라",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 엑스트라/index.html",
   "title": "[웹툰] 순수한 불순물 - 엑스트라",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T14:52:11+09:00",
-  "updated_at": "2023-02-15T14:52:11+09:00",
+  "created_at": "2023-02-15T14:52:11",
+  "updated_at": "2023-02-15T14:52:11",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575738",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODEg/MDAxNjc2NDQwMzA3ODM3.CkFrnByJ5SCrZ-Tlth1escjKBHYRRygcOE_YfjsI9FUg.tWcz8oxLWGN0huvPWY7U3o4OnD-199u1uq3UE3gkR_Yg.JPEG/200320_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_1%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODEg/MDAxNjc2NDQwMzA3ODM3.CkFrnByJ5SCrZ-Tlth1escjKBHYRRygcOE_YfjsI9FUg.tWcz8oxLWGN0huvPWY7U3o4OnD-199u1uq3UE3gkR_Yg.JPEG/200320_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_1%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575738-1/7ded8d1cc93b133fb8dec6047316ff3c5e3a986f598b32218c5766d2568d9cbd.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575738-1/7ded8d1cc93b133fb8dec6047316ff3c5e3a986f598b32218c5766d2568d9cbd.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575738-1/7ded8d1cc93b133fb8dec6047316ff3c5e3a986f598b32218c5766d2568d9cbd.jpg",
+      "bytes": 2269891,
+      "sha256": "7ded8d1cc93b133fb8dec6047316ff3c5e3a986f598b32218c5766d2568d9cbd",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfODEg/MDAxNjc2NDQwMzA3ODM3.CkFrnByJ5SCrZ-Tlth1escjKBHYRRygcOE_YfjsI9FUg.tWcz8oxLWGN0huvPWY7U3o4OnD-199u1uq3UE3gkR_Yg.JPEG/200320_%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_1%ED%99%94.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 엑스트라/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%97%91%EC%8A%A4%ED%8A%B8%EB%9D%BC/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%97%91%EC%8A%A4%ED%8A%B8%EB%9D%BC/1.jpg",
-      "bytes": 2269891
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "de70d4962f142f08a1163a14b37b81104e8d658f9a0b8b472c560f5bcebac6a0"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "352630743209e858fd74ca8c3be26b5eefc838c7e3ba422e31a91351c301c291",
+  "localized_body_sha256": "158646dc309b7ee72028eb57711ecd9f4b3d4740f0cc3fea7a71d8bd0b373cf2"
 }

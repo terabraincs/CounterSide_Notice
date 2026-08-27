@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T14:48:43",
     "updated_at": "2023-03-10T14:48:43",
-    "read_count": 255,
+    "read_count": 260,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 파이널 페이즈 시그마/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTE4/MDAxNjc4MzcwOTExNjY0.TlgHEw6eNHOBmtzhIjJH41MAwdKoSNid2MbdiXkYglgg.H19FtdqPJHryPtn2nmMhy6fzkMNDbK7Io4VHfN6NW-Qg.PNG/%ED%8C%8C%EC%9D%B4%EB%84%90_%ED%8E%98%EC%9D%B4%EC%A6%88_%EC%8B%9C%EA%B7%B8%EB%A7%88.png",
-        "asset_path": "assets/30-illustration-profile/a9/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/a9/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/a9/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTE4/MDAxNjc4MzcwOTExNjY0.TlgHEw6eNHOBmtzhIjJH41MAwdKoSNid2MbdiXkYglgg.H19FtdqPJHryPtn2nmMhy6fzkMNDbK7Io4VHfN6NW-Qg.PNG/%ED%8C%8C%EC%9D%B4%EB%84%90_%ED%8E%98%EC%9D%B4%EC%A6%88_%EC%8B%9C%EA%B7%B8%EB%A7%88.png",
+        "asset_path": "assets/30-illustration-profile/1675504-1/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675504-1/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675504-1/a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961.png",
         "bytes": 2286925,
         "sha256": "a967378804241440b2e687ce9ab97a14fcaca9832b757eeca1df8e292c1cb961",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

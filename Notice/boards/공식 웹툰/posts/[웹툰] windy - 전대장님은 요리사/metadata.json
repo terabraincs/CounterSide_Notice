@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 3480613,
   "folder": "[웹툰] windy - 전대장님은 요리사",
-  "asset_folder": "[웹툰] windy - 전대장님은 요리사",
   "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 전대장님은 요리사/index.html",
   "title": "[웹툰] windy - 전대장님은 요리사",
   "author": "GM 이수연",
-  "created_at": "2024-01-24T14:00:35+09:00",
-  "updated_at": "2024-01-24T14:00:35+09:00",
+  "created_at": "2024-01-24T14:00:35",
+  "updated_at": "2024-01-24T14:00:35",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3480613",
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/ovEwnkO.jpg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 전대장님은 요리사/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/1.jpg",
-      "bytes": 206990
+      "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+      "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "bytes": 206990,
+      "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "common-board-header"
     },
     {
-      "number": 2,
       "source_url": "https://i.imgur.com/jz8lZcA.jpg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 전대장님은 요리사/2.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/2.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%A0%84%EB%8C%80%EC%9E%A5%EB%8B%98%EC%9D%80%20%EC%9A%94%EB%A6%AC%EC%82%AC/2.jpg",
-      "bytes": 643824
+      "resolved_source_url": "https://i.imgur.com/jz8lZcA.jpg",
+      "asset_path": "assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3480613-2/69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b.jpg",
+      "bytes": 643824,
+      "sha256": "69a69a86d29219992a8573a3d947dd57e91a6a57cada91e32ded39d0004bbd4b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "d0f70bd289edd11e32f288331c640b26c4ecec8425789537fe288c0db8f0a3d2"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7983f12e4a41c08a1d9fcf0303d345bbf7022639e9dabc533a46c446a5aa7f1f",
+  "localized_body_sha256": "411399644a20ecc3ca92dc424a7fd964b4156a0d0ffbe8c78231776769105329"
 }

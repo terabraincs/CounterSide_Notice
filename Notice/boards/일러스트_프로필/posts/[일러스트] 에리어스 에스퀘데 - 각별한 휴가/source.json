@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T12:31:45",
     "updated_at": "2023-03-10T12:31:45",
-    "read_count": 143,
+    "read_count": 148,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 에리어스 에스퀘데 - 각별한 휴가/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjQz/MDAxNjc4MzY5MTM2MTg0.d_8FdK_X_QC_Jh4CEDZJurptf-xF7x4mGv4jcwWPnWwg.lnQ7VanlcYa9cc1ACgGcazverj7yY-N0xQeYsPvyPHUg.PNG/%EC%97%90%EB%A6%AC%EC%96%B4%EC%8A%A4_%EC%97%90%EC%8A%A4%ED%80%98%EB%8D%B0%EC%83%81%EC%84%A4%EC%8A%A4%ED%82%A8.png",
-        "asset_path": "assets/30-illustration-profile/ce/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/ce/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/ce/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjQz/MDAxNjc4MzY5MTM2MTg0.d_8FdK_X_QC_Jh4CEDZJurptf-xF7x4mGv4jcwWPnWwg.lnQ7VanlcYa9cc1ACgGcazverj7yY-N0xQeYsPvyPHUg.PNG/%EC%97%90%EB%A6%AC%EC%96%B4%EC%8A%A4_%EC%97%90%EC%8A%A4%ED%80%98%EB%8D%B0%EC%83%81%EC%84%A4%EC%8A%A4%ED%82%A8.png",
+        "asset_path": "assets/30-illustration-profile/1675057-1/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675057-1/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675057-1/ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa.png",
         "bytes": 3351872,
         "sha256": "ce10d7be2a4a7dada7d84446337b261a00d0b8628b6cd18b979647e9ebca24fa",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

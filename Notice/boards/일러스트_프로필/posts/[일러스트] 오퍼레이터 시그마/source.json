@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T12:01:32",
     "updated_at": "2023-03-10T12:01:32",
-    "read_count": 133,
+    "read_count": 138,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 오퍼레이터 시그마/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTI1/MDAxNjc4MzYzNzU0NDgy.RRMD2XdZWDGTTsRrRZ5E93H_qomBGFsFAgH8p_63fF0g.LNkMik-3mkFmh4GXD2BGKnMJqyTp82Iee-6VyGrYrFYg.PNG/%EC%98%A4%ED%8D%BC%EB%A0%88%EC%9D%B4%ED%84%B0%EC%8B%9C%EA%B7%B8%EB%A7%88.png",
-        "asset_path": "assets/30-illustration-profile/2d/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2d/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/2d/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTI1/MDAxNjc4MzYzNzU0NDgy.RRMD2XdZWDGTTsRrRZ5E93H_qomBGFsFAgH8p_63fF0g.LNkMik-3mkFmh4GXD2BGKnMJqyTp82Iee-6VyGrYrFYg.PNG/%EC%98%A4%ED%8D%BC%EB%A0%88%EC%9D%B4%ED%84%B0%EC%8B%9C%EA%B7%B8%EB%A7%88.png",
+        "asset_path": "assets/30-illustration-profile/1674939-1/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674939-1/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674939-1/2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89.png",
         "bytes": 1497943,
         "sha256": "2d7cb0e1212d90af9bd6b8f6211bbd3ac1d377285bf8ff79941330ca37722c89",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

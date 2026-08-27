@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576156,
   "folder": "[웹툰] 순수한 불순물 – 우리 미나가 달라졌어요",
-  "asset_folder": "[웹툰] 순수한 불순물 – 우리 미나가 달라졌어요",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 – 우리 미나가 달라졌어요/index.html",
   "title": "[웹툰] 순수한 불순물 – 우리 미나가 달라졌어요",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T16:12:56+09:00",
-  "updated_at": "2023-02-15T16:12:56+09:00",
+  "created_at": "2023-02-15T16:12:56",
+  "updated_at": "2023-02-15T16:12:56",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576156",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDQ1MDgyNjIy.QDNrLa265UoiNf3CPjejDzz8xg4lSlwrDoBvJvWwOMkg.OO2Pr6e2w0wy3bsRKF4o10dwpLuGUmL5gchEbFeDryIg.PNG/%EC%88%9C%EC%88%98%ED%95%9C%EB%B6%88%EC%88%9C%EB%AC%BC.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDQ1MDgyNjIy.QDNrLa265UoiNf3CPjejDzz8xg4lSlwrDoBvJvWwOMkg.OO2Pr6e2w0wy3bsRKF4o10dwpLuGUmL5gchEbFeDryIg.PNG/%EC%88%9C%EC%88%98%ED%95%9C%EB%B6%88%EC%88%9C%EB%AC%BC.png",
+      "asset_path": "assets/24-official-webtoon/1576156-1/646510df3ea0948f9da459c4d8c4ce2840d3f7f5de7cd7ab9454f9573a4af2ff.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576156-1/646510df3ea0948f9da459c4d8c4ce2840d3f7f5de7cd7ab9454f9573a4af2ff.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576156-1/646510df3ea0948f9da459c4d8c4ce2840d3f7f5de7cd7ab9454f9573a4af2ff.png",
+      "bytes": 745952,
+      "sha256": "646510df3ea0948f9da459c4d8c4ce2840d3f7f5de7cd7ab9454f9573a4af2ff",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTg2/MDAxNjc2NDQ1MDgyNjIy.QDNrLa265UoiNf3CPjejDzz8xg4lSlwrDoBvJvWwOMkg.OO2Pr6e2w0wy3bsRKF4o10dwpLuGUmL5gchEbFeDryIg.PNG/%EC%88%9C%EC%88%98%ED%95%9C%EB%B6%88%EC%88%9C%EB%AC%BC.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 – 우리 미나가 달라졌어요/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20%E2%80%93%20%EC%9A%B0%EB%A6%AC%20%EB%AF%B8%EB%82%98%EA%B0%80%20%EB%8B%AC%EB%9D%BC%EC%A1%8C%EC%96%B4%EC%9A%94/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20%E2%80%93%20%EC%9A%B0%EB%A6%AC%20%EB%AF%B8%EB%82%98%EA%B0%80%20%EB%8B%AC%EB%9D%BC%EC%A1%8C%EC%96%B4%EC%9A%94/1.png",
-      "bytes": 745952
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "7c5df847b1f0ae4135ad128390505822b524f20290dfc539d5d4e96b32e1ccc8"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d890cd2fe1d4cecc95a9f495e27dd55ad922a023dc07edb0251760f94de10bd5",
+  "localized_body_sha256": "ef2239fc68656aa49ebe8b1457163adde38d82c914eee554c82a5b9696242888"
 }

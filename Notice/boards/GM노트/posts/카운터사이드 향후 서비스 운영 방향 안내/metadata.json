@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2026-04-24T16:30:26",
   "updated_at": "2026-04-24T16:30:26",
-  "read_count": 16455,
+  "read_count": 16631,
   "comment_count": 41,
   "buff_count": 38,
   "nerf_count": 5,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyNjA0MjRfMjEw/MDAxNzc3MDEwMzUyODk4.wnvF9sjb5RvbHQneEwT2jMTGu4UWfEm0pPSgC0AMRWkg.unXNDQfFTX2fd611dqiWw1aTijC-uX7_NTuOy0ym2asg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%85%B8%ED%8A%B8_960X540.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png",
       "bytes": 485080,
       "sha256": "42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5",
       "content_type": "image/png",
-      "asset_path": "assets/13-gm-note/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/00-shared/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/42/42d92e10aa1b8d8d46e4cb5788877ae04b070aeb1c38ba2e642e749a4783a5a5.png",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "7f8aeaf8325a96562a519d23b3660982cf251a9cd72eebda9a74aebe6908766b",
-  "localized_body_sha256": "cbebbcad8ac06bdae131371bb0781809a6148c73d86d3e84db033305c2984ef0",
+  "localized_body_sha256": "33b39b465872449210582b440cb9d4849d647cdf13f23207626e8ad00ffcfae0",
   "group_name": "공지사항",
   "board_folder": "GM노트",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

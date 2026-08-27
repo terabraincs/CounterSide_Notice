@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-04-27T17:00:19",
     "updated_at": "2023-04-27T17:00:19",
-    "read_count": 828,
+    "read_count": 832,
     "comment_count": 1,
     "buff_count": 6,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 미네르바 카린 웡/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjdfMjU0/MDAxNjgyNTgyNDA3NTI2.aIz1AgjjhK2sUw-CuzojDOyNcbQ-epWinuopbguU1Vsg.Qo3YU_yZ9mnT7yLiXaN4VO0sApxCQ8c_sujiSAMewzQg.PNG/%EC%B9%B4%EB%A6%B0_%EC%9B%A1_%EA%B0%81%EC%84%B1.png",
-        "asset_path": "assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjdfMjU0/MDAxNjgyNTgyNDA3NTI2.aIz1AgjjhK2sUw-CuzojDOyNcbQ-epWinuopbguU1Vsg.Qo3YU_yZ9mnT7yLiXaN4VO0sApxCQ8c_sujiSAMewzQg.PNG/%EC%B9%B4%EB%A6%B0_%EC%9B%A1_%EA%B0%81%EC%84%B1.png",
+        "asset_path": "assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
         "bytes": 1370373,
         "sha256": "e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

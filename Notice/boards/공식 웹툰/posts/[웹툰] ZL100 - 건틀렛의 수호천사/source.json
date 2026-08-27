@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 6135922,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 건틀렛의 수호천사",
+    "folder": "[웹툰] ZL100 - 건틀렛의 수호천사",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 건틀렛의 수호천사",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2025-06-04T10:00:30+09:00",
-    "updated_at": "2025-06-04T10:00:30+09:00",
-    "view_count": 1140,
+    "created_at": "2025-06-04T10:00:30",
+    "updated_at": "2025-06-04T10:00:30",
+    "read_count": 1150,
     "comment_count": 2,
-    "buff_count": 16,
+    "buff_count": 17,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JWR0VWXSF2X7A3866X85M44H\",\"components\":[{\"id\":\"SE-2850f7d3-b2a6-4ef5-83bc-9921567be95a\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":207876,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"네이버_라운지썸네일_공식웹툰_960x540.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-25eac6ba-cbfd-494c-80e8-3f963a74a954\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1992278,\"width\":840,\"widthPercentage\":0,\"height\":1772,\"originalWidth\":960,\"originalHeight\":2026,\"fileName\":\"건틀렛의_수호천사1.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-4e6b7663-6f10-4c2f-90e0-f06485b7bf66\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":325031,\"width\":840,\"widthPercentage\":0,\"height\":918,\"originalWidth\":960,\"originalHeight\":1050,\"fileName\":\"건틀렛의_수호천사2.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-d2194d57-2a10-4ffe-8309-b3ef37642220\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-ec9f5933-ae64-4f03-bf4c-52434533aeb1\",\"nodes\":[{\"id\":\"SE-31141e77-0dc7-4857-9fec-12f390209b8a\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":100,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6135922",
+    "local_url": "posts/[웹툰] ZL100 - 건틀렛의 수호천사/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "asset_path": "assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "bytes": 207876,
+        "sha256": "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg",
+        "asset_path": "assets/24-official-webtoon/6135922-2/56b1eeed313fd67bb04e54a4e2c292a9fa217e6aac03da199a83fdf1aacbb68b.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6135922-2/56b1eeed313fd67bb04e54a4e2c292a9fa217e6aac03da199a83fdf1aacbb68b.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6135922-2/56b1eeed313fd67bb04e54a4e2c292a9fa217e6aac03da199a83fdf1aacbb68b.jpg",
+        "bytes": 1992278,
+        "sha256": "56b1eeed313fd67bb04e54a4e2c292a9fa217e6aac03da199a83fdf1aacbb68b",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg",
+        "asset_path": "assets/24-official-webtoon/6135922-3/af1055a82ae3623b85acd9c0f03af1842c42d34c18c5036f55bf1d8f5e5c04d6.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6135922-3/af1055a82ae3623b85acd9c0f03af1842c42d34c18c5036f55bf1d8f5e5c04d6.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6135922-3/af1055a82ae3623b85acd9c0f03af1842c42d34c18c5036f55bf1d8f5e5c04d6.jpg",
+        "bytes": 325031,
+        "sha256": "af1055a82ae3623b85acd9c0f03af1842c42d34c18c5036f55bf1d8f5e5c04d6",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6135922",
-    "title_folder": "[웹툰] ZL100 - 건틀렛의 수호천사"
+    "image_count": 3,
+    "source_body_sha256": "e9922b05381ee1331c17a7cd36f69564d98787eff19ae8112a0995652dee688b",
+    "localized_body_sha256": "e9922b05381ee1331c17a7cd36f69564d98787eff19ae8112a0995652dee688b",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-2850f7d3-b2a6-4ef5-83bc-9921567be95a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-2850f7d3-b2a6-4ef5-83bc-9921567be95a\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjY0/MDAxNzQ4ODU3OTg0OTkw.zYPN1Ws7JXG0afP2Jtetkegcgln3-dxSTzA_BTv7WHkg.TD0z-1FBMZdAmW4qeBpOLgAqQjrliMpA9yYOt6-9thIg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-2850f7d3-b2a6-4ef5-83bc-9921567be95a\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-25eac6ba-cbfd-494c-80e8-3f963a74a954\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-25eac6ba-cbfd-494c-80e8-3f963a74a954\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"2026\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMTY2/MDAxNzQ4ODU3OTkwNDU3.5rRJigznYzCYHVqWXNG6bfC9ttGHpvlvTDnSKr7Pj1Eg.wMhKGbCGhrZ8z6KuSiZFhsFHkO5O_kDVAnQ8s5EtWgEg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC1.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-25eac6ba-cbfd-494c-80e8-3f963a74a954\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4e6b7663-6f10-4c2f-90e0-f06485b7bf66\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-4e6b7663-6f10-4c2f-90e0-f06485b7bf66\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"1050\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTA2MDJfMjU0/MDAxNzQ4ODU3OTkwNDA3.1FeQMSJv4BdAcULbe0RbwH8WTyv2nzTsWKa8ciuHgTEg.fBSBJ9PbBZRU8PwGMf0yaxaSWVdmS7Etyo9_BpZpQ0wg.JPEG/%EA%B1%B4%ED%8B%80%EB%A0%9B%EC%9D%98_%EC%88%98%ED%98%B8%EC%B2%9C%EC%82%AC2.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-4e6b7663-6f10-4c2f-90e0-f06485b7bf66\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d2194d57-2a10-4ffe-8309-b3ef37642220\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ec9f5933-ae64-4f03-bf4c-52434533aeb1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-31141e77-0dc7-4857-9fec-12f390209b8a\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-d2194d57-2a10-4ffe-8309-b3ef37642220\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2023-06-29T11:00:07",
   "updated_at": "2023-06-29T11:00:07",
-  "read_count": 425,
+  "read_count": 430,
   "comment_count": 0,
   "buff_count": 2,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://www.counterside.com/datas/seditor/2023/06/13799a235b10a03183c8157d2416de84_1688003239_6533.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/12/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/2289427-1/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg",
       "bytes": 177361,
       "sha256": "12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2",
       "content_type": "image/jpeg",
-      "asset_path": "assets/12-update-maintenance/12/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/12/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/12-update-maintenance/2289427-1/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/2289427-1/12a08a0a1442230b85473325d91da90c186b0687af56c788eef750c392044ab2.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "904b5a5afbc247d2d822e6e728e9044e0fc1342a97f7ca7dd5867006694ebb8c",
-  "localized_body_sha256": "6546af671635097a94d5013fef7901ffd7fc31d9e0ff6e7860143ea28b6ed2c2",
+  "localized_body_sha256": "abb82bb9895c542102344a92ef2a243fe94ac739002aaa5755641d694791e7ad",
   "group_name": "공지사항",
   "board_folder": "업데이트&점검",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

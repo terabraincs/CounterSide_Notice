@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-09-17T10:00:38",
   "updated_at": "2024-09-17T10:00:38",
-  "read_count": 1652,
+  "read_count": 1656,
   "comment_count": 1,
   "buff_count": 16,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/D1KtZTg.jpeg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/6f/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/4780838-1/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg",
       "bytes": 197168,
       "sha256": "6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8",
       "content_type": "image/jpeg",
-      "asset_path": "assets/16-event-guide/6f/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/6f/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/4780838-1/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/4780838-1/6f268b219b2a576f18a0ab6d8619c755c2bb11d56872a279a6ec6c4700c815a8.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "98d5f5cb30dcdf3c36d34def27595d1b53a7ce5cffe32183442b7725cb426048",
-  "localized_body_sha256": "51b934fb678f406ae2813be8de6610927ae93bdd9b64372fac5931f39d7b28de",
+  "localized_body_sha256": "a97c498eb4430c0f5031c776b3f5be2a05d8a0dbe5ab29506d689fe92fcc33aa",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

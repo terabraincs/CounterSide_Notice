@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 23,
   "board_name": "가이드 웹툰",
   "board_folder": "가이드 웹툰",
   "feed_id": 1544131,
   "folder": "[웹툰] 순수한 불순물 - 애사심과 종신계약",
-  "asset_folder": "[웹툰] 순수한 불순물 - 애사심과 종신계약",
   "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 애사심과 종신계약/index.html",
   "title": "[웹툰] 순수한 불순물 - 애사심과 종신계약",
   "author": "GM 오르카",
-  "created_at": "2023-02-08T18:30:46+09:00",
-  "updated_at": "2023-02-08T18:30:46+09:00",
+  "created_at": "2023-02-08T18:30:46",
+  "updated_at": "2023-02-08T18:30:46",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544131",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTQw/MDAxNjc1ODQ4NjE3Mzg2.naVD77G63vWg6_F71TwNX2P1uEEQizpWeSmxX8ZeCJwg.eYdKLFtmoCGdkfiirsWdEWP7odHYu1gaPOj61J1Pf14g.JPEG/13%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTQw/MDAxNjc1ODQ4NjE3Mzg2.naVD77G63vWg6_F71TwNX2P1uEEQizpWeSmxX8ZeCJwg.eYdKLFtmoCGdkfiirsWdEWP7odHYu1gaPOj61J1Pf14g.JPEG/13%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544131-1/2a5a2caa93a1e5225bd58de2dd76628e31be5f217d9933047e39cd4a930471ab.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544131-1/2a5a2caa93a1e5225bd58de2dd76628e31be5f217d9933047e39cd4a930471ab.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544131-1/2a5a2caa93a1e5225bd58de2dd76628e31be5f217d9933047e39cd4a930471ab.jpg",
+      "bytes": 237510,
+      "sha256": "2a5a2caa93a1e5225bd58de2dd76628e31be5f217d9933047e39cd4a930471ab",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTQw/MDAxNjc1ODQ4NjE3Mzg2.naVD77G63vWg6_F71TwNX2P1uEEQizpWeSmxX8ZeCJwg.eYdKLFtmoCGdkfiirsWdEWP7odHYu1gaPOj61J1Pf14g.JPEG/13%ED%99%94%EC%84%B8%EB%A1%9C.jpg?type=w1678",
-      "asset_path": "KOR/가이드 웹툰/[웹툰] 순수한 불순물 - 애사심과 종신계약/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%95%A0%EC%82%AC%EC%8B%AC%EA%B3%BC%20%EC%A2%85%EC%8B%A0%EA%B3%84%EC%95%BD/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%95%A0%EC%82%AC%EC%8B%AC%EA%B3%BC%20%EC%A2%85%EC%8B%A0%EA%B3%84%EC%95%BD/1.jpg",
-      "bytes": 237510
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "e68150bde78d32bc342a02706d41896b03290f6e3ff57bac219c6b68a9db7ed4"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "a15e0e83fec2143e4e8b53a67e0b9c85b4e8eefdaa7091d0aaa90c358ea51293",
+  "localized_body_sha256": "a90ee9134cc704526d9db04050023a7b45be2e302393644bfa8d8dec09b60263"
 }

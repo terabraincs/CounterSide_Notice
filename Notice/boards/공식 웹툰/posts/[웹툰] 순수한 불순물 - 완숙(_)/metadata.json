@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577653,
   "folder": "[웹툰] 순수한 불순물 - 완숙(_)",
-  "asset_folder": "[웹툰] 순수한 불순물 - 완숙(_)",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 완숙(_)/index.html",
   "title": "[웹툰] 순수한 불순물 - 완숙(?)",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:16:46+09:00",
-  "updated_at": "2023-02-15T20:16:46+09:00",
+  "created_at": "2023-02-15T20:16:46",
+  "updated_at": "2023-02-15T20:16:46",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577653",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU1/MDAxNjc2NDU5Nzk0ODgw.C6bMjkvdr6atyUlrMGfjkSgTtQ_oBtPlciO81jkntxsg.4cKVHV6O9pd60VxYa4r_68hx7ByRhzePRCl0bhUgbI8g.JPEG/size20%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU1/MDAxNjc2NDU5Nzk0ODgw.C6bMjkvdr6atyUlrMGfjkSgTtQ_oBtPlciO81jkntxsg.4cKVHV6O9pd60VxYa4r_68hx7ByRhzePRCl0bhUgbI8g.JPEG/size20%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1577653-1/21719a1dd41bf652d91eb16286d42bd381e10bf0a064db10b6496910b09447b8.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577653-1/21719a1dd41bf652d91eb16286d42bd381e10bf0a064db10b6496910b09447b8.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577653-1/21719a1dd41bf652d91eb16286d42bd381e10bf0a064db10b6496910b09447b8.jpg",
+      "bytes": 161335,
+      "sha256": "21719a1dd41bf652d91eb16286d42bd381e10bf0a064db10b6496910b09447b8",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU1/MDAxNjc2NDU5Nzk0ODgw.C6bMjkvdr6atyUlrMGfjkSgTtQ_oBtPlciO81jkntxsg.4cKVHV6O9pd60VxYa4r_68hx7ByRhzePRCl0bhUgbI8g.JPEG/size20%ED%99%94.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 완숙(_)/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%99%84%EC%88%99%28_%29/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%99%84%EC%88%99%28_%29/1.jpg",
-      "bytes": 161335
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "75d4a0fc3f1bc95ead4ee3f0b15aa5505e31a1b5da9da92ecb465c77131ea134"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f1fcd539a486bc95970c2a1a2fae6042138d1bd5879c746aef21e026886039e7",
+  "localized_body_sha256": "6c6d3abe74955e4a1ae55fe10676f0a9462244e09c5eaa09ded7d5b950d767ed"
 }

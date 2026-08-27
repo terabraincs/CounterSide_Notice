@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577639,
   "folder": "[웹툰] 네모가 - 시그마는 대단해!",
-  "asset_folder": "[웹툰] 네모가 - 시그마는 대단해!",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 시그마는 대단해!/index.html",
   "title": "[웹툰] 네모가 - 시그마는 대단해!",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:14:21+09:00",
-  "updated_at": "2023-02-15T20:14:21+09:00",
+  "created_at": "2023-02-15T20:14:21",
+  "updated_at": "2023-02-15T20:14:21",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577639",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTcz/MDAxNjc2NDU5NjQ3MDgy.NULgWC386rhjE-Gs4e3r-pzmXDWOuRBHq7qv0GnCoW8g.1Rfm46jwvFh4J9zjgaMS0S-jOGxj-Rsg20l9p28Mpy4g.PNG/10%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTcz/MDAxNjc2NDU5NjQ3MDgy.NULgWC386rhjE-Gs4e3r-pzmXDWOuRBHq7qv0GnCoW8g.1Rfm46jwvFh4J9zjgaMS0S-jOGxj-Rsg20l9p28Mpy4g.PNG/10%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png",
+      "asset_path": "assets/24-official-webtoon/1577639-1/3b8b72cb7f7f18ebd3b2b4c7f29955ae4fcce9cf042e541447df1b3268cca0ea.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577639-1/3b8b72cb7f7f18ebd3b2b4c7f29955ae4fcce9cf042e541447df1b3268cca0ea.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577639-1/3b8b72cb7f7f18ebd3b2b4c7f29955ae4fcce9cf042e541447df1b3268cca0ea.png",
+      "bytes": 1238302,
+      "sha256": "3b8b72cb7f7f18ebd3b2b4c7f29955ae4fcce9cf042e541447df1b3268cca0ea",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTcz/MDAxNjc2NDU5NjQ3MDgy.NULgWC386rhjE-Gs4e3r-pzmXDWOuRBHq7qv0GnCoW8g.1Rfm46jwvFh4J9zjgaMS0S-jOGxj-Rsg20l9p28Mpy4g.PNG/10%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 시그마는 대단해!/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%8B%9C%EA%B7%B8%EB%A7%88%EB%8A%94%20%EB%8C%80%EB%8B%A8%ED%95%B4%21/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%8B%9C%EA%B7%B8%EB%A7%88%EB%8A%94%20%EB%8C%80%EB%8B%A8%ED%95%B4%21/1.png",
-      "bytes": 1238302
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMy/MDAxNjc2NDU5NjQ5MTk5.O4xLRUOF1MLfLVfPadi3BKoQ8enf30jjPibkL6gGXWgg.b3WuMJYPxyH3DBcYQaA1cnCKohHyOeadaobtqmGIMgMg.PNG/10%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7%EC%8A%A4%ED%8A%B8%EB%A1%9C%ED%81%AC.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMy/MDAxNjc2NDU5NjQ5MTk5.O4xLRUOF1MLfLVfPadi3BKoQ8enf30jjPibkL6gGXWgg.b3WuMJYPxyH3DBcYQaA1cnCKohHyOeadaobtqmGIMgMg.PNG/10%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7%EC%8A%A4%ED%8A%B8%EB%A1%9C%ED%81%AC.png",
+      "asset_path": "assets/24-official-webtoon/1577639-2/2ac68904e810fd0927b22a41dd96cd694af245675cc4446b5c0b96eaba63ed50.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577639-2/2ac68904e810fd0927b22a41dd96cd694af245675cc4446b5c0b96eaba63ed50.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577639-2/2ac68904e810fd0927b22a41dd96cd694af245675cc4446b5c0b96eaba63ed50.png",
+      "bytes": 276037,
+      "sha256": "2ac68904e810fd0927b22a41dd96cd694af245675cc4446b5c0b96eaba63ed50",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMy/MDAxNjc2NDU5NjQ5MTk5.O4xLRUOF1MLfLVfPadi3BKoQ8enf30jjPibkL6gGXWgg.b3WuMJYPxyH3DBcYQaA1cnCKohHyOeadaobtqmGIMgMg.PNG/10%ED%99%94%EC%A7%9C%ED%88%AC%EB%A6%AC%EC%BB%B7%EC%8A%A4%ED%8A%B8%EB%A1%9C%ED%81%AC.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 시그마는 대단해!/2.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%8B%9C%EA%B7%B8%EB%A7%88%EB%8A%94%20%EB%8C%80%EB%8B%A8%ED%95%B4%21/2.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%8B%9C%EA%B7%B8%EB%A7%88%EB%8A%94%20%EB%8C%80%EB%8B%A8%ED%95%B4%21/2.png",
-      "bytes": 276037
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "781a7c2407ed96b128e5213a1d613d7a04d0791d508d55b19041584879bd69c0"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "5d4483f251c9df35ae0b762db636e58306ef077c5d9eecf1899d6959d0025a18",
+  "localized_body_sha256": "961fbd643673bcd666a847d7b68d753a14f7093e4f9957d380db411b47c23327"
 }

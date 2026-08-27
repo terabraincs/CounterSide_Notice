@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T12:10:14",
     "updated_at": "2023-03-10T12:10:14",
-    "read_count": 111,
+    "read_count": 116,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 맨션 마스터/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjgg/MDAxNjc4MzY2Njc5Mzk2.jtIU5UNhN-ISewDK1b1OGhwU_XuAg9oNFc3sEkX84yAg.heEg-FnrjN28cqPH5Ai2icz5yP7mSPAO-C4DPlD0cMsg.PNG/%EB%A7%A8%EC%85%98_%EB%A7%88%EC%8A%A4%ED%84%B0_(2).png",
-        "asset_path": "assets/30-illustration-profile/fa/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fa/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fa/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjgg/MDAxNjc4MzY2Njc5Mzk2.jtIU5UNhN-ISewDK1b1OGhwU_XuAg9oNFc3sEkX84yAg.heEg-FnrjN28cqPH5Ai2icz5yP7mSPAO-C4DPlD0cMsg.PNG/%EB%A7%A8%EC%85%98_%EB%A7%88%EC%8A%A4%ED%84%B0_(2).png",
+        "asset_path": "assets/30-illustration-profile/1674977-1/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674977-1/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674977-1/fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5.png",
         "bytes": 1424201,
         "sha256": "fa9962153d2b2323b0f74bb8fe1fa37be8ee760bb49d5a71648ef3d50720a5e5",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

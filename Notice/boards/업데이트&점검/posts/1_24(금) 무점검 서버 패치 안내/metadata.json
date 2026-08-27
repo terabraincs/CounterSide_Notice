@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2025-01-24T16:14:07",
   "updated_at": "2025-01-24T16:14:07",
-  "read_count": 186,
+  "read_count": 190,
   "comment_count": 0,
   "buff_count": 2,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/2UEI5xs.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png",
       "bytes": 493275,
       "sha256": "c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01",
       "content_type": "image/png",
-      "asset_path": "assets/12-update-maintenance/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/00-shared/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/c1/c1c96b7112f221c768776612e666b813e1e71493c32bb0cb9e5d0e962b7c0e01.png",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "c62d36d4c3738c42c48a562941d6639ef3b8c9abd0356f1d7148acf63fee6037",
-  "localized_body_sha256": "92542883df6e3ed63a08908c421d2e22c510a2bfe0f057fa03e71c5aef152a06",
+  "localized_body_sha256": "b6510ca596bf06aad5757ab199b219bdfee9c3a53a2d5803dfcaa0708bf6e357",
   "group_name": "공지사항",
   "board_folder": "업데이트&점검",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

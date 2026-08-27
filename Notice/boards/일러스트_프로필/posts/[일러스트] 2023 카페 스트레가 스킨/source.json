@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-01-02T11:36:25",
     "updated_at": "2024-01-02T11:36:25",
-    "read_count": 511,
+    "read_count": 518,
     "comment_count": 0,
     "buff_count": 1,
     "nerf_count": 0,
@@ -17,28 +17,32 @@
     "local_url": "posts/[일러스트] 2023 카페 스트레가 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/2IjHIyg.jpg",
-        "asset_path": "assets/30-illustration-profile/8d/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/8d/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/8d/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
+        "resolved_source_url": "https://i.imgur.com/2IjHIyg.jpg",
+        "asset_path": "assets/30-illustration-profile/3371652-1/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371652-1/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371652-1/8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146.jpg",
         "bytes": 371172,
         "sha256": "8d39685691317149b37dab77ef7b4b388da6f810be1107c2ca9b8e3e7b3fa146",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       },
       {
-        "number": 2,
         "source_url": "https://i.imgur.com/ytNB6iU.jpg",
-        "asset_path": "assets/12-update-maintenance/e6/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e6/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e6/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
+        "resolved_source_url": "https://i.imgur.com/ytNB6iU.jpg",
+        "asset_path": "assets/30-illustration-profile/3371652-2/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371652-2/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371652-2/e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802.jpg",
         "bytes": 203946,
         "sha256": "e6d97d6a49f3a2c3dbde4be446791dfac1990566f2c38992ea93e0f7a628e802",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 2,

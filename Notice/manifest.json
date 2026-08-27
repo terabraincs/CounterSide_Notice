@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "crawler_version": "2.1.0",
-  "started_at": "2026-08-01T11:08:04+09:00",
-  "completed_at": "2026-08-01T11:15:19+09:00",
+  "crawler_version": "2.2.0",
+  "started_at": "2026-08-26T21:22:41+09:00",
+  "completed_at": "2026-08-26T21:58:48+09:00",
   "lounge_id": "COUNTERSIDE",
   "board_count": 7,
-  "api_total_count": 1390,
-  "requested_count": 1390,
-  "archived_count": 1390,
+  "api_total_count": 1391,
+  "requested_count": 1391,
+  "archived_count": 1391,
   "complete": true,
-  "media_complete": true,
+  "media_complete": false,
   "boards": [
     {
       "group_name": "공지사항",
@@ -17,9 +17,9 @@
       "board_name": "공지사항",
       "folder": "공지사항",
       "local_url": "boards/공지사항/index.html",
-      "api_total_count": 173,
-      "requested_count": 173,
-      "archived_count": 173
+      "api_total_count": 174,
+      "requested_count": 174,
+      "archived_count": 174
     },
     {
       "group_name": "공지사항",
@@ -83,25 +83,107 @@
     }
   ],
   "failures": [],
-  "warnings": [],
+  "warnings": [
+    {
+      "board_id": 12,
+      "feed_id": 1601808,
+      "type": "image",
+      "items": [
+        {
+          "source_url": "https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%84%9C%EB%B8%8C%EC%BB%AC%EC%B3%90-%EC%97%B0%EA%B5%AC%ED%9A%8C_%EC%A7%84%EB%B3%B4%EB%9D%BC.gif",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%84%9C%EB%B8%8C%EC%BB%AC%EC%B3%90-%EC%97%B0%EA%B5%AC%ED%9A%8C_%EC%A7%84%EB%B3%B4%EB%9D%BC.gif (원본: 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%84%9C%EB%B8%8C%EC%BB%AC%EC%B3%90-%EC%97%B0%EA%B5%AC%ED%9A%8C_%EC%A7%84%EB%B3%B4%EB%9D%BC.gif (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        },
+        {
+          "source_url": "https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EB%A3%A8%ED%81%AC%EB%A0%88%EC%8B%9C%EC%95%84.png",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EB%A3%A8%ED%81%AC%EB%A0%88%EC%8B%9C%EC%95%84.png (원본: 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EB%A3%A8%ED%81%AC%EB%A0%88%EC%8B%9C%EC%95%84.png (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        },
+        {
+          "source_url": "https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%97%90%EB%8D%B8-%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88.png",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%97%90%EB%8D%B8-%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88.png (원본: 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%EC%97%90%EB%8D%B8-%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88.png (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        },
+        {
+          "source_url": "https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C.png",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C.png (원본: 요청 실패: https://counterside.com/kr/wp-content/uploads/sites/4/2023/02/%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C.png (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        }
+      ]
+    },
+    {
+      "board_id": 12,
+      "feed_id": 1540105,
+      "type": "image",
+      "items": [
+        {
+          "source_url": "https://lh6.googleusercontent.com/Z5u_aUK-vT_546GwQSTwwGCX53n8j6rZHzV1PIOPHi-cjPQNcfs0aNEHLNZkzR2G5za_bSWywSzP0JlVDjDamkHNdNT2zD1btNI6xIhFOSxpVSCPAi_WBPSZy5aRA0NS-YOsBYLwgrR-JvMg76mW6Q",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh6.googleusercontent.com/Z5u_aUK-vT_546GwQSTwwGCX53n8j6rZHzV1PIOPHi-cjPQNcfs0aNEHLNZkzR2G5za_bSWywSzP0JlVDjDamkHNdNT2zD1btNI6xIhFOSxpVSCPAi_WBPSZy5aRA0NS-YOsBYLwgrR-JvMg76mW6Q (원본: 요청 실패: https://lh6.googleusercontent.com/Z5u_aUK-vT_546GwQSTwwGCX53n8j6rZHzV1PIOPHi-cjPQNcfs0aNEHLNZkzR2G5za_bSWywSzP0JlVDjDamkHNdNT2zD1btNI6xIhFOSxpVSCPAi_WBPSZy5aRA0NS-YOsBYLwgrR-JvMg76mW6Q (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh6.googleusercontent.com%2FZ5u_aUK-vT_546GwQSTwwGCX53n8j6rZHzV1PIOPHi-cjPQNcfs0aNEHLNZkzR2G5za_bSWywSzP0JlVDjDamkHNdNT2zD1btNI6xIhFOSxpVSCPAi_WBPSZy5aRA0NS-YOsBYLwgrR-JvMg76mW6Q&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh3.googleusercontent.com/RQwevPMKjjeNoPnQYJvqVQ-9eB1TnT0WEO4Cq6hmAbhMkIe4Ryqt-Vc_CJZVh_OnwrF04idTjAwqJxVDF-CRp9FTxd-378XuO3xhSHWr_7W3oodEJoe7TNRu4ut6v-mzpTzyEGo5PIc_lPdout-2EA",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh3.googleusercontent.com/RQwevPMKjjeNoPnQYJvqVQ-9eB1TnT0WEO4Cq6hmAbhMkIe4Ryqt-Vc_CJZVh_OnwrF04idTjAwqJxVDF-CRp9FTxd-378XuO3xhSHWr_7W3oodEJoe7TNRu4ut6v-mzpTzyEGo5PIc_lPdout-2EA (원본: 요청 실패: https://lh3.googleusercontent.com/RQwevPMKjjeNoPnQYJvqVQ-9eB1TnT0WEO4Cq6hmAbhMkIe4Ryqt-Vc_CJZVh_OnwrF04idTjAwqJxVDF-CRp9FTxd-378XuO3xhSHWr_7W3oodEJoe7TNRu4ut6v-mzpTzyEGo5PIc_lPdout-2EA (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/web/20230208183030id_/https://lh3.googleusercontent.com/RQwevPMKjjeNoPnQYJvqVQ-9eB1TnT0WEO4Cq6hmAbhMkIe4Ryqt-Vc_CJZVh_OnwrF04idTjAwqJxVDF-CRp9FTxd-378XuO3xhSHWr_7W3oodEJoe7TNRu4ut6v-mzpTzyEGo5PIc_lPdout-2EA (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh5.googleusercontent.com/ZWzqvbDAWiuvmIZicYfEJr-38kL6ecA1kTczq92Pq9gsfzTaqQ4SkGedxMrA6tGJ-MYAdyCr4C0i7AK-ih3Qn18f3XLETVQosqtQjDvhzbcYp--oecUVUrKjykgCR18XIukq1aRvUSzi8bs-wrLlTw",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh5.googleusercontent.com/ZWzqvbDAWiuvmIZicYfEJr-38kL6ecA1kTczq92Pq9gsfzTaqQ4SkGedxMrA6tGJ-MYAdyCr4C0i7AK-ih3Qn18f3XLETVQosqtQjDvhzbcYp--oecUVUrKjykgCR18XIukq1aRvUSzi8bs-wrLlTw (원본: 요청 실패: https://lh5.googleusercontent.com/ZWzqvbDAWiuvmIZicYfEJr-38kL6ecA1kTczq92Pq9gsfzTaqQ4SkGedxMrA6tGJ-MYAdyCr4C0i7AK-ih3Qn18f3XLETVQosqtQjDvhzbcYp--oecUVUrKjykgCR18XIukq1aRvUSzi8bs-wrLlTw (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh5.googleusercontent.com%2FZWzqvbDAWiuvmIZicYfEJr-38kL6ecA1kTczq92Pq9gsfzTaqQ4SkGedxMrA6tGJ-MYAdyCr4C0i7AK-ih3Qn18f3XLETVQosqtQjDvhzbcYp--oecUVUrKjykgCR18XIukq1aRvUSzi8bs-wrLlTw&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>))"
+        },
+        {
+          "source_url": "https://lh5.googleusercontent.com/5IfjGhSz-qb1Jz6NJBgQPnZhDoBuBKUw7bFg3xqT0N_bLHuUN_pEeYV76k9tnb6Skuu_Vy9fy5umlneLLTpl6KoWHf-jO5q4E1nRIDbT_I9ZqziHs2bUG6RpZnFom4cR7oCxBjYOy5m_GttFz-SjuQ",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh5.googleusercontent.com/5IfjGhSz-qb1Jz6NJBgQPnZhDoBuBKUw7bFg3xqT0N_bLHuUN_pEeYV76k9tnb6Skuu_Vy9fy5umlneLLTpl6KoWHf-jO5q4E1nRIDbT_I9ZqziHs2bUG6RpZnFom4cR7oCxBjYOy5m_GttFz-SjuQ (원본: 요청 실패: https://lh5.googleusercontent.com/5IfjGhSz-qb1Jz6NJBgQPnZhDoBuBKUw7bFg3xqT0N_bLHuUN_pEeYV76k9tnb6Skuu_Vy9fy5umlneLLTpl6KoWHf-jO5q4E1nRIDbT_I9ZqziHs2bUG6RpZnFom4cR7oCxBjYOy5m_GttFz-SjuQ (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh5.googleusercontent.com%2F5IfjGhSz-qb1Jz6NJBgQPnZhDoBuBKUw7bFg3xqT0N_bLHuUN_pEeYV76k9tnb6Skuu_Vy9fy5umlneLLTpl6KoWHf-jO5q4E1nRIDbT_I9ZqziHs2bUG6RpZnFom4cR7oCxBjYOy5m_GttFz-SjuQ&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh5.googleusercontent.com/y5bXjuK-nG-CkFhHg6m7dbPrZi-llsy8t7MtDZAHNofKEzleGD0LRrcas_WNGBeaq8ouJZttUsg02NUyOtztRkub74iYKk0U4d8uzbSiOlo3OZ8t7a36SbPD7BcIEqlApiOhKS8JbhYva_GUbOarcA",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh5.googleusercontent.com/y5bXjuK-nG-CkFhHg6m7dbPrZi-llsy8t7MtDZAHNofKEzleGD0LRrcas_WNGBeaq8ouJZttUsg02NUyOtztRkub74iYKk0U4d8uzbSiOlo3OZ8t7a36SbPD7BcIEqlApiOhKS8JbhYva_GUbOarcA (원본: 요청 실패: https://lh5.googleusercontent.com/y5bXjuK-nG-CkFhHg6m7dbPrZi-llsy8t7MtDZAHNofKEzleGD0LRrcas_WNGBeaq8ouJZttUsg02NUyOtztRkub74iYKk0U4d8uzbSiOlo3OZ8t7a36SbPD7BcIEqlApiOhKS8JbhYva_GUbOarcA (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh5.googleusercontent.com%2Fy5bXjuK-nG-CkFhHg6m7dbPrZi-llsy8t7MtDZAHNofKEzleGD0LRrcas_WNGBeaq8ouJZttUsg02NUyOtztRkub74iYKk0U4d8uzbSiOlo3OZ8t7a36SbPD7BcIEqlApiOhKS8JbhYva_GUbOarcA&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh6.googleusercontent.com/Zzu2KLaDUjJnNuCNGFUu1nFbYs0XAu8ukee-0zf_xGBJfhcSTqZqFULmNn5dWNeK8ebSx4tdGfFM0Ybk__s_bXCl4rz_Hz_LnVHI-WGNFkdJDpnrK38HzfVgxx8UPPUBYsFIiJudjSvv8mwolHvv8g",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh6.googleusercontent.com/Zzu2KLaDUjJnNuCNGFUu1nFbYs0XAu8ukee-0zf_xGBJfhcSTqZqFULmNn5dWNeK8ebSx4tdGfFM0Ybk__s_bXCl4rz_Hz_LnVHI-WGNFkdJDpnrK38HzfVgxx8UPPUBYsFIiJudjSvv8mwolHvv8g (원본: 요청 실패: https://lh6.googleusercontent.com/Zzu2KLaDUjJnNuCNGFUu1nFbYs0XAu8ukee-0zf_xGBJfhcSTqZqFULmNn5dWNeK8ebSx4tdGfFM0Ybk__s_bXCl4rz_Hz_LnVHI-WGNFkdJDpnrK38HzfVgxx8UPPUBYsFIiJudjSvv8mwolHvv8g (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh6.googleusercontent.com%2FZzu2KLaDUjJnNuCNGFUu1nFbYs0XAu8ukee-0zf_xGBJfhcSTqZqFULmNn5dWNeK8ebSx4tdGfFM0Ybk__s_bXCl4rz_Hz_LnVHI-WGNFkdJDpnrK38HzfVgxx8UPPUBYsFIiJudjSvv8mwolHvv8g&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh5.googleusercontent.com/RS0jO--bOucAIOQ9Fzf3J6qlI8Pcgeyc5Sfq6W7EZ_moeSZ-dM5dzqGGzhs_9l_CMbHqgyeJ6r7t764K5JUfqnGoq5kDWxGS-fGTOM5DWonAZbLD_UUszyJa8umNse3zo_bjlQ_DSduhy6zZIWRKvA",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh5.googleusercontent.com/RS0jO--bOucAIOQ9Fzf3J6qlI8Pcgeyc5Sfq6W7EZ_moeSZ-dM5dzqGGzhs_9l_CMbHqgyeJ6r7t764K5JUfqnGoq5kDWxGS-fGTOM5DWonAZbLD_UUszyJa8umNse3zo_bjlQ_DSduhy6zZIWRKvA (원본: 요청 실패: https://lh5.googleusercontent.com/RS0jO--bOucAIOQ9Fzf3J6qlI8Pcgeyc5Sfq6W7EZ_moeSZ-dM5dzqGGzhs_9l_CMbHqgyeJ6r7t764K5JUfqnGoq5kDWxGS-fGTOM5DWonAZbLD_UUszyJa8umNse3zo_bjlQ_DSduhy6zZIWRKvA (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/web/20230208183031id_/https://lh5.googleusercontent.com/RS0jO--bOucAIOQ9Fzf3J6qlI8Pcgeyc5Sfq6W7EZ_moeSZ-dM5dzqGGzhs_9l_CMbHqgyeJ6r7t764K5JUfqnGoq5kDWxGS-fGTOM5DWonAZbLD_UUszyJa8umNse3zo_bjlQ_DSduhy6zZIWRKvA (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh6.googleusercontent.com/833g_ckAI0KG_1HSfi4q0AkfozXeiibmf2hhJw_TdK41totEkbh2UkMOmyA6qTTnyPOttpdqSpnwtnkgr2gZrc2eLzWMEMBhYzgVO6guimLf3vwD9XyISpTkQJeHMyicc2Q-CuQ_dYES-JDHw1LkvA",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh6.googleusercontent.com/833g_ckAI0KG_1HSfi4q0AkfozXeiibmf2hhJw_TdK41totEkbh2UkMOmyA6qTTnyPOttpdqSpnwtnkgr2gZrc2eLzWMEMBhYzgVO6guimLf3vwD9XyISpTkQJeHMyicc2Q-CuQ_dYES-JDHw1LkvA (원본: 요청 실패: https://lh6.googleusercontent.com/833g_ckAI0KG_1HSfi4q0AkfozXeiibmf2hhJw_TdK41totEkbh2UkMOmyA6qTTnyPOttpdqSpnwtnkgr2gZrc2eLzWMEMBhYzgVO6guimLf3vwD9XyISpTkQJeHMyicc2Q-CuQ_dYES-JDHw1LkvA (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Flh6.googleusercontent.com%2F833g_ckAI0KG_1HSfi4q0AkfozXeiibmf2hhJw_TdK41totEkbh2UkMOmyA6qTTnyPOttpdqSpnwtnkgr2gZrc2eLzWMEMBhYzgVO6guimLf3vwD9XyISpTkQJeHMyicc2Q-CuQ_dYES-JDHw1LkvA&output=json&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode&filter=statuscode%3A200&collapse=digest (<urlopen error [WinError 10060] 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다>))"
+        },
+        {
+          "source_url": "https://lh4.googleusercontent.com/EVTt3s5mA3W90KW1BDm840oA65fEM0NVyl7JyXzY5Q3YADteoDaqayox5C1ZsMVmNI1e6PLz6f23xphzfQ6aZ6KgjRCIYK7lFuL7GnHiOnzbW1MN18J9YWpy8QEgjo9p8fTAu4O3gXyjcChOOijd_w",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh4.googleusercontent.com/EVTt3s5mA3W90KW1BDm840oA65fEM0NVyl7JyXzY5Q3YADteoDaqayox5C1ZsMVmNI1e6PLz6f23xphzfQ6aZ6KgjRCIYK7lFuL7GnHiOnzbW1MN18J9YWpy8QEgjo9p8fTAu4O3gXyjcChOOijd_w (원본: 요청 실패: https://lh4.googleusercontent.com/EVTt3s5mA3W90KW1BDm840oA65fEM0NVyl7JyXzY5Q3YADteoDaqayox5C1ZsMVmNI1e6PLz6f23xphzfQ6aZ6KgjRCIYK7lFuL7GnHiOnzbW1MN18J9YWpy8QEgjo9p8fTAu4O3gXyjcChOOijd_w (HTTP Error 404: Not Found); 보관본: 요청 실패: https://web.archive.org/web/20230208183031id_/https://lh4.googleusercontent.com/EVTt3s5mA3W90KW1BDm840oA65fEM0NVyl7JyXzY5Q3YADteoDaqayox5C1ZsMVmNI1e6PLz6f23xphzfQ6aZ6KgjRCIYK7lFuL7GnHiOnzbW1MN18J9YWpy8QEgjo9p8fTAu4O3gXyjcChOOijd_w (<urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>))"
+        }
+      ]
+    },
+    {
+      "board_id": 16,
+      "feed_id": 1753399,
+      "type": "image",
+      "items": [
+        {
+          "source_url": "https://lh3.googleusercontent.com/gizEMkFaZPDogegQyUOUQhGg6LoadmkUdqxCvQItsF6PaMtxAuBMYhDTumAx9_isZV4kX5FiMi38n313F_GqdH7Xp29GD1SnEK7yds1yUK5Dfj1NgQsh1udBQO7kxJ93ToRfjCyFBshzz_b42tzvdA",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh3.googleusercontent.com/gizEMkFaZPDogegQyUOUQhGg6LoadmkUdqxCvQItsF6PaMtxAuBMYhDTumAx9_isZV4kX5FiMi38n313F_GqdH7Xp29GD1SnEK7yds1yUK5Dfj1NgQsh1udBQO7kxJ93ToRfjCyFBshzz_b42tzvdA (원본: 요청 실패: https://lh3.googleusercontent.com/gizEMkFaZPDogegQyUOUQhGg6LoadmkUdqxCvQItsF6PaMtxAuBMYhDTumAx9_isZV4kX5FiMi38n313F_GqdH7Xp29GD1SnEK7yds1yUK5Dfj1NgQsh1udBQO7kxJ93ToRfjCyFBshzz_b42tzvdA (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        },
+        {
+          "source_url": "https://lh3.googleusercontent.com/ynSLgVIh7JCu8e8va32fNBjcJ-mJjJAKqbBCqaRfW2vDEs-TziPtVGbJ4glF4paMGly62nyr3xhICbY0H0U18uJ0zf71zm3qCFoeB6a8UqmdBTMQBlLOo0G0HlCcIt5wQKfFTkEf4DpQwvfUQk3zjGo",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh3.googleusercontent.com/ynSLgVIh7JCu8e8va32fNBjcJ-mJjJAKqbBCqaRfW2vDEs-TziPtVGbJ4glF4paMGly62nyr3xhICbY0H0U18uJ0zf71zm3qCFoeB6a8UqmdBTMQBlLOo0G0HlCcIt5wQKfFTkEf4DpQwvfUQk3zjGo (원본: 요청 실패: https://lh3.googleusercontent.com/ynSLgVIh7JCu8e8va32fNBjcJ-mJjJAKqbBCqaRfW2vDEs-TziPtVGbJ4glF4paMGly62nyr3xhICbY0H0U18uJ0zf71zm3qCFoeB6a8UqmdBTMQBlLOo0G0HlCcIt5wQKfFTkEf4DpQwvfUQk3zjGo (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        },
+        {
+          "source_url": "https://lh6.googleusercontent.com/RH9vRs5GjFPtaoPxMfs-eHJ9fmvEG7MQUcrnqyEEi9tkPNirRHG-l2qsLQg8n4YpbWCjAgTETB8nTwOQDSpSu-GyVQKFdDsLntq5FulT4zBOZBuVLRQYGP2pl1PMAodGFO4GaoqHX0kJNjafmLN_K5s",
+          "error": "실시간 원본 및 Internet Archive 요청 실패: https://lh6.googleusercontent.com/RH9vRs5GjFPtaoPxMfs-eHJ9fmvEG7MQUcrnqyEEi9tkPNirRHG-l2qsLQg8n4YpbWCjAgTETB8nTwOQDSpSu-GyVQKFdDsLntq5FulT4zBOZBuVLRQYGP2pl1PMAodGFO4GaoqHX0kJNjafmLN_K5s (원본: 요청 실패: https://lh6.googleusercontent.com/RH9vRs5GjFPtaoPxMfs-eHJ9fmvEG7MQUcrnqyEEi9tkPNirRHG-l2qsLQg8n4YpbWCjAgTETB8nTwOQDSpSu-GyVQKFdDsLntq5FulT4zBOZBuVLRQYGP2pl1PMAodGFO4GaoqHX0kJNjafmLN_K5s (HTTP Error 404: Not Found); 보관본: Internet Archive 보관본 없음)"
+        }
+      ]
+    }
+  ],
   "image_storage": {
-    "mode": "external-board-sharded",
+    "mode": "external-board-header-common",
     "base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main",
     "directory": "assets",
-    "reference_count": 7019,
-    "unique_image_count": 4640,
-    "unique_bytes": 2604147680
-  },
-  "external_media": {
-    "group_name": "공식 미디어",
-    "board_count": 2,
-    "archived_count": 250,
-    "asset_base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main"
+    "reference_count": 7020,
+    "unique_image_count": 6295,
+    "unique_bytes": 3034243890,
+    "common_asset_count": 34,
+    "post_asset_count": 6261
   },
   "external_media_assets": {
     "group_name": "공식 미디어",
-    "board_count": 2,
-    "archived_count": 206,
+    "board_count": 4,
+    "archived_count": 458,
     "asset_base_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main"
   }
 }

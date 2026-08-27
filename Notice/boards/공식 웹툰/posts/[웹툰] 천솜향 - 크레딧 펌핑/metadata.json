@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1575810,
   "folder": "[웹툰] 천솜향 - 크레딧 펌핑",
-  "asset_folder": "[웹툰] 천솜향 - 크레딧 펌핑",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 천솜향 - 크레딧 펌핑/index.html",
   "title": "[웹툰] 천솜향 - 크레딧 펌핑",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T15:05:19+09:00",
-  "updated_at": "2023-02-15T15:05:19+09:00",
+  "created_at": "2023-02-15T15:05:19",
+  "updated_at": "2023-02-15T15:05:19",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575810",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMg/MDAxNjc2NDQxMTEzNDI0.ET0D5aBP9Vc09IJ0laRkveajXSlOfUa1CWkYb7ix5ikg.hQxUH_VaaTNv4wdkNpi6kfjWjXuQjnI88-36PTALtoYg.PNG/200408_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_4%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMg/MDAxNjc2NDQxMTEzNDI0.ET0D5aBP9Vc09IJ0laRkveajXSlOfUa1CWkYb7ix5ikg.hQxUH_VaaTNv4wdkNpi6kfjWjXuQjnI88-36PTALtoYg.PNG/200408_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_4%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1575810-1/e9589ccea4679b3f5bc3c409566655d41247f0eff24d76f221256b723c2aceab.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575810-1/e9589ccea4679b3f5bc3c409566655d41247f0eff24d76f221256b723c2aceab.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575810-1/e9589ccea4679b3f5bc3c409566655d41247f0eff24d76f221256b723c2aceab.png",
+      "bytes": 1824739,
+      "sha256": "e9589ccea4679b3f5bc3c409566655d41247f0eff24d76f221256b723c2aceab",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTMg/MDAxNjc2NDQxMTEzNDI0.ET0D5aBP9Vc09IJ0laRkveajXSlOfUa1CWkYb7ix5ikg.hQxUH_VaaTNv4wdkNpi6kfjWjXuQjnI88-36PTALtoYg.PNG/200408_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_4%ED%99%94.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 천솜향 - 크레딧 펌핑/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%B2%9C%EC%86%9C%ED%96%A5%20-%20%ED%81%AC%EB%A0%88%EB%94%A7%20%ED%8E%8C%ED%95%91/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%B2%9C%EC%86%9C%ED%96%A5%20-%20%ED%81%AC%EB%A0%88%EB%94%A7%20%ED%8E%8C%ED%95%91/1.png",
-      "bytes": 1824739
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "aa920928a050761c034bf7544e24db90d6ebe7e5378c925066953ed24c2df677"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "bbbc8606ee3d57000d1cbb0aea30dcd7bdd9778b2ef0aa602fdafac85fa2befc",
+  "localized_body_sha256": "000b3d9937423b2c76ac9589d78abd75d6a6571eb882863dec95d916e75d4071"
 }

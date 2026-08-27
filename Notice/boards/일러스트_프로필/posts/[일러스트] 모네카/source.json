@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T12:03:52",
     "updated_at": "2023-03-10T12:03:52",
-    "read_count": 108,
+    "read_count": 113,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 모네카/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjcy/MDAxNjc4MzY0MzQ0OTkz.46jPOn5-ZEpH7fhz1SsLaXTD4I8hdZuYTQYdfNTf-vUg.pQPUL7sX5CnIKePir752EeLY91pxcwX6yfLwVWCvoVQg.PNG/%EB%AA%A8%EB%84%A4%EC%B9%B4.png",
-        "asset_path": "assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/50/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjcy/MDAxNjc4MzY0MzQ0OTkz.46jPOn5-ZEpH7fhz1SsLaXTD4I8hdZuYTQYdfNTf-vUg.pQPUL7sX5CnIKePir752EeLY91pxcwX6yfLwVWCvoVQg.PNG/%EB%AA%A8%EB%84%A4%EC%B9%B4.png",
+        "asset_path": "assets/30-illustration-profile/1674949-1/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674949-1/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1674949-1/501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957.png",
         "bytes": 1795448,
         "sha256": "501bfeb17cd91bed601a342f31a3c7dbc184ef16172b67b188dfaa98b8bc8957",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 3695575,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 전진출격, 시동 걸었습니다~",
+    "folder": "[웹툰] ZL100 - 전진출격, 시동 걸었습니다~",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 전진출격, 시동 걸었습니다~",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-03-06T14:00:31+09:00",
-    "updated_at": "2024-03-06T14:22:04+09:00",
-    "view_count": 2523,
+    "created_at": "2024-03-06T14:00:31",
+    "updated_at": "2024-03-06T14:22:04",
+    "read_count": 2552,
     "comment_count": 4,
     "buff_count": 37,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/hXxW6lo.jpeg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HR6WJH2PEKXJ08ZPX12DJMGB\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":278,\"sk\":0}}]},\"components\":[{\"id\":\"SE-1a7b0481-5214-494d-a130-4116aa35ca4a\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-07e77a9b-e6ea-4f65-8396-6bef674ef27b\",\"nodes\":[{\"id\":\"SE-a0e8278b-3814-4735-bc31-c1ea1ca57edf\",\"src\":\"https://i.imgur.com/ovEwnkO.jpg\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/ovEwnkO.jpg\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":472,\"fileName\":\"ovEwnkO.jpg\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-aef5d991-7b13-4ec4-a1c1-0047621b2821\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"},{\"id\":\"SE-23a6c59a-a35d-4018-a2a0-61eaa83e52c4\",\"nodes\":[{\"id\":\"SE-9653a5fe-e6dd-4455-a00b-ff123884db2a\",\"src\":\"https://i.imgur.com/Bg0mwAD.jpeg\",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"internalResource\":false,\"represent\":false,\"path\":\"/Bg0mwAD.jpeg\",\"domain\":\"https://i.imgur.com\",\"width\":840,\"height\":1470,\"fileName\":\"Bg0mwAD.jpeg\",\"fileSize\":0,\"@ctype\":\"imageNode\"},{\"id\":\"SE-ea6e42cb-775a-452e-93b2-eeab41b97a9c\",\"value\":\" \",\"style\":{\"fontColor\":\"#000000\",\"fontFamily\":\"system\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"},{\"id\":\"SE-fc34f3fc-409a-4cc1-95fb-c8f381f7022d\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/hXxW6lo.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/hXxW6lo.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":630,\"originalWidth\":960,\"originalHeight\":720,\"fileName\":\"hXxW6lo.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8a5ca9f1-db2c-43e0-a256-e5229e0cf65b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-837ee100-0455-4fcb-87c1-2a703cd60003\",\"nodes\":[{\"id\":\"SE-ece0d434-ac9a-4965-829f-70c49f5dd104\",\"value\":\"\",\"style\":{\"fontColor\":\"#000000\",\"fontSizeCode\":\"fs11\",\"italic\":false,\"@ctype\":\"nodeStyle\"},\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3695575",
+    "local_url": "posts/[웹툰] ZL100 - 전진출격, 시동 걸었습니다~/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/ovEwnkO.jpg"
+        "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "bytes": 206990,
+        "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/Bg0mwAD.jpeg"
+        "source_url": "https://i.imgur.com/Bg0mwAD.jpeg",
+        "resolved_source_url": "https://i.imgur.com/Bg0mwAD.jpeg",
+        "asset_path": "assets/24-official-webtoon/3695575-2/4f6472ba236771e3ccbd36620837c5bcbfb14605b7c534a1be4f1065d3989593.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3695575-2/4f6472ba236771e3ccbd36620837c5bcbfb14605b7c534a1be4f1065d3989593.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3695575-2/4f6472ba236771e3ccbd36620837c5bcbfb14605b7c534a1be4f1065d3989593.jpg",
+        "bytes": 298817,
+        "sha256": "4f6472ba236771e3ccbd36620837c5bcbfb14605b7c534a1be4f1065d3989593",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://i.imgur.com/hXxW6lo.jpeg"
+        "source_url": "https://i.imgur.com/hXxW6lo.jpeg",
+        "resolved_source_url": "https://i.imgur.com/hXxW6lo.jpeg",
+        "asset_path": "assets/24-official-webtoon/3695575-3/209661783aa567353bd4c2566655c08885fa2d30bb4d69d11db63e445eebb17b.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3695575-3/209661783aa567353bd4c2566655c08885fa2d30bb4d69d11db63e445eebb17b.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3695575-3/209661783aa567353bd4c2566655c08885fa2d30bb4d69d11db63e445eebb17b.jpg",
+        "bytes": 60154,
+        "sha256": "209661783aa567353bd4c2566655c08885fa2d30bb4d69d11db63e445eebb17b",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3695575",
-    "title_folder": "[웹툰] ZL100 - 전진출격, 시동 걸었습니다~"
+    "image_count": 3,
+    "source_body_sha256": "8672c6ac1435440c80d6cacf22a93aeae59e027ae02e109dedd249c46c22ba32",
+    "localized_body_sha256": "8672c6ac1435440c80d6cacf22a93aeae59e027ae02e109dedd249c46c22ba32",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1a7b0481-5214-494d-a130-4116aa35ca4a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-07e77a9b-e6ea-4f65-8396-6bef674ef27b\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a0e8278b-3814-4735-bc31-c1ea1ca57edf\", \"src\" : \"https://i.imgur.com/ovEwnkO.jpg\", \"originalWidth\" : \"840\", \"originalHeight\" : \"472\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/ovEwnkO.jpg\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-system  se-style-unset \" id=\"SE-aef5d991-7b13-4ec4-a1c1-0047621b2821\"> </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-23a6c59a-a35d-4018-a2a0-61eaa83e52c4\"><span class=\"se-ff-system se-fs-fs11 se-inline-image\">\n<a href=\"#\" class=\"se-module se-module-image __se_image_link __se_link\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-9653a5fe-e6dd-4455-a00b-ff123884db2a\", \"src\" : \"https://i.imgur.com/Bg0mwAD.jpeg\", \"originalWidth\" : \"840\", \"originalHeight\" : \"1470\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n  <img class=\"se-inline-image-resource\" src=\"https://i.imgur.com/Bg0mwAD.jpeg\" alt=\"\" style=\"max-width: 840px\" />\n</a>\n</span><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-system  se-style-unset \" id=\"SE-ea6e42cb-775a-452e-93b2-eeab41b97a9c\"> </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-fc34f3fc-409a-4cc1-95fb-c8f381f7022d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-fc34f3fc-409a-4cc1-95fb-c8f381f7022d\", \"src\" : \"https://i.imgur.com/hXxW6lo.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"720\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/hXxW6lo.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8a5ca9f1-db2c-43e0-a256-e5229e0cf65b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-837ee100-0455-4fcb-87c1-2a703cd60003\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-  se-style-unset \" id=\"SE-ece0d434-ac9a-4965-829f-70c49f5dd104\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

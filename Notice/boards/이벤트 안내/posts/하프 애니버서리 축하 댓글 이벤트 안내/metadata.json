@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2023-08-09T16:00:34",
   "updated_at": "2023-08-09T16:00:34",
-  "read_count": 11285,
+  "read_count": 11292,
   "comment_count": 1244,
   "buff_count": 12,
   "nerf_count": 1,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/LHYqAMe.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/b1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/2555949-1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg",
       "bytes": 338068,
       "sha256": "b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35",
       "content_type": "image/jpeg",
-      "asset_path": "assets/16-event-guide/b1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/b1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/2555949-1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/2555949-1/b1813412a57aed1292d934895ff19c5f9cdecaa4e83af3b73a32caa6f965aa35.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "91510ceffb38cfd753fc8c426db8ac7c6dc5d04022c7720577829ae910a5bc98",
-  "localized_body_sha256": "37182311b0c22eff871cc0b95d6b8676a06fc8f0433a7d664504c8ef2c4d5843",
+  "localized_body_sha256": "bf43554ba4407f8b8d1ebb9dfa84134f218ceb8882408e76f38d22034d9d94bf",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

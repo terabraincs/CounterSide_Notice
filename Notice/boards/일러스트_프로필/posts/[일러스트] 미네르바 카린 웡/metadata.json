@@ -16,21 +16,23 @@
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjdfMjU0/MDAxNjgyNTgyNDA3NTI2.aIz1AgjjhK2sUw-CuzojDOyNcbQ-epWinuopbguU1Vsg.Qo3YU_yZ9mnT7yLiXaN4VO0sApxCQ8c_sujiSAMewzQg.PNG/%EC%B9%B4%EB%A6%B0_%EC%9B%A1_%EA%B0%81%EC%84%B1.png",
-      "asset_path": "assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/e0/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjdfMjU0/MDAxNjgyNTgyNDA3NTI2.aIz1AgjjhK2sUw-CuzojDOyNcbQ-epWinuopbguU1Vsg.Qo3YU_yZ9mnT7yLiXaN4VO0sApxCQ8c_sujiSAMewzQg.PNG/%EC%B9%B4%EB%A6%B0_%EC%9B%A1_%EA%B0%81%EC%84%B1.png",
+      "asset_path": "assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1878299-1/e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428.png",
       "bytes": 1370373,
       "sha256": "e0e2c1ac39ed32bfdb373a5fc436dd26fc2862c855feaf3290a3f0544a1dc428",
       "content_type": "image/png",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "external_embed_count": 0,
   "link_card_count": 0,
   "source_body_sha256": "23b7075575025930c0f2a10f68ed194bbda763147797245213747f88896f0bff",
-  "localized_body_sha256": "033a24fba75f19555ed4eed148137874630e8bba79904531145d06ae44f3061c"
+  "localized_body_sha256": "50270a25b95d62ca390342f91c14e0c9e708c093ee4c5e6e06ec703638aa2acc"
 }

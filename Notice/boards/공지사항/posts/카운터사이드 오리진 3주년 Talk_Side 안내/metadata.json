@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2026-02-05T17:00:14",
   "updated_at": "2026-02-06T20:20:23",
-  "read_count": 625,
+  "read_count": 637,
   "comment_count": 1,
   "buff_count": 2,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyNjAyMDVfMTU0/MDAxNzcwMjc2ODUwNDYw.w7WUTcsPZvazsHOaGqJlbu9GUS4hcY5HgcrurCpqtPMg.Qz92SJl23pQBlEAAvihK4jTtKhE9v0PEtcVkPEez0Ywg.PNG/960x540.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/71/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/7267479-1/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png",
       "bytes": 634328,
       "sha256": "71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252",
       "content_type": "image/png",
-      "asset_path": "assets/00-shared/71/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/71/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/11-notice/7267479-1/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/7267479-1/71025a815aba969787bfb659a918a5da818401629309045803dc0f5c69e85252.png",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "ae97c0eba435a8e707a410e7a9ce74e4825c0676015a710eee3fbf8eab69ba53",
-  "localized_body_sha256": "4f4ec7d01b68701a4e4785bffbbc7dfe739ce5c8084500b323e548273ba5bc0e",
+  "localized_body_sha256": "4a126bc9b91f29aeeabc09a26012e1fce4e91524efe30f6daec39df985acd327",
   "group_name": "공지사항",
   "board_folder": "공지사항",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

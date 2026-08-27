@@ -7,7 +7,7 @@
   "author": "GM 시그마",
   "created_at": "2023-02-09T04:40:28",
   "updated_at": "2023-02-09T06:09:57",
-  "read_count": 2602,
+  "read_count": 2608,
   "comment_count": 6,
   "buff_count": 1,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTIw/MDAxNjc1ODgyMjExMTE4.QShJrXBY9o-7jkS_MxoLxaJ9SutEBdHxzDIn4eyzyskg.3OMxOwYt2CGCzWVHQXX87caCFhuDMwFO-RIZdwKE0D0g.JPEG/800X450.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/1546124-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
       "bytes": 91999,
       "sha256": "a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a",
       "content_type": "image/jpeg",
-      "asset_path": "assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/12-update-maintenance/1546124-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/1546124-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "d4995d92226bf90b94ed083a36bba040c436656567e970dfe182d15a9c297074",
-  "localized_body_sha256": "8708648152f06fe413aa8e91d758aca980c31ea935385eb9b42d549bf16c5651",
+  "localized_body_sha256": "f489ee74ae8890b0f9f9829eecbe7357949cd2f2585818395602f18c72594e65",
   "group_name": "공지사항",
   "board_folder": "업데이트&점검",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

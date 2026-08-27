@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-09-15T10:00:32",
   "updated_at": "2024-09-15T10:00:32",
-  "read_count": 1490,
+  "read_count": 1494,
   "comment_count": 1,
   "buff_count": 10,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/Vrc1cvw.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png",
       "bytes": 670222,
       "sha256": "acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a",
       "content_type": "image/png",
-      "asset_path": "assets/16-event-guide/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/00-shared/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ac/acd5f65ecf1e3f7148b1167d5965348bdd654f5957bc63daf69ae7d510157a3a.png",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "42e883ea6c3fd96eabde8f31951a8027e600a752d386f949d62f9692e99de485",
-  "localized_body_sha256": "50d0784e7c5e3e4ab780a3dd21826ed76654efbda4ea40b6521fd2e8a49a5e61",
+  "localized_body_sha256": "f9c5c0400ba75bda5fb595629e4caaf11fb011390046cab93ac6d61a50e38fda",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

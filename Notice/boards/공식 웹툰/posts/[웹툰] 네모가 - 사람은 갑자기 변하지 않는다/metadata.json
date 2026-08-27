@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576566,
   "folder": "[웹툰] 네모가 - 사람은 갑자기 변하지 않는다",
-  "asset_folder": "[웹툰] 네모가 - 사람은 갑자기 변하지 않는다",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 사람은 갑자기 변하지 않는다/index.html",
   "title": "[웹툰] 네모가 - 사람은 갑자기 변하지 않는다",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:30:53+09:00",
-  "updated_at": "2023-02-15T17:30:53+09:00",
+  "created_at": "2023-02-15T17:30:53",
+  "updated_at": "2023-02-15T17:30:53",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576566",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjY5/MDAxNjc2NDQ5ODQyMTgy.H1-WyWd6N_gG1NAX6Cj5IF9RNjuW08j0ch5-ymw4xLsg.7weWjz2m278qquzPFtTT4jIw65Hebq_6IKrrGyqr92sg.PNG/%EB%84%A4%EB%AA%A8%EA%B0%801%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjY5/MDAxNjc2NDQ5ODQyMTgy.H1-WyWd6N_gG1NAX6Cj5IF9RNjuW08j0ch5-ymw4xLsg.7weWjz2m278qquzPFtTT4jIw65Hebq_6IKrrGyqr92sg.PNG/%EB%84%A4%EB%AA%A8%EA%B0%801%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1576566-1/026bb2e7ef2445aa8f06586a6ef5206a242a090bee7201e9e11582bf4f0e8938.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576566-1/026bb2e7ef2445aa8f06586a6ef5206a242a090bee7201e9e11582bf4f0e8938.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576566-1/026bb2e7ef2445aa8f06586a6ef5206a242a090bee7201e9e11582bf4f0e8938.png",
+      "bytes": 726640,
+      "sha256": "026bb2e7ef2445aa8f06586a6ef5206a242a090bee7201e9e11582bf4f0e8938",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjY5/MDAxNjc2NDQ5ODQyMTgy.H1-WyWd6N_gG1NAX6Cj5IF9RNjuW08j0ch5-ymw4xLsg.7weWjz2m278qquzPFtTT4jIw65Hebq_6IKrrGyqr92sg.PNG/%EB%84%A4%EB%AA%A8%EA%B0%801%ED%99%94.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 사람은 갑자기 변하지 않는다/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%82%AC%EB%9E%8C%EC%9D%80%20%EA%B0%91%EC%9E%90%EA%B8%B0%20%EB%B3%80%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%EB%8B%A4/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%EC%82%AC%EB%9E%8C%EC%9D%80%20%EA%B0%91%EC%9E%90%EA%B8%B0%20%EB%B3%80%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%EB%8B%A4/1.png",
-      "bytes": 726640
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "0269be82ac9f4a5a76b198f2d4bd906ba1c0c4b3b8c93675cdc57193131cfbae"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "8d8700d05c450a960360a1ca5dd85f2815ab2d83fe730a1a32e1058f3d55c631",
+  "localized_body_sha256": "6348198466e26fcca697465c9ecc5eba1c2894433d1edc6aafe00cd2c900e51c"
 }

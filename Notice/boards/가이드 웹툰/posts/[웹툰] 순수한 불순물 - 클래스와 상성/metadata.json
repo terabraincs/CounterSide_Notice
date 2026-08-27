@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 23,
   "board_name": "가이드 웹툰",
   "board_folder": "가이드 웹툰",
   "feed_id": 1544109,
   "folder": "[웹툰] 순수한 불순물 - 클래스와 상성",
-  "asset_folder": "[웹툰] 순수한 불순물 - 클래스와 상성",
   "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 클래스와 상성/index.html",
   "title": "[웹툰] 순수한 불순물 - 클래스와 상성",
   "author": "GM 오르카",
-  "created_at": "2023-02-08T18:27:07+09:00",
-  "updated_at": "2023-02-08T18:27:07+09:00",
+  "created_at": "2023-02-08T18:27:07",
+  "updated_at": "2023-02-08T18:27:07",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544109",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfOTQg/MDAxNjc1ODQ4NDA4OTQ4.UlqHTVMJIQybDcEcbIXy_IbICKYBquTG9mqfEZkb4ycg.B7A8H2MWaRpZKf_nDBXi6m9sebe5Kx2Lr6mqVb075LQg.JPEG/7%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfOTQg/MDAxNjc1ODQ4NDA4OTQ4.UlqHTVMJIQybDcEcbIXy_IbICKYBquTG9mqfEZkb4ycg.B7A8H2MWaRpZKf_nDBXi6m9sebe5Kx2Lr6mqVb075LQg.JPEG/7%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544109-1/e86793c509221e14e2e83d0c6ced7187b29ffce4d12897b0307696d57e0ab6af.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544109-1/e86793c509221e14e2e83d0c6ced7187b29ffce4d12897b0307696d57e0ab6af.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544109-1/e86793c509221e14e2e83d0c6ced7187b29ffce4d12897b0307696d57e0ab6af.jpg",
+      "bytes": 187585,
+      "sha256": "e86793c509221e14e2e83d0c6ced7187b29ffce4d12897b0307696d57e0ab6af",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfOTQg/MDAxNjc1ODQ4NDA4OTQ4.UlqHTVMJIQybDcEcbIXy_IbICKYBquTG9mqfEZkb4ycg.B7A8H2MWaRpZKf_nDBXi6m9sebe5Kx2Lr6mqVb075LQg.JPEG/7%ED%99%94%EC%84%B8%EB%A1%9C.jpg?type=w1678",
-      "asset_path": "KOR/가이드 웹툰/[웹툰] 순수한 불순물 - 클래스와 상성/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80%20%EC%83%81%EC%84%B1/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80%20%EC%83%81%EC%84%B1/1.jpg",
-      "bytes": 187585
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "3ed5d01565c244cf1fb8121bad6926862739081574e9187af37c0e21379c5b3e"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "1055b247461c4a2a783adfab1ff4597c1b1f601c04543eb6f7919ad502b15d5a",
+  "localized_body_sha256": "aaa2da200a3a9ac31a5d151dfc481674190ecd952ef02ece6fa7f39f6a2f52cf"
 }

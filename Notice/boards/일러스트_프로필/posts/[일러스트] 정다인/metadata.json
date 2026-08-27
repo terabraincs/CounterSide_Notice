@@ -16,21 +16,23 @@
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjE0/MDAxNjc4MzcxNjcyNDgx.xvjesCSrry82NGAeUTT0jk1aiaSSlct36XEdocTYVD8g.xUSMiR5ILtaovqJCVXk9RXsLs8DVLORMJIoGYuPOxf8g.PNG/%EC%A0%95%EB%8B%A4%EC%9D%B8.png",
-      "asset_path": "assets/30-illustration-profile/89/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/89/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/89/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjE0/MDAxNjc4MzcxNjcyNDgx.xvjesCSrry82NGAeUTT0jk1aiaSSlct36XEdocTYVD8g.xUSMiR5ILtaovqJCVXk9RXsLs8DVLORMJIoGYuPOxf8g.PNG/%EC%A0%95%EB%8B%A4%EC%9D%B8.png",
+      "asset_path": "assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675559-1/8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9.png",
       "bytes": 805661,
       "sha256": "8908aeb30e4f957a1c89ceb2dc483809ed6daaa0bc3a925b51f50c876115e4a9",
       "content_type": "image/png",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "external_embed_count": 0,
   "link_card_count": 0,
   "source_body_sha256": "abd141e1196c648fcfdce8e6dacfd3527714768d83aec877095cd35f9ff16518",
-  "localized_body_sha256": "cfd1a956bdea06613dce1d845ab7e94f055cf087b75e9b836c9e4e115f512337"
+  "localized_body_sha256": "f5e2ed1d601475b150edb62874102c493035b3c39a0162728792f6da1ebbda80"
 }

@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576866,
   "folder": "[웹툰] WINDY - 범인은 누구냐",
-  "asset_folder": "[웹툰] WINDY - 범인은 누구냐",
   "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 범인은 누구냐/index.html",
   "title": "[웹툰] WINDY - 범인은 누구냐",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T18:16:24+09:00",
-  "updated_at": "2023-02-15T18:16:24+09:00",
+  "created_at": "2023-02-15T18:16:24",
+  "updated_at": "2023-02-15T18:16:24",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576866",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk1/MDAxNjc2NDUyNTM4MTc0.TBKICKGWw2K366Shy2rasQgWcjTsAmxyRZqNv-NctQsg.cHwao0WdFK0gdSXN7jCnBOm1w-hEDP_FXR5CgxWuJUYg.PNG/8%ED%99%94%EC%88%98%EC%A0%95220803PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk1/MDAxNjc2NDUyNTM4MTc0.TBKICKGWw2K366Shy2rasQgWcjTsAmxyRZqNv-NctQsg.cHwao0WdFK0gdSXN7jCnBOm1w-hEDP_FXR5CgxWuJUYg.PNG/8%ED%99%94%EC%88%98%EC%A0%95220803PNG.png",
+      "asset_path": "assets/24-official-webtoon/1576866-1/d4d7ad2aa0fe7a48067e83f34670064bf0fc7dc13366f2ea349bbc8f1809e1a1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576866-1/d4d7ad2aa0fe7a48067e83f34670064bf0fc7dc13366f2ea349bbc8f1809e1a1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576866-1/d4d7ad2aa0fe7a48067e83f34670064bf0fc7dc13366f2ea349bbc8f1809e1a1.png",
+      "bytes": 1548642,
+      "sha256": "d4d7ad2aa0fe7a48067e83f34670064bf0fc7dc13366f2ea349bbc8f1809e1a1",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk1/MDAxNjc2NDUyNTM4MTc0.TBKICKGWw2K366Shy2rasQgWcjTsAmxyRZqNv-NctQsg.cHwao0WdFK0gdSXN7jCnBOm1w-hEDP_FXR5CgxWuJUYg.PNG/8%ED%99%94%EC%88%98%EC%A0%95220803PNG.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] WINDY - 범인은 누구냐/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EB%B2%94%EC%9D%B8%EC%9D%80%20%EB%88%84%EA%B5%AC%EB%83%90/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EB%B2%94%EC%9D%B8%EC%9D%80%20%EB%88%84%EA%B5%AC%EB%83%90/1.png",
-      "bytes": 1548642
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "dfa24e18ac19e1559109dbe015cc8a1afb07cc9f91d167a3a2d7cb5188ba4bcd"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "3a40e834185215d173a4674362cd49ecd855bc42abf467ce6dc3457b78171d62",
+  "localized_body_sha256": "fd81c853cc55b26155878d3b975a21c071249c18cf4441cbe068e24b0dfae5da"
 }

@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576558,
   "folder": "[웹툰] 순수한 불순물 - 악령퇴치",
-  "asset_folder": "[웹툰] 순수한 불순물 - 악령퇴치",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 악령퇴치/index.html",
   "title": "[웹툰] 순수한 불순물 - 악령퇴치",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:28:56+09:00",
-  "updated_at": "2023-02-15T17:28:56+09:00",
+  "created_at": "2023-02-15T17:28:56",
+  "updated_at": "2023-02-15T17:28:56",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576558",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc0/MDAxNjc2NDQ5Njk4OTQ3.Btg7-4z5ebkebOm7OAgYAwTNx2Uk1XXaUebRltW1Ygwg.SHxM99Yo45BL6r9PryaoVRzPe6mIujBWYfGK-OCZv-cg.JPEG/size14.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc0/MDAxNjc2NDQ5Njk4OTQ3.Btg7-4z5ebkebOm7OAgYAwTNx2Uk1XXaUebRltW1Ygwg.SHxM99Yo45BL6r9PryaoVRzPe6mIujBWYfGK-OCZv-cg.JPEG/size14.jpg",
+      "asset_path": "assets/24-official-webtoon/1576558-1/1f392e2d980656a6939d332b0dfb8f3427b140f72ff84d327ae82c35339ec670.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576558-1/1f392e2d980656a6939d332b0dfb8f3427b140f72ff84d327ae82c35339ec670.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576558-1/1f392e2d980656a6939d332b0dfb8f3427b140f72ff84d327ae82c35339ec670.jpg",
+      "bytes": 170453,
+      "sha256": "1f392e2d980656a6939d332b0dfb8f3427b140f72ff84d327ae82c35339ec670",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTc0/MDAxNjc2NDQ5Njk4OTQ3.Btg7-4z5ebkebOm7OAgYAwTNx2Uk1XXaUebRltW1Ygwg.SHxM99Yo45BL6r9PryaoVRzPe6mIujBWYfGK-OCZv-cg.JPEG/size14.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 악령퇴치/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%95%85%EB%A0%B9%ED%87%B4%EC%B9%98/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%95%85%EB%A0%B9%ED%87%B4%EC%B9%98/1.jpg",
-      "bytes": 170453
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "488b548ee0b8dfc4a5875c8230f4247ebb63e363787276352c34d32e795b91c8"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7f3af2ee3090f8821d8ee0419c277e004e791ba16a3a0de9a209be8db63ac99a",
+  "localized_body_sha256": "05759f456bc52be2484d3529d91539b64987a81ebd6fc1e1d0e5bbb9a5bbfbfa"
 }

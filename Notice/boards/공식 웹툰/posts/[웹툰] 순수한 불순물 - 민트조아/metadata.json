@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576500,
   "folder": "[웹툰] 순수한 불순물 - 민트조아",
-  "asset_folder": "[웹툰] 순수한 불순물 - 민트조아",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 민트조아/index.html",
   "title": "[웹툰] 순수한 불순물 - 민트조아",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:21:45+09:00",
-  "updated_at": "2023-02-15T17:21:45+09:00",
+  "created_at": "2023-02-15T17:21:45",
+  "updated_at": "2023-02-15T17:21:45",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576500",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg",
+      "asset_path": "assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+      "bytes": 193023,
+      "sha256": "1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 민트조아/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EB%AF%BC%ED%8A%B8%EC%A1%B0%EC%95%84/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EB%AF%BC%ED%8A%B8%EC%A1%B0%EC%95%84/1.jpg",
-      "bytes": 193023
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "3658d6de808d4f460acf35150886810618a86320f06544e727708f6197497b9f"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "cc47e11920ff6bb32b45d665c00f18f812d8aae762faac4c86e987f88a838134",
+  "localized_body_sha256": "443464ad858aa91cf144fa783abdc75c6f33057bbdfecf68569e43c2660a4c37"
 }

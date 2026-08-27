@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 5468962,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] BLACHA - 함정",
+    "folder": "[웹툰] BLACHA - 함정",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] BLACHA - 함정",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2025-01-15T10:00:50+09:00",
-    "updated_at": "2025-01-15T10:00:50+09:00",
-    "view_count": 2263,
+    "created_at": "2025-01-15T10:00:50",
+    "updated_at": "2025-01-15T10:00:50",
+    "read_count": 2273,
     "comment_count": 4,
-    "buff_count": 25,
+    "buff_count": 26,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01JHJ5HWGVABPXV2ZYSG05HWFM\",\"components\":[{\"id\":\"SE-4df24f2e-c684-443b-bafb-ccad22e15a46\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/DeNjLjn.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/DeNjLjn.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"DeNjLjn.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-69f17478-fb69-44f6-9a95-5423effff749\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":2678049,\"width\":840,\"widthPercentage\":0,\"height\":1316,\"originalWidth\":1200,\"originalHeight\":1880,\"fileName\":\"카운터_사이드_4컷_017화.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"capture\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-7cbcd5e1-2206-4207-9c2f-2a66deb74a62\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":681564,\"width\":840,\"widthPercentage\":0,\"height\":672,\"originalWidth\":1200,\"originalHeight\":960,\"fileName\":\"017_짜라시.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"capture\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f7d668c2-d6d3-4843-8fee-f841e34bf6a7\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-e339a25d-7803-4011-97bb-efd794d26e46\",\"nodes\":[{\"id\":\"SE-912dea5a-b2b1-4c48-b7b6-a919b042efcd\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":97,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5468962",
+    "local_url": "posts/[웹툰] BLACHA - 함정/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/DeNjLjn.jpeg"
+        "source_url": "https://i.imgur.com/DeNjLjn.jpeg",
+        "resolved_source_url": "https://i.imgur.com/DeNjLjn.jpeg",
+        "asset_path": "assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13.jpg",
+        "bytes": 181780,
+        "sha256": "a1c026f5245e5ad2d778e626d4a53f8534648044963daeeae7ad94ca75900e13",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png",
+        "asset_path": "assets/24-official-webtoon/5468962-2/b72bb7d3792edb7711ba3ed985cf871a781481b1e9f46297114d2a765d73a26c.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/5468962-2/b72bb7d3792edb7711ba3ed985cf871a781481b1e9f46297114d2a765d73a26c.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/5468962-2/b72bb7d3792edb7711ba3ed985cf871a781481b1e9f46297114d2a765d73a26c.png",
+        "bytes": 2678049,
+        "sha256": "b72bb7d3792edb7711ba3ed985cf871a781481b1e9f46297114d2a765d73a26c",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png",
+        "asset_path": "assets/24-official-webtoon/5468962-3/99081526ffb989f7faa795f9c88d646046bdeb9ea818adb433dc031397e41c75.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/5468962-3/99081526ffb989f7faa795f9c88d646046bdeb9ea818adb433dc031397e41c75.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/5468962-3/99081526ffb989f7faa795f9c88d646046bdeb9ea818adb433dc031397e41c75.png",
+        "bytes": 681564,
+        "sha256": "99081526ffb989f7faa795f9c88d646046bdeb9ea818adb433dc031397e41c75",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/5468962",
-    "title_folder": "[웹툰] BLACHA - 함정"
+    "image_count": 3,
+    "source_body_sha256": "63b1a669bd447d634d8fb442ef6e780dd8b25946bc6f033c2666140b85c3bed9",
+    "localized_body_sha256": "63b1a669bd447d634d8fb442ef6e780dd8b25946bc6f033c2666140b85c3bed9",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4df24f2e-c684-443b-bafb-ccad22e15a46\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-4df24f2e-c684-443b-bafb-ccad22e15a46\", \"src\" : \"https://i.imgur.com/DeNjLjn.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/DeNjLjn.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-69f17478-fb69-44f6-9a95-5423effff749\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-69f17478-fb69-44f6-9a95-5423effff749\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"1880\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfNDcg/MDAxNzM2ODUwMzgxNzE1.AiiMJmp8pNcb-3KlxzvnLNDZ8kjTQdu9OZUhxAUfSIsg.YGZkgwIv0BEBNsTZbejbmPoWBRNiQRVJ7BTnSsQzKPsg.PNG/%EC%B9%B4%EC%9A%B4%ED%84%B0_%EC%82%AC%EC%9D%B4%EB%93%9C_4%EC%BB%B7_017%ED%99%94.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7cbcd5e1-2206-4207-9c2f-2a66deb74a62\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-7cbcd5e1-2206-4207-9c2f-2a66deb74a62\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"960\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTAxMTRfMTkz/MDAxNzM2ODUwMzgxNjg5.KlkygbbzBmIbu7iqDiKTcTqNNGLYnuX6IoEPaUeW1EMg.JXU3PKTP-ew4_ikWoeMZLm_TnQ9H256yR4Dd3VcxCjYg.PNG/017_%EC%A7%9C%EB%9D%BC%EC%8B%9C.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f7d668c2-d6d3-4843-8fee-f841e34bf6a7\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e339a25d-7803-4011-97bb-efd794d26e46\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-912dea5a-b2b1-4c48-b7b6-a919b042efcd\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

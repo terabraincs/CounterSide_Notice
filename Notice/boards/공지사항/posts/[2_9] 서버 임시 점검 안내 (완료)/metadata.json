@@ -7,7 +7,7 @@
   "author": "GM 시그마",
   "created_at": "2023-02-09T07:34:47",
   "updated_at": "2023-02-09T09:30:56",
-  "read_count": 4290,
+  "read_count": 4294,
   "comment_count": 12,
   "buff_count": 5,
   "nerf_count": 1,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDlfMTM2/MDAxNjc1ODk1NjY3MTY2.AM1kiTAqvHEX82ZpoPHQ2gCbhDT-upF6VTAT0j_7pvAg.JB-bCFByakgF8oklGcbrD2hulS_WUZhL0NILJo7Fi8Mg.JPEG/800X450.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/1546332-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
       "bytes": 91999,
       "sha256": "a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a",
       "content_type": "image/jpeg",
-      "asset_path": "assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a9/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/11-notice/1546332-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/1546332-1/a9020531dc22c7e5646c4665d59d2dc53f3ac476e2ff8c045d07d0d0495c5e3a.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "d21a796535cb084edef04c513a0a0b61b048906845f6fc252681a8d9315b4206",
-  "localized_body_sha256": "4bc855bdc2cc6cff3d693714e6cf2427b40fe026b44ea8c235cea94c697b92c4",
+  "localized_body_sha256": "4b143cb0200d075ffef16d2c4da38d3ea5c704590d6afe96dd2bed7c0f4d53b4",
   "group_name": "공지사항",
   "board_folder": "공지사항",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

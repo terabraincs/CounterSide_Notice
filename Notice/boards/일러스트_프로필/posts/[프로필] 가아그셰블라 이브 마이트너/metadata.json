@@ -16,21 +16,23 @@
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/lcxXmOT.jpg",
-      "asset_path": "assets/12-update-maintenance/cf/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/cf/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/cf/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "resolved_source_url": "https://i.imgur.com/lcxXmOT.jpg",
+      "asset_path": "assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3097591-1/cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2.jpg",
       "bytes": 516721,
       "sha256": "cf8d0f04f49a65455e8a70ff12477567f0ad30efd2102276b7efcae9a58bedd2",
       "content_type": "image/jpeg",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "external_embed_count": 0,
   "link_card_count": 0,
   "source_body_sha256": "2f1b6cb45def55c0b8a57c2ae56946a23f16b9c1255e8f274c755d84f6a4c309",
-  "localized_body_sha256": "0753ea9def545523835d043276f4b8bad500427de2f49a3d47a988b0778d613a"
+  "localized_body_sha256": "8dfd70a2081f7a86f75e931a05b670237da393897e3ef0c6897a2cc95e68d848"
 }

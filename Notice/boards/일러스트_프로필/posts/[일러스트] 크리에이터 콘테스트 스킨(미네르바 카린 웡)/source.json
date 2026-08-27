@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-06-07T16:00:40",
     "updated_at": "2024-06-07T16:00:40",
-    "read_count": 636,
+    "read_count": 643,
     "comment_count": 1,
     "buff_count": 5,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 크리에이터 콘테스트 스킨(미네르바 카린 웡)/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/PUiBtNf.jpeg",
-        "asset_path": "assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/fb/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+        "resolved_source_url": "https://i.imgur.com/PUiBtNf.jpeg",
+        "asset_path": "assets/30-illustration-profile/4201299-1/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4201299-1/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/4201299-1/fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4.jpg",
         "bytes": 126178,
         "sha256": "fb925bd1e687e45f410ca46ab00f58f54e3640b7049744721740176e26f068e4",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

@@ -1,33 +1,43 @@
 {
   "metadata_post": {
     "feed_id": 1577833,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] WINDY - 드레스 코드",
+    "folder": "[웹툰] WINDY - 드레스 코드",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] WINDY - 드레스 코드",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2023-02-15T20:44:47+09:00",
-    "updated_at": "2023-02-15T20:44:47+09:00",
-    "view_count": 1642,
+    "created_at": "2023-02-15T20:44:47",
+    "updated_at": "2023-02-15T20:44:47",
+    "read_count": 1648,
     "comment_count": 1,
     "buff_count": 13,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-c34e4016-0281-46f2-93f1-289b2b8f0a8e\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1564146,\"width\":840,\"widthPercentage\":0,\"height\":2275,\"originalWidth\":1200,\"originalHeight\":3250,\"fileName\":\"18화완성221219PNG.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-118f944d-f387-402a-91ad-5a324ce284e6\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-db5aa87c-92f8-479a-b99e-761c24dc40cf\",\"nodes\":[{\"id\":\"SE-4eaba83c-fe23-40f6-ba09-75d41adf4122\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577833",
+    "local_url": "posts/[웹툰] WINDY - 드레스 코드/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png",
+        "asset_path": "assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+        "bytes": 1564146,
+        "sha256": "337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577833",
-    "title_folder": "[웹툰] WINDY - 드레스 코드"
+    "image_count": 1,
+    "source_body_sha256": "1df93bf5f400cb4d7863cadd9b116e38842354347a42ca81271f0ac2ccf14724",
+    "localized_body_sha256": "1df93bf5f400cb4d7863cadd9b116e38842354347a42ca81271f0ac2ccf14724",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c34e4016-0281-46f2-93f1-289b2b8f0a8e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-c34e4016-0281-46f2-93f1-289b2b8f0a8e\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"3250\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-118f944d-f387-402a-91ad-5a324ce284e6\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-db5aa87c-92f8-479a-b99e-761c24dc40cf\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4eaba83c-fe23-40f6-ba09-75d41adf4122\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 1,
+    "failures": []
   }
 }

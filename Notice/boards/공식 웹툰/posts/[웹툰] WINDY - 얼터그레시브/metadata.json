@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577630,
   "folder": "[웹툰] WINDY - 얼터그레시브",
-  "asset_folder": "[웹툰] WINDY - 얼터그레시브",
   "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 얼터그레시브/index.html",
   "title": "[웹툰] WINDY - 얼터그레시브",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:13:36+09:00",
-  "updated_at": "2023-02-15T20:13:36+09:00",
+  "created_at": "2023-02-15T20:13:36",
+  "updated_at": "2023-02-15T20:13:36",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577630",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNSAg/MDAxNjc2NDU5NTg5OTA1.PDq-zJ7bpLED_8qeaDQOAODla5G9WASbh5DWfFGTo7kg.VkXFBV2UN-RBWPsPSC0iWBocEMUGS0Xr1ghI8jkMEh0g.PNG/11%ED%99%94%EC%88%98%EC%A0%95220928PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNSAg/MDAxNjc2NDU5NTg5OTA1.PDq-zJ7bpLED_8qeaDQOAODla5G9WASbh5DWfFGTo7kg.VkXFBV2UN-RBWPsPSC0iWBocEMUGS0Xr1ghI8jkMEh0g.PNG/11%ED%99%94%EC%88%98%EC%A0%95220928PNG.png",
+      "asset_path": "assets/24-official-webtoon/1577630-1/396dbe15994b15b298c24657dccc16f25e6ac5d3c9a9e31d5b61b64503bc0a8b.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577630-1/396dbe15994b15b298c24657dccc16f25e6ac5d3c9a9e31d5b61b64503bc0a8b.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577630-1/396dbe15994b15b298c24657dccc16f25e6ac5d3c9a9e31d5b61b64503bc0a8b.png",
+      "bytes": 2104138,
+      "sha256": "396dbe15994b15b298c24657dccc16f25e6ac5d3c9a9e31d5b61b64503bc0a8b",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfNSAg/MDAxNjc2NDU5NTg5OTA1.PDq-zJ7bpLED_8qeaDQOAODla5G9WASbh5DWfFGTo7kg.VkXFBV2UN-RBWPsPSC0iWBocEMUGS0Xr1ghI8jkMEh0g.PNG/11%ED%99%94%EC%88%98%EC%A0%95220928PNG.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] WINDY - 얼터그레시브/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EC%96%BC%ED%84%B0%EA%B7%B8%EB%A0%88%EC%8B%9C%EB%B8%8C/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EC%96%BC%ED%84%B0%EA%B7%B8%EB%A0%88%EC%8B%9C%EB%B8%8C/1.png",
-      "bytes": 2104138
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "1122b0c8f0968e41714ee3f8467e4ff8db39657c2604d0dce1a753e4fb609e67"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "6d7bb22c9065d54454f317ffbecd581241d338ec698b7b029a97fa9904a89d93",
+  "localized_body_sha256": "05353173a74158c29fc6cd845b6047ff4ccf248b5fb141cd56b6c4380c65233a"
 }

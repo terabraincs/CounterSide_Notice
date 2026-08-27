@@ -1,33 +1,43 @@
 {
   "metadata_post": {
     "feed_id": 1577702,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] WINDY - 쿨 100%?",
+    "folder": "[웹툰] WINDY - 쿨 100%_",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] WINDY - 쿨 100%?",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2023-02-15T20:22:15+09:00",
-    "updated_at": "2023-02-15T20:22:15+09:00",
-    "view_count": 1726,
+    "created_at": "2023-02-15T20:22:15",
+    "updated_at": "2023-02-15T20:22:15",
+    "read_count": 1732,
     "comment_count": 1,
     "buff_count": 15,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-baaee14c-4351-49db-bc61-09cc7f258167\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1910531,\"width\":840,\"widthPercentage\":0,\"height\":2520,\"originalWidth\":1200,\"originalHeight\":3600,\"fileName\":\"17화완성221205PNG.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-81a2d9f4-1223-40b0-ae01-b148cd3d0e65\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-1b964cfa-40f1-48aa-8e3a-0f6f12352404\",\"nodes\":[{\"id\":\"SE-f04ed48d-7d52-4a38-91b9-46c0f0062cd1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577702",
+    "local_url": "posts/[웹툰] WINDY - 쿨 100%_/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png",
+        "asset_path": "assets/24-official-webtoon/1577702-1/a0326bc15c6ad6c1a704730a941cabecf5ed8368d4811fca7e0e768ce8c5cb01.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577702-1/a0326bc15c6ad6c1a704730a941cabecf5ed8368d4811fca7e0e768ce8c5cb01.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577702-1/a0326bc15c6ad6c1a704730a941cabecf5ed8368d4811fca7e0e768ce8c5cb01.png",
+        "bytes": 1910531,
+        "sha256": "a0326bc15c6ad6c1a704730a941cabecf5ed8368d4811fca7e0e768ce8c5cb01",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577702",
-    "title_folder": "[웹툰] WINDY - 쿨 100%_"
+    "image_count": 1,
+    "source_body_sha256": "e39593cffdedeffe7ab5e31ed484f05b9abcfcdf37076a6ca1b1be30f8a39fcd",
+    "localized_body_sha256": "e39593cffdedeffe7ab5e31ed484f05b9abcfcdf37076a6ca1b1be30f8a39fcd",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-baaee14c-4351-49db-bc61-09cc7f258167\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-baaee14c-4351-49db-bc61-09cc7f258167\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png?type=w1678\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"3600\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTgg/MDAxNjc2NDYwMTEzNTkz.oiKOBMPo3GT0EI7xLgzrk4kAptLRf6QZOZNJtNFIdhgg.BuuH88RQ4YzAesAlsYcFj9Qheqas2_IdF-U4Y-KqgdEg.PNG/17%ED%99%94%EC%99%84%EC%84%B1221205PNG.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-81a2d9f4-1223-40b0-ae01-b148cd3d0e65\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-1b964cfa-40f1-48aa-8e3a-0f6f12352404\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f04ed48d-7d52-4a38-91b9-46c0f0062cd1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 1,
+    "failures": []
   }
 }

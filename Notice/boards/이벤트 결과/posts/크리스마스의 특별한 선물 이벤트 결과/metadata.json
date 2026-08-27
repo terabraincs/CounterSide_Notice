@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-12-24T18:02:00",
   "updated_at": "2024-12-24T18:02:00",
-  "read_count": 263,
+  "read_count": 267,
   "comment_count": 0,
   "buff_count": 3,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/qcx2wtl.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/17-event-result/81/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/17-event-result/5357262-1/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png",
       "bytes": 655841,
       "sha256": "8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e",
       "content_type": "image/png",
-      "asset_path": "assets/17-event-result/81/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/17-event-result/81/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/17-event-result/5357262-1/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/17-event-result/5357262-1/8166e4b17a3f04b5eaae8f0aee788d119492b624f1c9f02bc914aa78a723ca7e.png",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "7f64dbff424b9e1e8d0912a959743c45aaaaba20f97092060eccd03adbe3b7f6",
-  "localized_body_sha256": "8bceb8d52a7749a0fc2ecb6aa3f407294c79071edda140223e95756f3bb6dff3",
+  "localized_body_sha256": "9730654bfe94f2e2022836f162ab7ad83f3dfa1208164f63917a29be797a2a9a",
   "group_name": "이벤트",
   "board_folder": "이벤트 결과",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

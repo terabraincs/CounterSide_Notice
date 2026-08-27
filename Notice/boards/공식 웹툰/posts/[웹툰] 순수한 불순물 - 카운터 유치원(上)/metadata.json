@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1575854,
   "folder": "[웹툰] 순수한 불순물 - 카운터 유치원(上)",
-  "asset_folder": "[웹툰] 순수한 불순물 - 카운터 유치원(上)",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 카운터 유치원(上)/index.html",
   "title": "[웹툰] 순수한 불순물 - 카운터 유치원(上)",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T15:11:49+09:00",
-  "updated_at": "2023-02-15T15:11:49+09:00",
+  "created_at": "2023-02-15T15:11:49",
+  "updated_at": "2023-02-15T15:11:49",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575854",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIy/MDAxNjc2NDQxNDQ1ODc1.hdSoXLu1SMck1qN30NUMhxo8bV0_BHI9GPAU6YjCNUMg.fc_xdkpRsieHQwKwxUX9ZYAtvwR7OSqPoo6ZBxcFp4sg.JPEG/200519%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_8%ED%99%94.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIy/MDAxNjc2NDQxNDQ1ODc1.hdSoXLu1SMck1qN30NUMhxo8bV0_BHI9GPAU6YjCNUMg.fc_xdkpRsieHQwKwxUX9ZYAtvwR7OSqPoo6ZBxcFp4sg.JPEG/200519%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_8%ED%99%94.jpg",
+      "asset_path": "assets/24-official-webtoon/1575854-1/2763f0177a7f401f1839cba8d0312751688ca940a12f305da3ff741cdf4bf1d4.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575854-1/2763f0177a7f401f1839cba8d0312751688ca940a12f305da3ff741cdf4bf1d4.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575854-1/2763f0177a7f401f1839cba8d0312751688ca940a12f305da3ff741cdf4bf1d4.jpg",
+      "bytes": 716225,
+      "sha256": "2763f0177a7f401f1839cba8d0312751688ca940a12f305da3ff741cdf4bf1d4",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIy/MDAxNjc2NDQxNDQ1ODc1.hdSoXLu1SMck1qN30NUMhxo8bV0_BHI9GPAU6YjCNUMg.fc_xdkpRsieHQwKwxUX9ZYAtvwR7OSqPoo6ZBxcFp4sg.JPEG/200519%EC%88%9C%EC%88%98%ED%95%9C_%EB%B6%88%EC%88%9C%EB%AC%BC_%EC%9B%B9%ED%88%B0_8%ED%99%94.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 카운터 유치원(上)/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%B9%B4%EC%9A%B4%ED%84%B0%20%EC%9C%A0%EC%B9%98%EC%9B%90%28%E4%B8%8A%29/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%B9%B4%EC%9A%B4%ED%84%B0%20%EC%9C%A0%EC%B9%98%EC%9B%90%28%E4%B8%8A%29/1.jpg",
-      "bytes": 716225
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "de27f34dbc3da615c8e53382ebc58c3defcc0ffc913212a49e7a1e7eb5f4a910"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "00b3db74607154cb7356b06fe3598bef5f33e3abdd2fa1fa9e60d077bf855170",
+  "localized_body_sha256": "54eb8a3b988d41faffe904b62dc5e208db98b8e6e2710a334060d951db632096"
 }

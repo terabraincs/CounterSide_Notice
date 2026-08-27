@@ -1,33 +1,43 @@
 {
   "metadata_post": {
     "feed_id": 1576500,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] 순수한 불순물 - 민트조아",
+    "folder": "[웹툰] 순수한 불순물 - 민트조아",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] 순수한 불순물 - 민트조아",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2023-02-15T17:21:45+09:00",
-    "updated_at": "2023-02-15T17:21:45+09:00",
-    "view_count": 820,
+    "created_at": "2023-02-15T17:21:45",
+    "updated_at": "2023-02-15T17:21:45",
+    "read_count": 828,
     "comment_count": 0,
     "buff_count": 10,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-5bf34d54-3740-4eaa-ac0c-984cd9ea862c\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":193023,\"width\":770,\"widthPercentage\":0,\"height\":1200,\"originalWidth\":770,\"originalHeight\":1200,\"fileName\":\"size10.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"normal\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-8a6b66a5-2c45-4229-a182-545059ebafc0\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-d4376f7c-a27d-4805-bf1f-205e7d4da6f9\",\"nodes\":[{\"id\":\"SE-98bc5edd-9cba-4f9f-a10e-cb0180bf7784\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576500",
+    "local_url": "posts/[웹툰] 순수한 불순물 - 민트조아/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg",
+        "asset_path": "assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576500-1/1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45.jpg",
+        "bytes": 193023,
+        "sha256": "1bef1af191aa12c4204367fae552b16943c0cf41e788a41fb81d446e2856eb45",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576500",
-    "title_folder": "[웹툰] 순수한 불순물 - 민트조아"
+    "image_count": 1,
+    "source_body_sha256": "cc47e11920ff6bb32b45d665c00f18f812d8aae762faac4c86e987f88a838134",
+    "localized_body_sha256": "cc47e11920ff6bb32b45d665c00f18f812d8aae762faac4c86e987f88a838134",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5bf34d54-3740-4eaa-ac0c-984cd9ea862c\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" style=\"max-width:770px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-5bf34d54-3740-4eaa-ac0c-984cd9ea862c\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg?type=w1678\", \"originalWidth\" : \"770\", \"originalHeight\" : \"1200\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjcz/MDAxNjc2NDQ5MjczNTA2.cElbs7Ee4ZerJCKdj58CPm1cfNkVN7ArqMP9QgTHtcIg.VEANN3ov9JLQ_qERnZujAJhsQqm3oAhnqkHEcmcUH3Qg.JPEG/size10.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8a6b66a5-2c45-4229-a182-545059ebafc0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-d4376f7c-a27d-4805-bf1f-205e7d4da6f9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-98bc5edd-9cba-4f9f-a10e-cb0180bf7784\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 1,
+    "failures": []
   }
 }

@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576493,
   "folder": "[웹툰] 순수한 불순물 – 애기경정님",
-  "asset_folder": "[웹툰] 순수한 불순물 – 애기경정님",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 – 애기경정님/index.html",
   "title": "[웹툰] 순수한 불순물 – 애기경정님",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:20:59+09:00",
-  "updated_at": "2023-02-15T17:20:59+09:00",
+  "created_at": "2023-02-15T17:20:59",
+  "updated_at": "2023-02-15T17:20:59",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576493",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU2/MDAxNjc2NDQ5MjM5MzI5.tnuWwwy0fOTa5pYruJSCPet_Ctq7feQpsFe2-pehkpAg.8RSTUDbi49vSX1OFY3zjDD2d1jdIu3hvmdixZfYTb0wg.JPEG/7.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU2/MDAxNjc2NDQ5MjM5MzI5.tnuWwwy0fOTa5pYruJSCPet_Ctq7feQpsFe2-pehkpAg.8RSTUDbi49vSX1OFY3zjDD2d1jdIu3hvmdixZfYTb0wg.JPEG/7.jpg",
+      "asset_path": "assets/24-official-webtoon/1576493-1/717d0ecd76c50f7e067b0450faed50c052654ab8d20f443d891eae47cc2ef204.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576493-1/717d0ecd76c50f7e067b0450faed50c052654ab8d20f443d891eae47cc2ef204.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576493-1/717d0ecd76c50f7e067b0450faed50c052654ab8d20f443d891eae47cc2ef204.jpg",
+      "bytes": 230809,
+      "sha256": "717d0ecd76c50f7e067b0450faed50c052654ab8d20f443d891eae47cc2ef204",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTU2/MDAxNjc2NDQ5MjM5MzI5.tnuWwwy0fOTa5pYruJSCPet_Ctq7feQpsFe2-pehkpAg.8RSTUDbi49vSX1OFY3zjDD2d1jdIu3hvmdixZfYTb0wg.JPEG/7.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 – 애기경정님/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20%E2%80%93%20%EC%95%A0%EA%B8%B0%EA%B2%BD%EC%A0%95%EB%8B%98/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20%E2%80%93%20%EC%95%A0%EA%B8%B0%EA%B2%BD%EC%A0%95%EB%8B%98/1.jpg",
-      "bytes": 230809
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "488ad999bdd71cf47f8020d3b40dda11b5ada467b55f4e39637b2d7c4f1b1b33"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "b5c3ae912d058ac0873b7b5283b2c1bdadf351dc78abd2aaf1cf10e04db8c97f",
+  "localized_body_sha256": "b89c9e01b65282023ba656d12cbb798bedbeb78f90478bcd794a79e482b002cc"
 }

@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576931,
   "folder": "[웹툰] 순수한 불순물 - 전문가의 손길",
-  "asset_folder": "[웹툰] 순수한 불순물 - 전문가의 손길",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 전문가의 손길/index.html",
   "title": "[웹툰] 순수한 불순물 - 전문가의 손길",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T18:24:24+09:00",
-  "updated_at": "2023-02-15T18:24:24+09:00",
+  "created_at": "2023-02-15T18:24:24",
+  "updated_at": "2023-02-15T18:24:24",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576931",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk5/MDAxNjc2NDUzMDM1MTg1.0oZlb6ZVlXcvFq6ORV-sPjHGhpK36uGESISIS5SCUa0g.fyKw3W8s94gDrKof1flIyTLFFaUB1Qhs1Io1xsaT6NAg.JPEG/size19.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk5/MDAxNjc2NDUzMDM1MTg1.0oZlb6ZVlXcvFq6ORV-sPjHGhpK36uGESISIS5SCUa0g.fyKw3W8s94gDrKof1flIyTLFFaUB1Qhs1Io1xsaT6NAg.JPEG/size19.jpg",
+      "asset_path": "assets/24-official-webtoon/1576931-1/f7f5d67da89fb0fdf554ba9e68de104f9c6ed100ac115732ff6037046ce2b52b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576931-1/f7f5d67da89fb0fdf554ba9e68de104f9c6ed100ac115732ff6037046ce2b52b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576931-1/f7f5d67da89fb0fdf554ba9e68de104f9c6ed100ac115732ff6037046ce2b52b.jpg",
+      "bytes": 165739,
+      "sha256": "f7f5d67da89fb0fdf554ba9e68de104f9c6ed100ac115732ff6037046ce2b52b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTk5/MDAxNjc2NDUzMDM1MTg1.0oZlb6ZVlXcvFq6ORV-sPjHGhpK36uGESISIS5SCUa0g.fyKw3W8s94gDrKof1flIyTLFFaUB1Qhs1Io1xsaT6NAg.JPEG/size19.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 전문가의 손길/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98%20%EC%86%90%EA%B8%B8/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98%20%EC%86%90%EA%B8%B8/1.jpg",
-      "bytes": 165739
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIg/MDAxNjc2NDUzMDM2OTE1.KlP1gO1oXN4GvMPjUNqamVsCEHVmJ2uLHQilnYDJvXEg.2gK_9XLLWa3Zymp-aCcoFjafQnKQ34voGNSvtHaLzmUg.JPEG/size192.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIg/MDAxNjc2NDUzMDM2OTE1.KlP1gO1oXN4GvMPjUNqamVsCEHVmJ2uLHQilnYDJvXEg.2gK_9XLLWa3Zymp-aCcoFjafQnKQ34voGNSvtHaLzmUg.JPEG/size192.jpg",
+      "asset_path": "assets/24-official-webtoon/1576931-2/264b9e9669c11a2118980999180aea2211b1e7e99a68016ef28c8646838e768b.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576931-2/264b9e9669c11a2118980999180aea2211b1e7e99a68016ef28c8646838e768b.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576931-2/264b9e9669c11a2118980999180aea2211b1e7e99a68016ef28c8646838e768b.jpg",
+      "bytes": 51507,
+      "sha256": "264b9e9669c11a2118980999180aea2211b1e7e99a68016ef28c8646838e768b",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTIg/MDAxNjc2NDUzMDM2OTE1.KlP1gO1oXN4GvMPjUNqamVsCEHVmJ2uLHQilnYDJvXEg.2gK_9XLLWa3Zymp-aCcoFjafQnKQ34voGNSvtHaLzmUg.JPEG/size192.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 전문가의 손길/2.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98%20%EC%86%90%EA%B8%B8/2.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98%20%EC%86%90%EA%B8%B8/2.jpg",
-      "bytes": 51507
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "ed0f5db56c11f070956b61061a160e1ac1799dba0dfcadb3d8d99b66a371035e"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d8643a426b099c796b53d26cf7121c96fb97da714e0d0715ba22f3583bdaf0f5",
+  "localized_body_sha256": "de3e777b363bc71bcb598c7130a34b2e7239c7c938b0fb11ca3877deffe090f9"
 }

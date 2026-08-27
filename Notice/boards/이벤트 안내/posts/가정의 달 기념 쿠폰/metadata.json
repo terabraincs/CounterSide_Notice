@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2023-05-14T10:00:36",
   "updated_at": "2023-05-14T10:00:36",
-  "read_count": 2354,
+  "read_count": 2358,
   "comment_count": 8,
   "buff_count": 8,
   "nerf_count": 3,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzA1MTJfMjU3/MDAxNjgzODc2NTAxODg1.2StaaoLHE2etZ7e9lcZz0Nevnpi22J9ZWDwY568WmjEg.2b7a33TmcxNWrypH8reeU4pOr6snbLm2pS36uAXxxhgg.JPEG/%EA%B5%AD%EB%AC%B8_1200X630.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg",
       "bytes": 170093,
       "sha256": "b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863",
       "content_type": "image/jpeg",
-      "asset_path": "assets/16-event-guide/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/00-shared/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/b0/b0110c83fdfe298fc6ac9eb25b61863b350c904d7b5a380f3b9e7537a73a0863.jpg",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "fa0c69373085528e91ff922804accd45df10d0bf931d14e44275136e6464d867",
-  "localized_body_sha256": "8c733d65938521f688b012b32ac45a7fbfacd94802e1307280e47c49dad6c860",
+  "localized_body_sha256": "d57b68d0273e79ed3fcfa870adcd6fb1a432cadce0ea6752ab43aaef228ded36",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 23,
   "board_name": "가이드 웹툰",
   "board_folder": "가이드 웹툰",
   "feed_id": 1544123,
   "folder": "[웹툰] 순수한 불순물 - 상점",
-  "asset_folder": "[웹툰] 순수한 불순물 - 상점",
   "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 상점/index.html",
   "title": "[웹툰] 순수한 불순물 - 상점",
   "author": "GM 오르카",
-  "created_at": "2023-02-08T18:30:07+09:00",
-  "updated_at": "2023-02-08T18:30:07+09:00",
+  "created_at": "2023-02-08T18:30:07",
+  "updated_at": "2023-02-08T18:30:07",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544123",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjAz/MDAxNjc1ODQ4NTc3MTQy.8NXIxOv7n8fbkKzbP5jFQexYn7bID9Yheca84Ejtiikg.2WsvURUoVHNWbuOHmK4337yPuM-UBcPh8lttet8eURkg.JPEG/11%ED%99%94%EC%84%B8%EB%A1%9C_1.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjAz/MDAxNjc1ODQ4NTc3MTQy.8NXIxOv7n8fbkKzbP5jFQexYn7bID9Yheca84Ejtiikg.2WsvURUoVHNWbuOHmK4337yPuM-UBcPh8lttet8eURkg.JPEG/11%ED%99%94%EC%84%B8%EB%A1%9C_1.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544123-1/39e332f20b86338e2ff327363505a96607e9b60af81e5b2b0f3ad212e546be4d.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544123-1/39e332f20b86338e2ff327363505a96607e9b60af81e5b2b0f3ad212e546be4d.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544123-1/39e332f20b86338e2ff327363505a96607e9b60af81e5b2b0f3ad212e546be4d.jpg",
+      "bytes": 259190,
+      "sha256": "39e332f20b86338e2ff327363505a96607e9b60af81e5b2b0f3ad212e546be4d",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMjAz/MDAxNjc1ODQ4NTc3MTQy.8NXIxOv7n8fbkKzbP5jFQexYn7bID9Yheca84Ejtiikg.2WsvURUoVHNWbuOHmK4337yPuM-UBcPh8lttet8eURkg.JPEG/11%ED%99%94%EC%84%B8%EB%A1%9C_1.jpg?type=w1678",
-      "asset_path": "KOR/가이드 웹툰/[웹툰] 순수한 불순물 - 상점/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%83%81%EC%A0%90/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%83%81%EC%A0%90/1.jpg",
-      "bytes": 259190
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "e9c86d32a9b9fc9a714c377a5106761c8fad3c39f64b81645319fc7e726ed375"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f79c0e73ced8210b4f62c0b7d890ae0c444eac641296e9611fa86ff918c57df4",
+  "localized_body_sha256": "4944eb144d64473d5afc2802d2f1e2728dade17cb07065a4d2a5623849a1eb24"
 }

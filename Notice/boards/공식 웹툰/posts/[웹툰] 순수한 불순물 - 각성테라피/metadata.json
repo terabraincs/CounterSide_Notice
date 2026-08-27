@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576521,
   "folder": "[웹툰] 순수한 불순물 - 각성테라피",
-  "asset_folder": "[웹툰] 순수한 불순물 - 각성테라피",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 각성테라피/index.html",
   "title": "[웹툰] 순수한 불순물 - 각성테라피",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:24:36+09:00",
-  "updated_at": "2023-02-15T17:24:36+09:00",
+  "created_at": "2023-02-15T17:24:36",
+  "updated_at": "2023-02-15T17:24:36",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576521",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMg/MDAxNjc2NDQ5NDU2NzQ1.qUc2vrkSDrLg1KuXLq4Kdb4eb9jH0NlTzl4tiKdikBgg.LmOon39zKU29qdouV2HI288mAcCpiP-yiXF_D_5jKXgg.JPEG/size9.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMg/MDAxNjc2NDQ5NDU2NzQ1.qUc2vrkSDrLg1KuXLq4Kdb4eb9jH0NlTzl4tiKdikBgg.LmOon39zKU29qdouV2HI288mAcCpiP-yiXF_D_5jKXgg.JPEG/size9.jpg",
+      "asset_path": "assets/24-official-webtoon/1576521-1/0fa0a4b9aece3128ab6aa68ca885023544b9773635a2690dea5c2fc8415f0aee.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576521-1/0fa0a4b9aece3128ab6aa68ca885023544b9773635a2690dea5c2fc8415f0aee.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576521-1/0fa0a4b9aece3128ab6aa68ca885023544b9773635a2690dea5c2fc8415f0aee.jpg",
+      "bytes": 163462,
+      "sha256": "0fa0a4b9aece3128ab6aa68ca885023544b9773635a2690dea5c2fc8415f0aee",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMg/MDAxNjc2NDQ5NDU2NzQ1.qUc2vrkSDrLg1KuXLq4Kdb4eb9jH0NlTzl4tiKdikBgg.LmOon39zKU29qdouV2HI288mAcCpiP-yiXF_D_5jKXgg.JPEG/size9.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 각성테라피/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EA%B0%81%EC%84%B1%ED%85%8C%EB%9D%BC%ED%94%BC/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EA%B0%81%EC%84%B1%ED%85%8C%EB%9D%BC%ED%94%BC/1.jpg",
-      "bytes": 163462
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "0fc2809b9f5c93c2a663df6a046c24928c144f8f350ae50095f526fe7cc3f03b"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7b70fdd08fc0e16c6b081b350a6a3682d774e74af1f4034f8d6c5d774b508235",
+  "localized_body_sha256": "d9c376d6a6911eb0799b75c6f28c2a1f2e09e5e17583427dd7930bebf0f84398"
 }

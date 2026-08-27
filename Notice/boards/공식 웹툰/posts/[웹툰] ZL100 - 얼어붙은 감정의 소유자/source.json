@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 3654616,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 얼어붙은 감정의 소유자",
+    "folder": "[웹툰] ZL100 - 얼어붙은 감정의 소유자",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 얼어붙은 감정의 소유자",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-02-28T14:00:37+09:00",
-    "updated_at": "2024-02-28T14:00:37+09:00",
-    "view_count": 2580,
+    "created_at": "2024-02-28T14:00:37",
+    "updated_at": "2024-02-28T14:00:37",
+    "read_count": 2588,
     "comment_count": 8,
     "buff_count": 29,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/ovEwnkO.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HQN6C875VYYX18TADT51QC0E\",\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":64,\"sk\":0}}]},\"components\":[{\"id\":\"SE-e0a9e1d0-fb48-4984-acf5-596ea6e6a563\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/ovEwnkO.jpg\",\"internalResource\":false,\"represent\":false,\"path\":\"/ovEwnkO.jpg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"ovEwnkO.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-fe918228-f039-4859-a609-3dae6dcf0863\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/kRokOvy.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/kRokOvy.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":1470,\"originalWidth\":1200,\"originalHeight\":2100,\"fileName\":\"kRokOvy.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-f8e07dd3-96ae-4258-bfe9-36130fe1aabc\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/foVRqga.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/foVRqga.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":775,\"originalWidth\":1200,\"originalHeight\":1108,\"fileName\":\"foVRqga.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-645f1782-0a96-42ec-a0f4-6546cef858fa\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-65cb5513-fdce-4f74-840c-731d5a3a2e44\",\"nodes\":[{\"id\":\"SE-378ecc62-a36a-4338-bec3-35982d1b7853\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3654616",
+    "local_url": "posts/[웹툰] ZL100 - 얼어붙은 감정의 소유자/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/ovEwnkO.jpg"
+        "source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpg",
+        "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+        "bytes": 206990,
+        "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/kRokOvy.jpeg"
+        "source_url": "https://i.imgur.com/kRokOvy.jpeg",
+        "resolved_source_url": "https://i.imgur.com/kRokOvy.jpeg",
+        "asset_path": "assets/24-official-webtoon/3654616-2/952d40fa3d2a74c0ae5a9ba8498430aef7b3105ad673b7e01e585fc768120d78.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3654616-2/952d40fa3d2a74c0ae5a9ba8498430aef7b3105ad673b7e01e585fc768120d78.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3654616-2/952d40fa3d2a74c0ae5a9ba8498430aef7b3105ad673b7e01e585fc768120d78.jpg",
+        "bytes": 382852,
+        "sha256": "952d40fa3d2a74c0ae5a9ba8498430aef7b3105ad673b7e01e585fc768120d78",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://i.imgur.com/foVRqga.jpeg"
+        "source_url": "https://i.imgur.com/foVRqga.jpeg",
+        "resolved_source_url": "https://i.imgur.com/foVRqga.jpeg",
+        "asset_path": "assets/24-official-webtoon/3654616-3/e65e05f8511780da8c95fa486cbe49a29515e05abf1b093713507a0777d48cf8.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3654616-3/e65e05f8511780da8c95fa486cbe49a29515e05abf1b093713507a0777d48cf8.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3654616-3/e65e05f8511780da8c95fa486cbe49a29515e05abf1b093713507a0777d48cf8.jpg",
+        "bytes": 124341,
+        "sha256": "e65e05f8511780da8c95fa486cbe49a29515e05abf1b093713507a0777d48cf8",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3654616",
-    "title_folder": "[웹툰] ZL100 - 얼어붙은 감정의 소유자"
+    "image_count": 3,
+    "source_body_sha256": "4dcf4a0927da229dc2009bf7d5a08dfe3fe41ec434f4ae765f221c2b0d57fc44",
+    "localized_body_sha256": "4dcf4a0927da229dc2009bf7d5a08dfe3fe41ec434f4ae765f221c2b0d57fc44",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-e0a9e1d0-fb48-4984-acf5-596ea6e6a563\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-e0a9e1d0-fb48-4984-acf5-596ea6e6a563\", \"src\" : \"https://i.imgur.com/ovEwnkO.jpg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/ovEwnkO.jpg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-fe918228-f039-4859-a609-3dae6dcf0863\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-fe918228-f039-4859-a609-3dae6dcf0863\", \"src\" : \"https://i.imgur.com/kRokOvy.jpeg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"2100\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/kRokOvy.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-f8e07dd3-96ae-4258-bfe9-36130fe1aabc\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-f8e07dd3-96ae-4258-bfe9-36130fe1aabc\", \"src\" : \"https://i.imgur.com/foVRqga.jpeg\", \"originalWidth\" : \"1200\", \"originalHeight\" : \"1108\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/foVRqga.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-645f1782-0a96-42ec-a0f4-6546cef858fa\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-65cb5513-fdce-4f74-840c-731d5a3a2e44\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-378ecc62-a36a-4338-bec3-35982d1b7853\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

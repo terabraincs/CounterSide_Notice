@@ -7,7 +7,7 @@
   "author": "GM 오르카",
   "created_at": "2023-02-11T14:00:31",
   "updated_at": "2023-02-11T14:00:31",
-  "read_count": 1080,
+  "read_count": 1084,
   "comment_count": 4,
   "buff_count": 0,
   "nerf_count": 1,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTFfMjIz/MDAxNjc2MDc0NzEzNTM4.WAHUcJ_JVjTrLIohFNL7e52Z4LBKwE_rK9OsiZCt-MEg.wqo9rbY9sCRgxTA5kegrbXKDWRl_M5Rcuxwmr4ngU-gg.JPEG/1920X622.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/5d/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/1557261-1/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg",
       "bytes": 166175,
       "sha256": "5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5",
       "content_type": "image/jpeg",
-      "asset_path": "assets/00-shared/5d/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/5d/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/11-notice/1557261-1/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/1557261-1/5d832b80a5786a26a79f4ff8ecf7cda774dd70841d8866032c464b12b8e12bc5.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "e17797cff8d67f1bbaf5bb9e5c2b109bbe25065744d279cfbcc9935a008ec59d",
-  "localized_body_sha256": "cf17fc705d8208961dcd98341014b15cd2c0416f93d91ad0a357627f95b69514",
+  "localized_body_sha256": "56680dccbcfb3d205e5199d48241b7675f49a7c0f6db82eb82c816e0f393fea0",
   "group_name": "공지사항",
   "board_folder": "공지사항",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

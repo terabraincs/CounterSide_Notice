@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 23,
   "board_name": "가이드 웹툰",
   "board_folder": "가이드 웹툰",
   "feed_id": 1544062,
   "folder": "[웹툰] 순수한 불순물 - 이터니움은 중요해",
-  "asset_folder": "[웹툰] 순수한 불순물 - 이터니움은 중요해",
   "local_url": "boards/가이드 웹툰/posts/[웹툰] 순수한 불순물 - 이터니움은 중요해/index.html",
   "title": "[웹툰] 순수한 불순물 - 이터니움은 중요해",
   "author": "GM 오르카",
-  "created_at": "2023-02-08T18:17:06+09:00",
-  "updated_at": "2023-02-08T18:17:06+09:00",
+  "created_at": "2023-02-08T18:17:06",
+  "updated_at": "2023-02-08T18:17:06",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1544062",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTI4/MDAxNjc1ODQ3ODEzMDE2.i-dFJiJqSQmdmDTT9AgRo72vqJ97yMkfw7dxqSQP5pAg.31Cr1cC4eFkwHMzFrzyD2kccAviWuAwNP_vy4rSBc_og.JPEG/3%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTI4/MDAxNjc1ODQ3ODEzMDE2.i-dFJiJqSQmdmDTT9AgRo72vqJ97yMkfw7dxqSQP5pAg.31Cr1cC4eFkwHMzFrzyD2kccAviWuAwNP_vy4rSBc_og.JPEG/3%ED%99%94%EC%84%B8%EB%A1%9C.jpg",
+      "asset_path": "assets/23-guide-webtoon/1544062-1/691323cb736490e88fb544ee736ce465df9699355985b8ac29ed063e92dd12ea.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544062-1/691323cb736490e88fb544ee736ce465df9699355985b8ac29ed063e92dd12ea.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/23-guide-webtoon/1544062-1/691323cb736490e88fb544ee736ce465df9699355985b8ac29ed063e92dd12ea.jpg",
+      "bytes": 182739,
+      "sha256": "691323cb736490e88fb544ee736ce465df9699355985b8ac29ed063e92dd12ea",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMDhfMTI4/MDAxNjc1ODQ3ODEzMDE2.i-dFJiJqSQmdmDTT9AgRo72vqJ97yMkfw7dxqSQP5pAg.31Cr1cC4eFkwHMzFrzyD2kccAviWuAwNP_vy4rSBc_og.JPEG/3%ED%99%94%EC%84%B8%EB%A1%9C.jpg?type=w1678",
-      "asset_path": "KOR/가이드 웹툰/[웹툰] 순수한 불순물 - 이터니움은 중요해/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%9D%B4%ED%84%B0%EB%8B%88%EC%9B%80%EC%9D%80%20%EC%A4%91%EC%9A%94%ED%95%B4/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EC%9D%B4%ED%84%B0%EB%8B%88%EC%9B%80%EC%9D%80%20%EC%A4%91%EC%9A%94%ED%95%B4/1.jpg",
-      "bytes": 182739
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "a7c1a81622351fc32f0d4b79c97ba16daf7bd24b460c820c295fd2ca245efc54"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d917654c69569967dca289ae9091aac6cfec7c8b7f0c6f9193c3a64d9214cfe9",
+  "localized_body_sha256": "c4e8d9a41ba6bc1cde26da8695240285b6fd2970bdff3063b5e17e69c8eba47b"
 }

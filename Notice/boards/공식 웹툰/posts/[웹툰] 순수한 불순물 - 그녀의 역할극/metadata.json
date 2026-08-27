@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576066,
   "folder": "[웹툰] 순수한 불순물 - 그녀의 역할극",
-  "asset_folder": "[웹툰] 순수한 불순물 - 그녀의 역할극",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 그녀의 역할극/index.html",
   "title": "[웹툰] 순수한 불순물 - 그녀의 역할극",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T15:55:05+09:00",
-  "updated_at": "2023-02-15T15:55:05+09:00",
+  "created_at": "2023-02-15T15:55:05",
+  "updated_at": "2023-02-15T15:55:05",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576066",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEg/MDAxNjc2NDQ0MTAwNjEx.rCgdIyUdQI_WATko-CeVPRzahPsqxQNu_E22fN-UJ2gg.pscmZ7yZhSS7riQDRQr7_gXoKML3Y5Ur98-8kD6McGUg.JPEG/3.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEg/MDAxNjc2NDQ0MTAwNjEx.rCgdIyUdQI_WATko-CeVPRzahPsqxQNu_E22fN-UJ2gg.pscmZ7yZhSS7riQDRQr7_gXoKML3Y5Ur98-8kD6McGUg.JPEG/3.jpg",
+      "asset_path": "assets/24-official-webtoon/1576066-1/90d4b3373f84016a08f21d03d723fde977fd240bb5f6b20d08f8acc827ffa98a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576066-1/90d4b3373f84016a08f21d03d723fde977fd240bb5f6b20d08f8acc827ffa98a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576066-1/90d4b3373f84016a08f21d03d723fde977fd240bb5f6b20d08f8acc827ffa98a.jpg",
+      "bytes": 236006,
+      "sha256": "90d4b3373f84016a08f21d03d723fde977fd240bb5f6b20d08f8acc827ffa98a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTEg/MDAxNjc2NDQ0MTAwNjEx.rCgdIyUdQI_WATko-CeVPRzahPsqxQNu_E22fN-UJ2gg.pscmZ7yZhSS7riQDRQr7_gXoKML3Y5Ur98-8kD6McGUg.JPEG/3.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 그녀의 역할극/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EA%B7%B8%EB%85%80%EC%9D%98%20%EC%97%AD%ED%95%A0%EA%B7%B9/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EA%B7%B8%EB%85%80%EC%9D%98%20%EC%97%AD%ED%95%A0%EA%B7%B9/1.jpg",
-      "bytes": 236006
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "8d157747ff32ceb48549c31e1865e4b05113dd6046d663bf2d63d277eba24ff7"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "1b20e21e74888a286a68e1e6933977a008e607d135f1bc9ae0e3e65aec30bf1b",
+  "localized_body_sha256": "e108f1405fce2e72ede1dda1594187a3cde3c28d5acbd62f1dfdcc0d46f3f456"
 }

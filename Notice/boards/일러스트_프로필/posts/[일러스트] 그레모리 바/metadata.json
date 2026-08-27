@@ -16,33 +16,37 @@
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTU0/MDAxNjc4MzY5MzY2MTgz.NTUdJWWVG2jUS-gSJNghKPVuxD9nIMWsKepw_5iCbqMg.84M2_GJv6k8pJKZCr6wEnmnNP5ZJtVIRdWD3mf0F0yUg.PNG/%EA%B7%B8%EB%A0%88%EB%AA%A8%EB%A6%AC.png",
-      "asset_path": "assets/30-illustration-profile/5c/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5c/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5c/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTU0/MDAxNjc4MzY5MzY2MTgz.NTUdJWWVG2jUS-gSJNghKPVuxD9nIMWsKepw_5iCbqMg.84M2_GJv6k8pJKZCr6wEnmnNP5ZJtVIRdWD3mf0F0yUg.PNG/%EA%B7%B8%EB%A0%88%EB%AA%A8%EB%A6%AC.png",
+      "asset_path": "assets/30-illustration-profile/1675335-1/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675335-1/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675335-1/5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe.png",
       "bytes": 1702989,
       "sha256": "5cd72f3c5259f561387d37456b408ec1b68b98be3049598f61358015aca3fcbe",
       "content_type": "image/png",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     },
     {
-      "number": 2,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjIx/MDAxNjc4MzY5NDA5NDkw.WyjRt7eW1E5tn_gJdv1svqflIF1v2ciC5DyBSc7Dgz0g.Ww8ftH1stVv6hF7UCKl2jjtdIlcb_CeaQ7xHJaXFiOgg.PNG/%EB%8B%88%EC%BD%9C.png",
-      "asset_path": "assets/30-illustration-profile/37/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/37/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/37/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMjIx/MDAxNjc4MzY5NDA5NDkw.WyjRt7eW1E5tn_gJdv1svqflIF1v2ciC5DyBSc7Dgz0g.Ww8ftH1stVv6hF7UCKl2jjtdIlcb_CeaQ7xHJaXFiOgg.PNG/%EB%8B%88%EC%BD%9C.png",
+      "asset_path": "assets/30-illustration-profile/1675335-2/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675335-2/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675335-2/37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0.png",
       "bytes": 799147,
       "sha256": "37111c2590010c2264a1ce60602f1c8cbaaf321a7c244482dfbd756488865ec0",
       "content_type": "image/png",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
   "external_embed_count": 0,
   "link_card_count": 0,
   "source_body_sha256": "f8ac983df0c33586a76474f48cec26ddbb78379ac3e616687304700f9ecd8fde",
-  "localized_body_sha256": "8bc38fd4a7b75a8810c6676b51da9924bcb5de8a37fb5a099d688f12b46a2527"
+  "localized_body_sha256": "6e0f6be9f3b2cbe21e517d02bc575e48cac2c4dd5010f8033c1543f2ebe15b32"
 }

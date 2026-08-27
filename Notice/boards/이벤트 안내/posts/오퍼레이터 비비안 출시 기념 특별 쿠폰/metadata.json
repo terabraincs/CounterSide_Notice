@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2023-07-23T10:00:35",
   "updated_at": "2023-07-23T11:05:12",
-  "read_count": 2766,
+  "read_count": 2770,
   "comment_count": 5,
   "buff_count": 6,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://www.counterside.com/datas/seditor/2023/07/13799a235b10a03183c8157d2416de84_1689931613_3107.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/67/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/2413934-1/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg",
       "bytes": 164717,
       "sha256": "67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c",
       "content_type": "image/jpeg",
-      "asset_path": "assets/16-event-guide/67/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/67/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/2413934-1/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/2413934-1/67a68b6aa32b277f19abe5fa28da5293c693ddf6a872a774136026c7f736be9c.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "40681033c9e290894107be4f360efe307c33c5b370c0f6b9799ae1feb57be859",
-  "localized_body_sha256": "650a67f2b7ee4d9831869dcea706b095f68a202e11b41c62afce9e97676841ac",
+  "localized_body_sha256": "b9ea13baaa2a2eb69941d0027d91be44006f6aa05cac0cb9c4065c9af8e87257",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

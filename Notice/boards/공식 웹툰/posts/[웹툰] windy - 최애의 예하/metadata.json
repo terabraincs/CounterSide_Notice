@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 3829988,
   "folder": "[웹툰] windy - 최애의 예하",
-  "asset_folder": "[웹툰] windy - 최애의 예하",
   "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 최애의 예하/index.html",
   "title": "[웹툰] windy - 최애의 예하",
   "author": "GM 이수연",
-  "created_at": "2024-03-27T14:00:32+09:00",
-  "updated_at": "2024-03-27T14:00:32+09:00",
+  "created_at": "2024-03-27T14:00:32",
+  "updated_at": "2024-03-27T14:00:32",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3829988",
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/ovEwnkO.jpeg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 최애의 예하/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%B5%9C%EC%95%A0%EC%9D%98%20%EC%98%88%ED%95%98/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%B5%9C%EC%95%A0%EC%9D%98%20%EC%98%88%ED%95%98/1.jpg",
-      "bytes": 206990
+      "resolved_source_url": "https://i.imgur.com/ovEwnkO.jpeg",
+      "asset_path": "assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/ba/ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357.jpg",
+      "bytes": 206990,
+      "sha256": "ba56c2774b4ecb7fa281950036ad2aeca3d2ab98bd28cddd624de64cc6ea7357",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "common-board-header"
     },
     {
-      "number": 2,
       "source_url": "https://i.imgur.com/lMQbg6D.jpeg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 최애의 예하/2.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%B5%9C%EC%95%A0%EC%9D%98%20%EC%98%88%ED%95%98/2.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%B5%9C%EC%95%A0%EC%9D%98%20%EC%98%88%ED%95%98/2.jpg",
-      "bytes": 356925
+      "resolved_source_url": "https://i.imgur.com/lMQbg6D.jpeg",
+      "asset_path": "assets/24-official-webtoon/3829988-2/91a46217c2e25c083a69b603636cd92d8cb38bdbb0118d9a49427159d9c9245c.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3829988-2/91a46217c2e25c083a69b603636cd92d8cb38bdbb0118d9a49427159d9c9245c.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3829988-2/91a46217c2e25c083a69b603636cd92d8cb38bdbb0118d9a49427159d9c9245c.jpg",
+      "bytes": 356925,
+      "sha256": "91a46217c2e25c083a69b603636cd92d8cb38bdbb0118d9a49427159d9c9245c",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 2,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "8ef0064dcd3d544f76f327d0f33b2fa5658ddbd4e4d59824e8d62471d2fb0782"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "c002c6aa03dcd0682273c9ff69b36488e8756bff71b97aefd181838a2f35bbb5",
+  "localized_body_sha256": "46ec5f4f9542aa88759a4a31da9aa4e19b78145991a99d15efc27a14d3210fbd"
 }

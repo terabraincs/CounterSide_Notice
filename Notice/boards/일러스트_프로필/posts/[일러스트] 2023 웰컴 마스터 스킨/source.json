@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2024-01-02T10:52:17",
     "updated_at": "2024-01-02T10:52:17",
-    "read_count": 317,
+    "read_count": 321,
     "comment_count": 0,
     "buff_count": 1,
     "nerf_count": 0,
@@ -17,28 +17,32 @@
     "local_url": "posts/[일러스트] 2023 웰컴 마스터 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://i.imgur.com/Ti2TjoH.jpg",
-        "asset_path": "assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/d6/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+        "resolved_source_url": "https://i.imgur.com/Ti2TjoH.jpg",
+        "asset_path": "assets/30-illustration-profile/3371490-1/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371490-1/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371490-1/d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6.jpg",
         "bytes": 260454,
         "sha256": "d615fce0088e7c9ecff13486bf5aab6b0bac488db8a99e05b0869e6bf6331af6",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       },
       {
-        "number": 2,
         "source_url": "https://i.imgur.com/iYNYrbV.jpg",
-        "asset_path": "assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/1c/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+        "resolved_source_url": "https://i.imgur.com/iYNYrbV.jpg",
+        "asset_path": "assets/30-illustration-profile/3371490-2/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371490-2/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/3371490-2/1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d.jpg",
         "bytes": 402785,
         "sha256": "1c1a61d5431ad2b9d9b7d6505af8943ab9f5e4723d5397b8833920e53db6155d",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 2,

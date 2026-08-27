@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-09-17T17:00:33",
   "updated_at": "2024-09-17T17:00:33",
-  "read_count": 465,
+  "read_count": 469,
   "comment_count": 1,
   "buff_count": 4,
   "nerf_count": 1,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/tBNtfcE_d.webp?maxwidth=760&fidelity=grand",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/13/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/4782513-1/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp",
       "bytes": 54528,
       "sha256": "1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22",
       "content_type": "image/webp",
-      "asset_path": "assets/16-event-guide/13/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/13/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/4782513-1/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/4782513-1/1316b24573021498415da13099b70e56c5679728ac581bbefbfc0b8ae350ec22.webp",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "112b812bdffca8ce176e2159d6981f215a0c2d552b7294c0021a23be33154153",
-  "localized_body_sha256": "26ccb4e35107ec9320ce1eecd93088714a15954cf880cbb2b2cf7c79661b99b2",
+  "localized_body_sha256": "f0bb79526026eb882f2a97537a212bdab21ae0c880a2a7aad650b1dc521824f6",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

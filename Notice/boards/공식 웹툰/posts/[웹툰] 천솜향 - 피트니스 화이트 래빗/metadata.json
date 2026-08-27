@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1575762,
   "folder": "[웹툰] 천솜향 - 피트니스 화이트 래빗",
-  "asset_folder": "[웹툰] 천솜향 - 피트니스 화이트 래빗",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 천솜향 - 피트니스 화이트 래빗/index.html",
   "title": "[웹툰] 천솜향 - 피트니스 화이트 래빗",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T14:56:33+09:00",
-  "updated_at": "2023-02-15T14:56:33+09:00",
+  "created_at": "2023-02-15T14:56:33",
+  "updated_at": "2023-02-15T14:56:33",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1575762",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjAw/MDAxNjc2NDQwNTU3NTc5.agayK8ITJMZSRNt7LXnHHLc8yx1ZOAbKIS0tCPKii0Yg.-nOdd0m8L3efCBW34W91lJPsQ_zchVfeDWnoG51BIKwg.PNG/20200325_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_2%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjAw/MDAxNjc2NDQwNTU3NTc5.agayK8ITJMZSRNt7LXnHHLc8yx1ZOAbKIS0tCPKii0Yg.-nOdd0m8L3efCBW34W91lJPsQ_zchVfeDWnoG51BIKwg.PNG/20200325_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_2%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1575762-1/9b7a4321b3635bfbfd67f0b7db2533aec0227c9a3ae0d9e13efaac82adb8cabb.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575762-1/9b7a4321b3635bfbfd67f0b7db2533aec0227c9a3ae0d9e13efaac82adb8cabb.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1575762-1/9b7a4321b3635bfbfd67f0b7db2533aec0227c9a3ae0d9e13efaac82adb8cabb.png",
+      "bytes": 2357835,
+      "sha256": "9b7a4321b3635bfbfd67f0b7db2533aec0227c9a3ae0d9e13efaac82adb8cabb",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjAw/MDAxNjc2NDQwNTU3NTc5.agayK8ITJMZSRNt7LXnHHLc8yx1ZOAbKIS0tCPKii0Yg.-nOdd0m8L3efCBW34W91lJPsQ_zchVfeDWnoG51BIKwg.PNG/20200325_%EC%B2%9C%EC%86%9C%ED%96%A5_%EC%9B%B9%ED%88%B0_2%ED%99%94.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 천솜향 - 피트니스 화이트 래빗/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%B2%9C%EC%86%9C%ED%96%A5%20-%20%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4%20%ED%99%94%EC%9D%B4%ED%8A%B8%20%EB%9E%98%EB%B9%97/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%B2%9C%EC%86%9C%ED%96%A5%20-%20%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4%20%ED%99%94%EC%9D%B4%ED%8A%B8%20%EB%9E%98%EB%B9%97/1.png",
-      "bytes": 2357835
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "71e34eb7f9a68d755c2ed0dd56df87541d54cf2e0d0f5556ce14fd46cb29a53a"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "6bf530244110371a9c0b0fc220f6c6a92fa2326af798e0ef3b1c7f13dd8b1c7e",
+  "localized_body_sha256": "af6a7eb1a64e2881ec644bbbf63cdb8867dfd02601b7853450fbcbba28dcdf7b"
 }

@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2023-03-10T12:22:03",
     "updated_at": "2023-03-10T12:22:03",
-    "read_count": 122,
+    "read_count": 127,
     "comment_count": 0,
     "buff_count": 0,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 하야미 카나데/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTAw/MDAxNjc4MzY4ODc0ODY5.3_duCBG0PgDkWxf1o00y7Yh1-mGUFlQdUnbT19fEa4Qg.ERNcwciDD1nO4b5nvccGxP0DIHkRAmKW5VXQOyu11w4g.PNG/%ED%95%98%EC%95%BC%EB%AF%B8_%EC%B9%B4%EB%82%98%EB%8D%B0.png",
-        "asset_path": "assets/30-illustration-profile/71/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/71/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/71/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMDlfMTAw/MDAxNjc4MzY4ODc0ODY5.3_duCBG0PgDkWxf1o00y7Yh1-mGUFlQdUnbT19fEa4Qg.ERNcwciDD1nO4b5nvccGxP0DIHkRAmKW5VXQOyu11w4g.PNG/%ED%95%98%EC%95%BC%EB%AF%B8_%EC%B9%B4%EB%82%98%EB%8D%B0.png",
+        "asset_path": "assets/30-illustration-profile/1675025-1/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675025-1/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675025-1/71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880.png",
         "bytes": 1611638,
         "sha256": "71ed216f2a9bd824ada1df706b2a436d568c70a2a7b2e02ab112d153b849b880",
         "content_type": "image/png",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

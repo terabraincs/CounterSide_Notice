@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 3928875,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 강습! 파사의 추격전대",
+    "folder": "[웹툰] ZL100 - 강습! 파사의 추격전대",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 강습! 파사의 추격전대",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-04-17T14:00:42+09:00",
-    "updated_at": "2024-04-17T14:00:42+09:00",
-    "view_count": 2270,
+    "created_at": "2024-04-17T14:00:42",
+    "updated_at": "2024-04-17T14:00:42",
+    "read_count": 2284,
     "comment_count": 6,
     "buff_count": 30,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/p17cvXX.jpeg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01HVMXNFN6BEG712AJN5BHZTGQ\",\"components\":[{\"id\":\"SE-bfd15680-8d3d-42ea-8db5-266f6c7eb5b4\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/p17cvXX.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/p17cvXX.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"p17cvXX.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-bf6d2ef2-7ea2-461a-8c0d-89e8241daf97\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/WvWVtAd.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/WvWVtAd.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":1470,\"originalWidth\":960,\"originalHeight\":1680,\"fileName\":\"WvWVtAd.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-a16302f3-97c9-446f-9b88-8e678ec8a87d\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/oJherGF.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/oJherGF.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":630,\"originalWidth\":960,\"originalHeight\":720,\"fileName\":\"oJherGF.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-7fdefce2-5447-4c51-8df9-40f662a7c412\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-539a2c7e-668a-4e82-8ca8-a6ceb82bea34\",\"nodes\":[{\"id\":\"SE-3bb72cb3-4dcf-48b6-a97e-6a31da6773b1\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":21,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3928875",
+    "local_url": "posts/[웹툰] ZL100 - 강습! 파사의 추격전대/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/p17cvXX.jpeg"
+        "source_url": "https://i.imgur.com/p17cvXX.jpeg",
+        "resolved_source_url": "https://i.imgur.com/p17cvXX.jpeg",
+        "asset_path": "assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "bytes": 78644,
+        "sha256": "da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/WvWVtAd.jpeg"
+        "source_url": "https://i.imgur.com/WvWVtAd.jpeg",
+        "resolved_source_url": "https://i.imgur.com/WvWVtAd.jpeg",
+        "asset_path": "assets/24-official-webtoon/3928875-2/6920801decd145e0438becbe612c1a96947168973fb18de0fb3029c4e8a53b5f.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3928875-2/6920801decd145e0438becbe612c1a96947168973fb18de0fb3029c4e8a53b5f.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3928875-2/6920801decd145e0438becbe612c1a96947168973fb18de0fb3029c4e8a53b5f.jpg",
+        "bytes": 330357,
+        "sha256": "6920801decd145e0438becbe612c1a96947168973fb18de0fb3029c4e8a53b5f",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://i.imgur.com/oJherGF.jpeg"
+        "source_url": "https://i.imgur.com/oJherGF.jpeg",
+        "resolved_source_url": "https://i.imgur.com/oJherGF.jpeg",
+        "asset_path": "assets/24-official-webtoon/3928875-3/c4b15a1ecdc12a12f4bb47bc455515e9ea957e7f7cb35e0cd7ce8c6344fed462.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3928875-3/c4b15a1ecdc12a12f4bb47bc455515e9ea957e7f7cb35e0cd7ce8c6344fed462.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/3928875-3/c4b15a1ecdc12a12f4bb47bc455515e9ea957e7f7cb35e0cd7ce8c6344fed462.jpg",
+        "bytes": 85156,
+        "sha256": "c4b15a1ecdc12a12f4bb47bc455515e9ea957e7f7cb35e0cd7ce8c6344fed462",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/3928875",
-    "title_folder": "[웹툰] ZL100 - 강습! 파사의 추격전대"
+    "image_count": 3,
+    "source_body_sha256": "64bc57b11d431647c7e51dead6d31e55787bbda64a22b9023a1187d5821e76f6",
+    "localized_body_sha256": "64bc57b11d431647c7e51dead6d31e55787bbda64a22b9023a1187d5821e76f6",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-bfd15680-8d3d-42ea-8db5-266f6c7eb5b4\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-bfd15680-8d3d-42ea-8db5-266f6c7eb5b4\", \"src\" : \"https://i.imgur.com/p17cvXX.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/p17cvXX.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-bf6d2ef2-7ea2-461a-8c0d-89e8241daf97\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-bf6d2ef2-7ea2-461a-8c0d-89e8241daf97\", \"src\" : \"https://i.imgur.com/WvWVtAd.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"1680\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/WvWVtAd.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a16302f3-97c9-446f-9b88-8e678ec8a87d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a16302f3-97c9-446f-9b88-8e678ec8a87d\", \"src\" : \"https://i.imgur.com/oJherGF.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"720\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/oJherGF.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-7fdefce2-5447-4c51-8df9-40f662a7c412\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-539a2c7e-668a-4e82-8ca8-a6ceb82bea34\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3bb72cb3-4dcf-48b6-a97e-6a31da6773b1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

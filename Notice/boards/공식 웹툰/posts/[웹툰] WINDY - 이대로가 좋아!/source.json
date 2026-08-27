@@ -1,33 +1,43 @@
 {
   "metadata_post": {
     "feed_id": 1894240,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] WINDY - 이대로가 좋아!",
+    "folder": "[웹툰] WINDY - 이대로가 좋아!",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] WINDY - 이대로가 좋아!",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2023-04-30T16:00:33+09:00",
-    "updated_at": "2023-04-30T16:00:33+09:00",
-    "view_count": 2683,
+    "created_at": "2023-04-30T16:00:33",
+    "updated_at": "2023-04-30T16:00:33",
+    "read_count": 2689,
     "comment_count": 9,
     "buff_count": 32,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.6.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"components\":[{\"id\":\"SE-c38686d8-6854-4052-8a69-006e9470d756\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":6062041,\"width\":840,\"widthPercentage\":0,\"height\":2240,\"originalWidth\":2400,\"originalHeight\":6400,\"fileName\":\"21화_수정_230405_PNG.png\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-4aa2ad76-8166-4200-9e67-64203f4e9540\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-4348a6ef-730f-476c-a68a-70c66fa7f3f0\",\"nodes\":[{\"id\":\"SE-47941ab5-20af-416e-a830-64c8209aa2f0\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}]},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1894240",
+    "local_url": "posts/[웹툰] WINDY - 이대로가 좋아!/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png",
+        "asset_path": "assets/24-official-webtoon/1894240-1/562f50a6ccd265f28b5c84a683e2bb6f0a3a7417d429c63cf9912672b7fac9d8.png",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1894240-1/562f50a6ccd265f28b5c84a683e2bb6f0a3a7417d429c63cf9912672b7fac9d8.png",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1894240-1/562f50a6ccd265f28b5c84a683e2bb6f0a3a7417d429c63cf9912672b7fac9d8.png",
+        "bytes": 6062041,
+        "sha256": "562f50a6ccd265f28b5c84a683e2bb6f0a3a7417d429c63cf9912672b7fac9d8",
+        "content_type": "image/png",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1894240",
-    "title_folder": "[웹툰] WINDY - 이대로가 좋아!"
+    "image_count": 1,
+    "source_body_sha256": "901679f22eee0857e2acf927872f6c2e51c8f5c89f9e84fedc56f515a5b25ea7",
+    "localized_body_sha256": "901679f22eee0857e2acf927872f6c2e51c8f5c89f9e84fedc56f515a5b25ea7",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c38686d8-6854-4052-8a69-006e9470d756\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-c38686d8-6854-4052-8a69-006e9470d756\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png?type=w1678\", \"originalWidth\" : \"2400\", \"originalHeight\" : \"6400\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyMzA0MjhfMjEx/MDAxNjgyNjU5Nzc2NzYw.1jR4_r2PsYg3dnpvTYh29pOUz4VeNtmV7n5_osttUwcg.CQ4mrkScYtolETngL-DwTXeUoCnZALT1iRb9-e8lOV4g.PNG/21%ED%99%94_%EC%88%98%EC%A0%95_230405_PNG.png?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-4aa2ad76-8166-4200-9e67-64203f4e9540\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4348a6ef-730f-476c-a68a-70c66fa7f3f0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-47941ab5-20af-416e-a830-64c8209aa2f0\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 1,
+    "failures": []
   }
 }

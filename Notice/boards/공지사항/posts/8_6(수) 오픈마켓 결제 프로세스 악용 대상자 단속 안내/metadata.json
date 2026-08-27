@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2025-08-06T11:00:33",
   "updated_at": "2025-08-06T11:00:33",
-  "read_count": 141,
+  "read_count": 145,
   "comment_count": 0,
   "buff_count": 0,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyNTA2MTFfMTE0/MDAxNzQ5NjA1ODQwODU2.SKF_nUD-cvgDTnR2frkpXZH5zZWgs0cyg_yCpaH-5KQg.4JY1vDljHD-PuGVBCR2i4Ca41l1aBQc7s8Dc8BnmfoMg.PNG/KR%EC%9D%BC%EB%B0%98%EA%B3%B5%EC%A7%80_%EB%B3%B8%EB%AC%B8_%EC%8D%B8%EB%84%AC_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD(%EC%A0%9C%EC%9E%AC)960X540.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png",
       "bytes": 590895,
       "sha256": "a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00",
       "content_type": "image/png",
-      "asset_path": "assets/11-notice/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/11-notice/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/00-shared/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/a1/a1d4d983dbb1e1ba81cbb48df023f1a429eb221f027738005660d91e62158a00.png",
+      "asset_storage": "common-board-header"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "691e1b2b7d3f20f28e612757beea0ddfe5e1bdd1f76f343322de0b0ee3254137",
-  "localized_body_sha256": "f6971c26c560bc1613b134273a4fe72a4a15825365a05051b078f8b4dab4359f",
+  "localized_body_sha256": "e5a7dd7460ea2adb58a32bb64434637ffe708d9e67a1f8366871ce7ff9196dfd",
   "group_name": "공지사항",
   "board_folder": "공지사항",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

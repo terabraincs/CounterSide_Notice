@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 2667950,
   "folder": "[웹툰] windy - 쉬는 것도 중요해!",
-  "asset_folder": "[웹툰] windy - 쉬는 것도 중요해!",
   "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 쉬는 것도 중요해!/index.html",
   "title": "[웹툰] windy - 쉬는 것도 중요해!",
   "author": "GM 이수연",
-  "created_at": "2023-08-23T14:00:38+09:00",
-  "updated_at": "2023-08-23T14:00:38+09:00",
+  "created_at": "2023-08-23T14:00:38",
+  "updated_at": "2023-08-23T14:00:38",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2667950",
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/yKDSdj6.jpg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 쉬는 것도 중요해!/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%89%AC%EB%8A%94%20%EA%B2%83%EB%8F%84%20%EC%A4%91%EC%9A%94%ED%95%B4%21/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%89%AC%EB%8A%94%20%EA%B2%83%EB%8F%84%20%EC%A4%91%EC%9A%94%ED%95%B4%21/1.jpg",
-      "bytes": 1356303
+      "resolved_source_url": "https://i.imgur.com/yKDSdj6.jpg",
+      "asset_path": "assets/24-official-webtoon/2667950-1/44daeadd4f62ebf862c325c981ae235c0cc92837acd0c9be0a68ad347db12e67.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2667950-1/44daeadd4f62ebf862c325c981ae235c0cc92837acd0c9be0a68ad347db12e67.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2667950-1/44daeadd4f62ebf862c325c981ae235c0cc92837acd0c9be0a68ad347db12e67.jpg",
+      "bytes": 1356303,
+      "sha256": "44daeadd4f62ebf862c325c981ae235c0cc92837acd0c9be0a68ad347db12e67",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "622dfd8fceff78b3ac0c2c72787f3c9bf614da0d55fc2a10a00e023aee53d88d"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "d9f62cde40e5b0c52ceedfb76b6097c3fbb3b311dfd9c93e85e85a381a64cc3a",
+  "localized_body_sha256": "e4ec78d5ed870a069fb6d5143dc1aa797d1cc7015d05eb41ea51f2e51f586941"
 }

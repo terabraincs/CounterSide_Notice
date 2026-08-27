@@ -1,38 +1,52 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576633,
   "folder": "[웹툰] 네모가 - 파렴치한 의상",
-  "asset_folder": "[웹툰] 네모가 - 파렴치한 의상",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 네모가 - 파렴치한 의상/index.html",
   "title": "[웹툰] 네모가 - 파렴치한 의상",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:40:26+09:00",
-  "updated_at": "2023-02-15T17:40:26+09:00",
+  "created_at": "2023-02-15T17:40:26",
+  "updated_at": "2023-02-15T17:40:26",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576633",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTYx/MDAxNjc2NDUwNDEwNzQ5.tA0diQoVseqNgq_WWiHkHEqNxmRek32hqJA7Iuw5Gjsg.ckXyUJRjCzzjdlnhlqG8aqs-uKKR5cA-HQWElT0M7WAg.JPEG/4%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTYx/MDAxNjc2NDUwNDEwNzQ5.tA0diQoVseqNgq_WWiHkHEqNxmRek32hqJA7Iuw5Gjsg.ckXyUJRjCzzjdlnhlqG8aqs-uKKR5cA-HQWElT0M7WAg.JPEG/4%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.jpg",
+      "asset_path": "assets/24-official-webtoon/1576633-1/75aa2fbfb7f73eb9902590c65106fe2db6502734bdb90375dfbdd4badd9b8fc4.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576633-1/75aa2fbfb7f73eb9902590c65106fe2db6502734bdb90375dfbdd4badd9b8fc4.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576633-1/75aa2fbfb7f73eb9902590c65106fe2db6502734bdb90375dfbdd4badd9b8fc4.jpg",
+      "bytes": 275127,
+      "sha256": "75aa2fbfb7f73eb9902590c65106fe2db6502734bdb90375dfbdd4badd9b8fc4",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTYx/MDAxNjc2NDUwNDEwNzQ5.tA0diQoVseqNgq_WWiHkHEqNxmRek32hqJA7Iuw5Gjsg.ckXyUJRjCzzjdlnhlqG8aqs-uKKR5cA-HQWElT0M7WAg.JPEG/4%ED%99%94%EC%99%84%EC%84%B1%EC%9B%90%EA%B3%A0.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 파렴치한 의상/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%ED%8C%8C%EB%A0%B4%EC%B9%98%ED%95%9C%20%EC%9D%98%EC%83%81/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%ED%8C%8C%EB%A0%B4%EC%B9%98%ED%95%9C%20%EC%9D%98%EC%83%81/1.jpg",
-      "bytes": 275127
+      "asset_storage": "post-copy"
     },
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMy/MDAxNjc2NDUwNDEyODAy.nVf5B6QQ2wqGdXZ5MdAypeFsXFhzGI0LOiWC17pA2jMg.-k22ZaaIQPCWaUn9LF6YmPi6n_KIfO8XYbhJrUjnfQog.PNG/4%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMy/MDAxNjc2NDUwNDEyODAy.nVf5B6QQ2wqGdXZ5MdAypeFsXFhzGI0LOiWC17pA2jMg.-k22ZaaIQPCWaUn9LF6YmPi6n_KIfO8XYbhJrUjnfQog.PNG/4%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/1576633-2/98e4837ccbfb8c75fb1b8ed0031fe05b269f35d0da6b24f8278d81ef5462b5a5.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576633-2/98e4837ccbfb8c75fb1b8ed0031fe05b269f35d0da6b24f8278d81ef5462b5a5.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576633-2/98e4837ccbfb8c75fb1b8ed0031fe05b269f35d0da6b24f8278d81ef5462b5a5.png",
+      "bytes": 263041,
+      "sha256": "98e4837ccbfb8c75fb1b8ed0031fe05b269f35d0da6b24f8278d81ef5462b5a5",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 2,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjMy/MDAxNjc2NDUwNDEyODAy.nVf5B6QQ2wqGdXZ5MdAypeFsXFhzGI0LOiWC17pA2jMg.-k22ZaaIQPCWaUn9LF6YmPi6n_KIfO8XYbhJrUjnfQog.PNG/4%ED%99%94.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 네모가 - 파렴치한 의상/2.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%ED%8C%8C%EB%A0%B4%EC%B9%98%ED%95%9C%20%EC%9D%98%EC%83%81/2.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EB%84%A4%EB%AA%A8%EA%B0%80%20-%20%ED%8C%8C%EB%A0%B4%EC%B9%98%ED%95%9C%20%EC%9D%98%EC%83%81/2.png",
-      "bytes": 263041
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 2,
-  "localized_body_sha256": "afedeb34d3a3d586ffe9f4c94eb7ae458ed79183f250f29f19ed974dcb5b11b7"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "b51030b0f3c79a1fb6807f38bd2166597dbadd0c6e137463c4651c35140c48d2",
+  "localized_body_sha256": "db48ea8ca9c7901f2fb8c3ebec3c0f619f604c6de7320cd8d7ca33a6b356787c"
 }

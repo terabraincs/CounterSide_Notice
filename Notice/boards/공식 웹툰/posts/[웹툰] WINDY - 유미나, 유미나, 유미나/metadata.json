@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577690,
   "folder": "[웹툰] WINDY - 유미나, 유미나, 유미나",
-  "asset_folder": "[웹툰] WINDY - 유미나, 유미나, 유미나",
   "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 유미나, 유미나, 유미나/index.html",
   "title": "[웹툰] WINDY - 유미나, 유미나, 유미나",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:21:07+09:00",
-  "updated_at": "2023-02-15T20:21:07+09:00",
+  "created_at": "2023-02-15T20:21:07",
+  "updated_at": "2023-02-15T20:21:07",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577690",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjIw/MDAxNjc2NDU5OTg2MjM0.8LJljkcXWcF0DjvLGIq0UnpvVKNn-LM7ApBLnHvEipsg.uhGcqCdbIr4NGx7IAOYELWTje0qVWHLIL0T2h0oEj38g.PNG/16%ED%99%94%EC%99%84%EC%84%B1221121PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjIw/MDAxNjc2NDU5OTg2MjM0.8LJljkcXWcF0DjvLGIq0UnpvVKNn-LM7ApBLnHvEipsg.uhGcqCdbIr4NGx7IAOYELWTje0qVWHLIL0T2h0oEj38g.PNG/16%ED%99%94%EC%99%84%EC%84%B1221121PNG.png",
+      "asset_path": "assets/24-official-webtoon/1577690-1/d670d9152620ae52b75d190d55f2670098c9a41ebd3dea67ef25a242612a9e90.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577690-1/d670d9152620ae52b75d190d55f2670098c9a41ebd3dea67ef25a242612a9e90.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577690-1/d670d9152620ae52b75d190d55f2670098c9a41ebd3dea67ef25a242612a9e90.png",
+      "bytes": 2159184,
+      "sha256": "d670d9152620ae52b75d190d55f2670098c9a41ebd3dea67ef25a242612a9e90",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMjIw/MDAxNjc2NDU5OTg2MjM0.8LJljkcXWcF0DjvLGIq0UnpvVKNn-LM7ApBLnHvEipsg.uhGcqCdbIr4NGx7IAOYELWTje0qVWHLIL0T2h0oEj38g.PNG/16%ED%99%94%EC%99%84%EC%84%B1221121PNG.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] WINDY - 유미나, 유미나, 유미나/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EC%9C%A0%EB%AF%B8%EB%82%98%2C%20%EC%9C%A0%EB%AF%B8%EB%82%98%2C%20%EC%9C%A0%EB%AF%B8%EB%82%98/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EC%9C%A0%EB%AF%B8%EB%82%98%2C%20%EC%9C%A0%EB%AF%B8%EB%82%98%2C%20%EC%9C%A0%EB%AF%B8%EB%82%98/1.png",
-      "bytes": 2159184
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "536ad164266a8e84051458ae1d92242daab5ae2c1d0b779e8a8e8f7b35c4f656"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "b1dccf17c700b9d93353006260ba7e329625e581f25e19815de8e488ba27a0cb",
+  "localized_body_sha256": "7a2618e8fc80bbf6444439354dd3e7f0a2adda6c606ec90f08a570e3f04707fa"
 }

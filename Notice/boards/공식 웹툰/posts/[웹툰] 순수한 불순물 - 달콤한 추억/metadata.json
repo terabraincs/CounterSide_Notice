@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1576561,
   "folder": "[웹툰] 순수한 불순물 - 달콤한 추억",
-  "asset_folder": "[웹툰] 순수한 불순물 - 달콤한 추억",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 달콤한 추억/index.html",
   "title": "[웹툰] 순수한 불순물 - 달콤한 추억",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T17:29:28+09:00",
-  "updated_at": "2023-02-15T17:29:28+09:00",
+  "created_at": "2023-02-15T17:29:28",
+  "updated_at": "2023-02-15T17:29:28",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1576561",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTA4/MDAxNjc2NDQ5NzUxOTI2.aeWPYGv6PV31NeYI5OIYu-H28jIv5eS3Rf0LCwJoQmYg.CH-HRgr_ZmAzXC_eL6cjS0-6xVshAaoZ1vAxg8mgmYIg.JPEG/size15.jpg",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTA4/MDAxNjc2NDQ5NzUxOTI2.aeWPYGv6PV31NeYI5OIYu-H28jIv5eS3Rf0LCwJoQmYg.CH-HRgr_ZmAzXC_eL6cjS0-6xVshAaoZ1vAxg8mgmYIg.JPEG/size15.jpg",
+      "asset_path": "assets/24-official-webtoon/1576561-1/16afe7ac64639800863b3190203dc4878437298d7fa2fe2a672a062af0429524.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576561-1/16afe7ac64639800863b3190203dc4878437298d7fa2fe2a672a062af0429524.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1576561-1/16afe7ac64639800863b3190203dc4878437298d7fa2fe2a672a062af0429524.jpg",
+      "bytes": 153807,
+      "sha256": "16afe7ac64639800863b3190203dc4878437298d7fa2fe2a672a062af0429524",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTA4/MDAxNjc2NDQ5NzUxOTI2.aeWPYGv6PV31NeYI5OIYu-H28jIv5eS3Rf0LCwJoQmYg.CH-HRgr_ZmAzXC_eL6cjS0-6xVshAaoZ1vAxg8mgmYIg.JPEG/size15.jpg?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 달콤한 추억/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EB%8B%AC%EC%BD%A4%ED%95%9C%20%EC%B6%94%EC%96%B5/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%EB%8B%AC%EC%BD%A4%ED%95%9C%20%EC%B6%94%EC%96%B5/1.jpg",
-      "bytes": 153807
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "810b42c027a4f243dc19f8f8940af30d6a6f061c9e0ccd409f89fa5f31a5909f"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "e7054a98fe4f36ab2245676f2bd919c40fd29156143612fcce545ae724b3e10d",
+  "localized_body_sha256": "28c698407e68919bc38e6c98b16651781e0a055a3fba69d664012e8cb08123f5"
 }

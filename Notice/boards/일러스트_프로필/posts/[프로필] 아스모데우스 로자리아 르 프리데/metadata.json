@@ -16,21 +16,23 @@
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTBfMTU4/MDAxNjc4NDEwNTQ2OTA5.DMgPn-Hc81Sv7t-2kK3_gq4gORLHfSxj67UBurnXNLcg.qAAEN5p3-0Kx7LUehYcpIgpE3MF69FWyFs1-5GOTIV0g.PNG/%EB%A1%9C%EC%9E%90%EB%A6%AC%EC%95%84_%ED%94%84%EB%A1%9C%ED%95%84.png",
-      "asset_path": "assets/12-update-maintenance/2e/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/2e/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/2e/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAzMTBfMTU4/MDAxNjc4NDEwNTQ2OTA5.DMgPn-Hc81Sv7t-2kK3_gq4gORLHfSxj67UBurnXNLcg.qAAEN5p3-0Kx7LUehYcpIgpE3MF69FWyFs1-5GOTIV0g.PNG/%EB%A1%9C%EC%9E%90%EB%A6%AC%EC%95%84_%ED%94%84%EB%A1%9C%ED%95%84.png",
+      "asset_path": "assets/30-illustration-profile/1675567-1/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675567-1/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/1675567-1/2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb.png",
       "bytes": 2360011,
       "sha256": "2ed250643c1cd06b97c7689c5f39dcdeb0ecaad7b9c86a70fde24e96dc5c0ffb",
       "content_type": "image/png",
       "archival_status": "live",
-      "archive_source_url": ""
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "external_embed_count": 0,
   "link_card_count": 0,
   "source_body_sha256": "02354e798a74d655166ca0712f0effab6a6092fa7f9ae56de4dcb1f7ebfbc749",
-  "localized_body_sha256": "a5e5b5111994b35fe213450ebd97bc63233886f8d876db3794e348a1fc5b969e"
+  "localized_body_sha256": "bc5e74bf8a41308e7b5aababd638076be9082983276eee1acf0104f94a366fc0"
 }

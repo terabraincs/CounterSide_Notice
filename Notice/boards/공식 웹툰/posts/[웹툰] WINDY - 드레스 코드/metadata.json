@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 1577833,
   "folder": "[웹툰] WINDY - 드레스 코드",
-  "asset_folder": "[웹툰] WINDY - 드레스 코드",
   "local_url": "boards/공식 웹툰/posts/[웹툰] WINDY - 드레스 코드/index.html",
   "title": "[웹툰] WINDY - 드레스 코드",
   "author": "GM 이수연",
-  "created_at": "2023-02-15T20:44:47+09:00",
-  "updated_at": "2023-02-15T20:44:47+09:00",
+  "created_at": "2023-02-15T20:44:47",
+  "updated_at": "2023-02-15T20:44:47",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/1577833",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png",
+      "asset_path": "assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/1577833-1/337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a.png",
+      "bytes": 1564146,
+      "sha256": "337ac30912fe371b3cdf511349bdcdd139c6f718971111ac10da6daf97b5f21a",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzAyMTVfMTAz/MDAxNjc2NDYwMTgyMDQy.Cd38RctZB_zOo68rwJ7NvdDfDtdoAd1N-5e1_6KiJAUg.5brdZkceX98OxO0XJ0kJqPM0V_e6_kNKAtq6qFHQdjwg.PNG/18%ED%99%94%EC%99%84%EC%84%B1221219PNG.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] WINDY - 드레스 코드/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EB%93%9C%EB%A0%88%EC%8A%A4%20%EC%BD%94%EB%93%9C/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20WINDY%20-%20%EB%93%9C%EB%A0%88%EC%8A%A4%20%EC%BD%94%EB%93%9C/1.png",
-      "bytes": 1564146
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "b80cc8aeea9ddbb28c837b1f4be3964c24f3deff0d64408f0ec83b34f424eef7"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "1df93bf5f400cb4d7863cadd9b116e38842354347a42ca81271f0ac2ccf14724",
+  "localized_body_sha256": "f8d5fd791f8252dbaa93827d9d1cac2d85d070a0a3c3a01293270e374f861041"
 }

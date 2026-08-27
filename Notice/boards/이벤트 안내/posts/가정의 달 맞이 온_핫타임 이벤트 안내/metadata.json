@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2024-04-30T17:00:41",
   "updated_at": "2024-04-30T17:00:41",
-  "read_count": 512,
+  "read_count": 516,
   "comment_count": 0,
   "buff_count": 6,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/31cXdus.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/73/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/3990962-1/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png",
       "bytes": 352695,
       "sha256": "73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1",
       "content_type": "image/png",
-      "asset_path": "assets/16-event-guide/73/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/73/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/16-event-guide/3990962-1/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/16-event-guide/3990962-1/73ec2b4d9f3951518ea3d434e2cd3d7e6fe36617910b5829af4542e4f59af0b1.png",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "d087f826aaf764a14cd011ebce12e99dcc72374f1f6c27f4aa91349cd2c2f08a",
-  "localized_body_sha256": "021cf1352aa4c5f48546c5bc8ce6da64c4b323877cacf03d2902ee10ea19289a",
+  "localized_body_sha256": "74a03898a0f4a42e18aaf9bca439fe81604ddc75f69d7e490bc094e6656f3fad",
   "group_name": "이벤트",
   "board_folder": "이벤트 안내",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

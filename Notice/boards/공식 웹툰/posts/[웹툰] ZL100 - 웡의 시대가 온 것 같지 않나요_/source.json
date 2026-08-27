@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 6824471,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - 웡의 시대가 온 것 같지 않나요?",
+    "folder": "[웹툰] ZL100 - 웡의 시대가 온 것 같지 않나요_",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - 웡의 시대가 온 것 같지 않나요?",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2025-10-22T10:00:30+09:00",
-    "updated_at": "2025-10-22T10:00:30+09:00",
-    "view_count": 1327,
+    "created_at": "2025-10-22T10:00:30",
+    "updated_at": "2025-10-22T10:00:30",
+    "read_count": 1347,
     "comment_count": 2,
-    "buff_count": 15,
+    "buff_count": 16,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01K82WZ43GJKVFTJ183GHP6KD7\",\"components\":[{\"id\":\"SE-89075e3e-fd69-4de5-bf4d-78a7b01c50fa\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\",\"internalResource\":true,\"represent\":true,\"path\":\"/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":207876,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"네이버_라운지썸네일_공식웹툰_960x540.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-dd16725e-590e-4406-b25c-f49756148900\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":1680905,\"width\":840,\"widthPercentage\":0,\"height\":1772,\"originalWidth\":960,\"originalHeight\":2026,\"fileName\":\"1.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-0c2eb366-936a-41f3-82f0-b35a698eff99\",\"layout\":\"default\",\"src\":\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg?type=w1678\",\"internalResource\":true,\"represent\":false,\"path\":\"/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg\",\"domain\":\"https://nng-phinf.pstatic.net\",\"fileSize\":446573,\"width\":840,\"widthPercentage\":0,\"height\":918,\"originalWidth\":960,\"originalHeight\":1050,\"fileName\":\"2.jpg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"local\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-79f003da-77b3-489f-9af0-5d906373926b\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-8cb71194-7ea2-4090-8cc7-71eeb0fce2a6\",\"nodes\":[{\"id\":\"SE-0a63a012-1391-4b2a-8378-b511b12d078b\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":691,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6824471",
+    "local_url": "posts/[웹툰] ZL100 - 웡의 시대가 온 것 같지 않나요_/index.html",
     "images": [
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg",
+        "asset_path": "assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/6d/6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098.jpg",
+        "bytes": 207876,
+        "sha256": "6d8083f0d0c0140bd1b033438e4fa7757263f31fde98cd2c89f38523f7bec098",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg",
+        "asset_path": "assets/24-official-webtoon/6824471-2/b54f1920652f5f3cfcbeffa3491a10bed4c4993e29abb4d7dfaf715ff3b1b38e.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6824471-2/b54f1920652f5f3cfcbeffa3491a10bed4c4993e29abb4d7dfaf715ff3b1b38e.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6824471-2/b54f1920652f5f3cfcbeffa3491a10bed4c4993e29abb4d7dfaf715ff3b1b38e.jpg",
+        "bytes": 1680905,
+        "sha256": "b54f1920652f5f3cfcbeffa3491a10bed4c4993e29abb4d7dfaf715ff3b1b38e",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg?type=w1678"
+        "source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg",
+        "asset_path": "assets/24-official-webtoon/6824471-3/0309a14d3594a3d7f14c51716985d5f97b23daf64e27cb2d586d6c29635c0a05.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6824471-3/0309a14d3594a3d7f14c51716985d5f97b23daf64e27cb2d586d6c29635c0a05.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/6824471-3/0309a14d3594a3d7f14c51716985d5f97b23daf64e27cb2d586d6c29635c0a05.jpg",
+        "bytes": 446573,
+        "sha256": "0309a14d3594a3d7f14c51716985d5f97b23daf64e27cb2d586d6c29635c0a05",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/6824471",
-    "title_folder": "[웹툰] ZL100 - 웡의 시대가 온 것 같지 않나요_"
+    "image_count": 3,
+    "source_body_sha256": "01ab31ff1b4f6972bae9782797aa2dbd3d9d961fca47b01fecc74f60c946f9ba",
+    "localized_body_sha256": "01ab31ff1b4f6972bae9782797aa2dbd3d9d961fca47b01fecc74f60c946f9ba",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-89075e3e-fd69-4de5-bf4d-78a7b01c50fa\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-89075e3e-fd69-4de5-bf4d-78a7b01c50fa\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMTk1/MDAxNzYxMDM0MTA1OTY1.mjybDBhWrl3Mf7quKhnfYw0xL19Y7KBGm1e2FBNeF38g.8kZIlspWC4qjHCUc5Tvw0fG8tsskrQgYwQCwiQdIYcUg.JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%9D%BC%EC%9A%B4%EC%A7%80%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B3%B5%EC%8B%9D%EC%9B%B9%ED%88%B0_960x540.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-89075e3e-fd69-4de5-bf4d-78a7b01c50fa\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dd16725e-590e-4406-b25c-f49756148900\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-dd16725e-590e-4406-b25c-f49756148900\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"2026\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjA3/MDAxNzYxMDM0MTEyMjcx.uRtGRhf4Ec0kTGCivHZ4ExG6nSUFPrQ5czYnXy2BxNIg.4_6zD91BQUMmAw1et1JUATBJOKdO_IrkiC6SKeun4-gg.JPEG/1.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-dd16725e-590e-4406-b25c-f49756148900\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0c2eb366-936a-41f3-82f0-b35a698eff99\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-0c2eb366-936a-41f3-82f0-b35a698eff99\", \"src\" : \"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg?type=w1678\", \"originalWidth\" : \"960\", \"originalHeight\" : \"1050\", \"linkUse\" : \"false\", \"link\" : \"\" }'>\n                                        <img src=\"https://nng-phinf.pstatic.net/MjAyNTEwMjFfMjYz/MDAxNzYxMDM0MTEyMjUx.knsiJpKDOW66ctpBuhHmldHuXsR-vmHtpPN_9KC-Xmsg.EYLM5mJivN79viHY53CB-0NvDez14fauIw-4y3wIMPog.JPEG/2.jpg?type=w1678\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_image\", \"id\": \"SE-0c2eb366-936a-41f3-82f0-b35a698eff99\", \"data\": {\"ctype\": \"image\" }}'></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-79f003da-77b3-489f-9af0-5d906373926b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-8cb71194-7ea2-4090-8cc7-71eeb0fce2a6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0a63a012-1391-4b2a-8378-b511b12d078b\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2='{\"type\": \"v2_text\", \"id\": \"SE-79f003da-77b3-489f-9af0-5d906373926b\", \"data\": {\"ctype\": \"text\"  }}'></script>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

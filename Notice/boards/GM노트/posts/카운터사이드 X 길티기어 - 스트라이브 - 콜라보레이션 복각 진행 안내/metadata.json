@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2023-05-31T20:30:27",
   "updated_at": "2023-05-31T20:30:27",
-  "read_count": 4591,
+  "read_count": 4598,
   "comment_count": 9,
   "buff_count": 7,
   "nerf_count": 1,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://www.counterside.com/datas/seditor/13799a235b10a03183c8157d2416de84_1685525750_1972.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/0a/0a246d93697227ef15bba3d24f8d267832f374fda86e50ebfb245ccb9f80e99a.jpg",
-      "bytes": 279772,
-      "sha256": "0a246d93697227ef15bba3d24f8d267832f374fda86e50ebfb245ccb9f80e99a",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/2049443-1/f72a5b06f1ee338122836e43bf2231dbebc39e2a0ea247ecfee66d615ae34fbe.jpg",
+      "bytes": 265321,
+      "sha256": "f72a5b06f1ee338122836e43bf2231dbebc39e2a0ea247ecfee66d615ae34fbe",
       "content_type": "image/jpeg",
-      "asset_path": "assets/13-gm-note/0a/0a246d93697227ef15bba3d24f8d267832f374fda86e50ebfb245ccb9f80e99a.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/0a/0a246d93697227ef15bba3d24f8d267832f374fda86e50ebfb245ccb9f80e99a.jpg"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/13-gm-note/2049443-1/f72a5b06f1ee338122836e43bf2231dbebc39e2a0ea247ecfee66d615ae34fbe.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/13-gm-note/2049443-1/f72a5b06f1ee338122836e43bf2231dbebc39e2a0ea247ecfee66d615ae34fbe.jpg",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "d197a574cd7887808198509839bc32b89862e9e46825e94385cca9b4a74abeae",
-  "localized_body_sha256": "d98a1c1898e21424637473918efa418d96ad71ac11c6d024a31d46b01af4190c",
+  "localized_body_sha256": "ca49996d4a85396cd2005ceab8d561ce2729f385f578f20304a63206dd4759bf",
   "group_name": "공지사항",
   "board_folder": "GM노트",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

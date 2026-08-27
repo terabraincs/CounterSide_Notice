@@ -1,39 +1,71 @@
 {
   "metadata_post": {
     "feed_id": 4227092,
-    "lounge_id": "COUNTERSIDE",
-    "lounge_name": "카운터사이드",
+    "title": "[웹툰] ZL100 - BAN",
+    "folder": "[웹툰] ZL100 - BAN",
     "board_id": 24,
     "board_name": "공식 웹툰",
-    "title": "[웹툰] ZL100 - BAN",
     "author": "GM 이수연",
-    "author_level": 15,
-    "author_id_hash": "3985e2d4e2c6c67bf279227a11e670d2",
-    "created_at": "2024-06-12T14:00:36+09:00",
-    "updated_at": "2024-06-12T14:00:36+09:00",
-    "view_count": 2187,
+    "created_at": "2024-06-12T14:00:36",
+    "updated_at": "2024-06-12T14:00:36",
+    "read_count": 2197,
     "comment_count": 4,
     "buff_count": 22,
     "nerf_count": 0,
     "is_pinned": false,
-    "is_hidden_by_cleanbot": false,
-    "representative_image_url": "https://i.imgur.com/DduZRI7.jpeg",
-    "content_type": "json",
-    "content_text": "",
-    "content_raw": "{\"document\":{\"version\":\"2.8.0\",\"theme\":\"default\",\"language\":\"ko-KR\",\"id\":\"01J035K13G21F8TDSPR2QRGBT6\",\"components\":[{\"id\":\"SE-6a21f6f7-ff0d-4106-b55d-0e569ce38d6f\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/DduZRI7.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/DduZRI7.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":472,\"originalWidth\":960,\"originalHeight\":540,\"fileName\":\"DduZRI7.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-a5c278fb-fd9c-4a27-8c53-f768f2a0a0cc\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/wKCHcZg.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/wKCHcZg.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":1772,\"originalWidth\":960,\"originalHeight\":2026,\"fileName\":\"wKCHcZg.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-af67bf17-aaab-4e1f-b5be-28327783ae3b\",\"layout\":\"default\",\"src\":\"https://i.imgur.com/aPs6jSK.jpeg\",\"internalResource\":false,\"represent\":false,\"path\":\"/aPs6jSK.jpeg\",\"domain\":\"https://i.imgur.com\",\"fileSize\":0,\"width\":840,\"widthPercentage\":0,\"height\":677,\"originalWidth\":960,\"originalHeight\":774,\"fileName\":\"aPs6jSK.jpeg\",\"caption\":null,\"format\":\"normal\",\"displayFormat\":\"normal\",\"imageLoaded\":true,\"contentMode\":\"fit\",\"origin\":{\"srcFrom\":\"copyUrl\",\"@ctype\":\"imageOrigin\"},\"@ctype\":\"image\"},{\"id\":\"SE-4ceded68-1c29-4aa1-9324-21331f8e5470\",\"layout\":\"default\",\"value\":[{\"id\":\"SE-43722f3a-ea28-43fd-83dc-58ec0ce16e72\",\"nodes\":[{\"id\":\"SE-0cb7e9a0-e228-4225-bceb-51e1798b24fc\",\"value\":\"\",\"@ctype\":\"textNode\"}],\"@ctype\":\"paragraph\"}],\"@ctype\":\"text\"}],\"di\":{\"dif\":false,\"dio\":[{\"dis\":\"N\",\"dia\":{\"t\":0,\"p\":0,\"st\":21,\"sk\":0}}]}},\"documentId\":\"\"}",
+    "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4227092",
+    "local_url": "posts/[웹툰] ZL100 - BAN/index.html",
     "images": [
       {
-        "url": "https://i.imgur.com/DduZRI7.jpeg"
+        "source_url": "https://i.imgur.com/DduZRI7.jpeg",
+        "resolved_source_url": "https://i.imgur.com/DduZRI7.jpeg",
+        "asset_path": "assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/00-shared/da/da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed.jpg",
+        "bytes": 78644,
+        "sha256": "da036f93d5a4fbe861f04c2aaead1a94bfe8a391b4081902a7267f539f2fc6ed",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "common-board-header"
       },
       {
-        "url": "https://i.imgur.com/wKCHcZg.jpeg"
+        "source_url": "https://i.imgur.com/wKCHcZg.jpeg",
+        "resolved_source_url": "https://i.imgur.com/wKCHcZg.jpeg",
+        "asset_path": "assets/24-official-webtoon/4227092-2/bb9113b4f711f97e27acfddfcd98de7a9722e2005d864b05b86054b527304154.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4227092-2/bb9113b4f711f97e27acfddfcd98de7a9722e2005d864b05b86054b527304154.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4227092-2/bb9113b4f711f97e27acfddfcd98de7a9722e2005d864b05b86054b527304154.jpg",
+        "bytes": 703047,
+        "sha256": "bb9113b4f711f97e27acfddfcd98de7a9722e2005d864b05b86054b527304154",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 2,
+        "asset_storage": "post-copy"
       },
       {
-        "url": "https://i.imgur.com/aPs6jSK.jpeg"
+        "source_url": "https://i.imgur.com/aPs6jSK.jpeg",
+        "resolved_source_url": "https://i.imgur.com/aPs6jSK.jpeg",
+        "asset_path": "assets/24-official-webtoon/4227092-3/efdd20d8b698bac1bf07c63d5599e3fca116430ffdff6f8babc7da44a7a79967.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4227092-3/efdd20d8b698bac1bf07c63d5599e3fca116430ffdff6f8babc7da44a7a79967.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/4227092-3/efdd20d8b698bac1bf07c63d5599e3fca116430ffdff6f8babc7da44a7a79967.jpg",
+        "bytes": 182377,
+        "sha256": "efdd20d8b698bac1bf07c63d5599e3fca116430ffdff6f8babc7da44a7a79967",
+        "content_type": "image/jpeg",
+        "archival_status": "live",
+        "archive_source_url": "",
+        "number": 3,
+        "asset_storage": "post-copy"
       }
     ],
-    "links": [],
-    "url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/4227092",
-    "title_folder": "[웹툰] ZL100 - BAN"
+    "image_count": 3,
+    "source_body_sha256": "6f978f79f8401cbfef1084fbc837d44c6523cae5c46b8ae79fb4cc3c82615358",
+    "localized_body_sha256": "6f978f79f8401cbfef1084fbc837d44c6523cae5c46b8ae79fb4cc3c82615358",
+    "group_name": "공식 미디어",
+    "asset_folder": "24-official-webtoon",
+    "source_body": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-6a21f6f7-ff0d-4106-b55d-0e569ce38d6f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-6a21f6f7-ff0d-4106-b55d-0e569ce38d6f\", \"src\" : \"https://i.imgur.com/DduZRI7.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"540\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/DduZRI7.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a5c278fb-fd9c-4a27-8c53-f768f2a0a0cc\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-a5c278fb-fd9c-4a27-8c53-f768f2a0a0cc\", \"src\" : \"https://i.imgur.com/wKCHcZg.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"2026\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/wKCHcZg.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-af67bf17-aaab-4e1f-b5be-28327783ae3b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\" >\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata='{\"id\" : \"SE-af67bf17-aaab-4e1f-b5be-28327783ae3b\", \"src\" : \"https://i.imgur.com/aPs6jSK.jpeg\", \"originalWidth\" : \"960\", \"originalHeight\" : \"774\", \"linkUse\" : \"false\", \"link\" : \"\"}'>\n                                        <img src=\"https://i.imgur.com/aPs6jSK.jpeg\" alt=\"\" class=\"se-image-resource\" />\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-4ceded68-1c29-4aa1-9324-21331f8e5470\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-43722f3a-ea28-43fd-83dc-58ec0ce16e72\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0cb7e9a0-e228-4225-bceb-51e1798b24fc\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+    "source_image_count": 3,
+    "failures": []
   }
 }

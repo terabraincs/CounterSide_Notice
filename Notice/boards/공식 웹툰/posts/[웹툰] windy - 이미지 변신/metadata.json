@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 2964761,
   "folder": "[웹툰] windy - 이미지 변신",
-  "asset_folder": "[웹툰] windy - 이미지 변신",
   "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 이미지 변신/index.html",
   "title": "[웹툰] windy - 이미지 변신",
   "author": "GM 이수연",
-  "created_at": "2023-10-25T14:23:33+09:00",
-  "updated_at": "2023-10-25T14:23:33+09:00",
+  "created_at": "2023-10-25T14:23:33",
+  "updated_at": "2023-10-25T14:23:33",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2964761",
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/t2sRHkD.png",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 이미지 변신/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EB%B3%80%EC%8B%A0/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EB%B3%80%EC%8B%A0/1.png",
-      "bytes": 5033859
+      "resolved_source_url": "https://i.imgur.com/t2sRHkD.png",
+      "asset_path": "assets/24-official-webtoon/2964761-1/a6293c1272c1285d47f4bfdd451f8cbdccf9d52bdad39b3568cf9a52ddaa5892.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2964761-1/a6293c1272c1285d47f4bfdd451f8cbdccf9d52bdad39b3568cf9a52ddaa5892.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2964761-1/a6293c1272c1285d47f4bfdd451f8cbdccf9d52bdad39b3568cf9a52ddaa5892.png",
+      "bytes": 5033859,
+      "sha256": "a6293c1272c1285d47f4bfdd451f8cbdccf9d52bdad39b3568cf9a52ddaa5892",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "00f0dc9c0b85fefa4f8f3084f69347820864984b8fa2abbb0d886d78653231ef"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "93fb3f7659ee76d903155b7f098daa369c5cceb48e71fd34d8aaff6ec748000c",
+  "localized_body_sha256": "d7c7b287c8e0315eeafee846998915eecb42605ccf97bc82e2c325d5e15c9633"
 }

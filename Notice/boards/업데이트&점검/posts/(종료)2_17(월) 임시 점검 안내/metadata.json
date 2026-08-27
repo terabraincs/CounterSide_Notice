@@ -7,7 +7,7 @@
   "author": "GM 이수연",
   "created_at": "2025-02-17T14:19:19",
   "updated_at": "2025-02-17T17:00:44",
-  "read_count": 860,
+  "read_count": 865,
   "comment_count": 3,
   "buff_count": 2,
   "nerf_count": 0,
@@ -18,18 +18,22 @@
     {
       "number": 1,
       "source_url": "https://i.imgur.com/f6XLEqM.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/15/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/5635753-1/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png",
       "bytes": 574046,
       "sha256": "15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178",
       "content_type": "image/png",
-      "asset_path": "assets/12-update-maintenance/15/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/15/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png"
+      "archival_status": "live",
+      "archive_source_url": "",
+      "asset_path": "assets/12-update-maintenance/5635753-1/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/12-update-maintenance/5635753-1/15ccb6a82780d9e28c941dcb08c142b08ab16658d72f6548137c535a362d0178.png",
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
   "source_body_sha256": "a1d0d2f4316a09464651f44f1881e0598fbdfce6b5551bba76fea70d8b949281",
-  "localized_body_sha256": "69e74d15545acbe42a72fe5397a2bf927d7801f82810486251ffedee319d89da",
+  "localized_body_sha256": "3a39f1e77797cc3a42c06083930460c83d363b4ea119ed2d74fbcc1ffeda0dcc",
   "group_name": "공지사항",
   "board_folder": "업데이트&점검",
-  "failed_images": []
+  "failed_images": [],
+  "image_warnings": []
 }

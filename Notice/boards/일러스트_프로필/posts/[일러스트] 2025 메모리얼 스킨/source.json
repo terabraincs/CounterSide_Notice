@@ -8,7 +8,7 @@
     "author": "GM 이수연",
     "created_at": "2025-04-01T16:44:52",
     "updated_at": "2025-04-01T16:44:52",
-    "read_count": 308,
+    "read_count": 320,
     "comment_count": 0,
     "buff_count": 1,
     "nerf_count": 0,
@@ -17,16 +17,18 @@
     "local_url": "posts/[일러스트] 2025 메모리얼 스킨/index.html",
     "images": [
       {
-        "number": 1,
         "source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfMjc2/MDAxNzQzNDkzNDczMzQ5.meLsyuPNQHIQSmTHH_7evBMUNreZvdzbpWD_hvPUKvEg.3iU4jB4UVWRQFtYIC0XkbQ8OaUZ2qG6bD27QeigX4WEg.JPEG/re_%EB%A6%B4%EB%A6%AC_%EB%B6%84%EC%A0%88.jpg",
-        "asset_path": "assets/30-illustration-profile/cb/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
-        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/cb/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
-        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/cb/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+        "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyNTA0MDFfMjc2/MDAxNzQzNDkzNDczMzQ5.meLsyuPNQHIQSmTHH_7evBMUNreZvdzbpWD_hvPUKvEg.3iU4jB4UVWRQFtYIC0XkbQ8OaUZ2qG6bD27QeigX4WEg.JPEG/re_%EB%A6%B4%EB%A6%AC_%EB%B6%84%EC%A0%88.jpg",
+        "asset_path": "assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+        "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
+        "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/30-illustration-profile/5832345-1/cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f.jpg",
         "bytes": 669436,
         "sha256": "cbac2d7b032ae54e2bbd27b2fd90154c56fc9a1817e55e40493a060392ef981f",
         "content_type": "image/jpeg",
         "archival_status": "live",
-        "archive_source_url": ""
+        "archive_source_url": "",
+        "number": 1,
+        "asset_storage": "post-copy"
       }
     ],
     "image_count": 1,

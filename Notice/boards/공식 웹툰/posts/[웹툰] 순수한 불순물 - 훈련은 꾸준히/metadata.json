@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 2922730,
   "folder": "[웹툰] 순수한 불순물 - 훈련은 꾸준히",
-  "asset_folder": "[웹툰] 순수한 불순물 - 훈련은 꾸준히",
   "local_url": "boards/공식 웹툰/posts/[웹툰] 순수한 불순물 - 훈련은 꾸준히/index.html",
   "title": "[웹툰] 순수한 불순물 - 훈련은 꾸준히",
   "author": "GM 이수연",
-  "created_at": "2023-10-18T14:00:34+09:00",
-  "updated_at": "2023-10-18T14:00:34+09:00",
+  "created_at": "2023-10-18T14:00:34",
+  "updated_at": "2023-10-18T14:00:34",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2922730",
   "content_text": "",
   "images": [
     {
-      "number": 1,
       "source_url": "https://i.imgur.com/nNwqIaf.jpg",
-      "asset_path": "KOR/공식 웹툰/[웹툰] 순수한 불순물 - 훈련은 꾸준히/1.jpg",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%9B%88%EB%A0%A8%EC%9D%80%20%EA%BE%B8%EC%A4%80%ED%9E%88/1.jpg",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20%EC%88%9C%EC%88%98%ED%95%9C%20%EB%B6%88%EC%88%9C%EB%AC%BC%20-%20%ED%9B%88%EB%A0%A8%EC%9D%80%20%EA%BE%B8%EC%A4%80%ED%9E%88/1.jpg",
-      "bytes": 471527
+      "resolved_source_url": "https://i.imgur.com/nNwqIaf.jpg",
+      "asset_path": "assets/24-official-webtoon/2922730-1/94119bc8e748511419bf2f2404648d9374ec62649ffaf7f1892e72eb724eb83a.jpg",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2922730-1/94119bc8e748511419bf2f2404648d9374ec62649ffaf7f1892e72eb724eb83a.jpg",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2922730-1/94119bc8e748511419bf2f2404648d9374ec62649ffaf7f1892e72eb724eb83a.jpg",
+      "bytes": 471527,
+      "sha256": "94119bc8e748511419bf2f2404648d9374ec62649ffaf7f1892e72eb724eb83a",
+      "content_type": "image/jpeg",
+      "archival_status": "live",
+      "archive_source_url": "",
+      "number": 1,
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "a3084112aee86a57577b0cd1c137e348e568a5268e7758a09209b334ae015836"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "7ea9e755360556e3c8c5a2cfe7c4608bdd26949377cf5f88f5dac517638f2fd7",
+  "localized_body_sha256": "0d770d8315e548633b92b47a2ada67c47311c1dbd513d154d9c0570d8f0a484a"
 }

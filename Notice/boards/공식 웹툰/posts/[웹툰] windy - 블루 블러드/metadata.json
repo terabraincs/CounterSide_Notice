@@ -1,30 +1,38 @@
 {
   "schema_version": 1,
-  "source_type": "external-comics-repository",
+  "source_type": "external-media-repository",
   "group_name": "공식 미디어",
   "board_id": 24,
   "board_name": "공식 웹툰",
   "board_folder": "공식 웹툰",
   "feed_id": 2282638,
   "folder": "[웹툰] windy - 블루 블러드",
-  "asset_folder": "[웹툰] windy - 블루 블러드",
   "local_url": "boards/공식 웹툰/posts/[웹툰] windy - 블루 블러드/index.html",
   "title": "[웹툰] windy - 블루 블러드",
   "author": "GM 이수연",
-  "created_at": "2023-06-28T15:00:36+09:00",
-  "updated_at": "2023-06-28T15:00:36+09:00",
+  "created_at": "2023-06-28T15:00:36",
+  "updated_at": "2023-06-28T15:00:36",
   "source_url": "https://game.naver.com/lounge/COUNTERSIDE/board/detail/2282638",
   "content_text": "",
   "images": [
     {
+      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MjhfMjQ3/MDAxNjg3OTIwNDE0MjM3.hnivuqJlYWu6B6vSR49qPCIj0Z2IoQUG6NCDb--7iKIg.8kYTdQ2KXv0LM0juKeNIngbIorkKVOg0W2jZqoMEO4gg.PNG/24%ED%99%94.png",
+      "resolved_source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MjhfMjQ3/MDAxNjg3OTIwNDE0MjM3.hnivuqJlYWu6B6vSR49qPCIj0Z2IoQUG6NCDb--7iKIg.8kYTdQ2KXv0LM0juKeNIngbIorkKVOg0W2jZqoMEO4gg.PNG/24%ED%99%94.png",
+      "asset_path": "assets/24-official-webtoon/2282638-1/8e606b2d381e2e96001ede513dce971c2104ba399750a5a1cc3ec229da0f5964.png",
+      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2282638-1/8e606b2d381e2e96001ede513dce971c2104ba399750a5a1cc3ec229da0f5964.png",
+      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Notice_Assets/main/assets/24-official-webtoon/2282638-1/8e606b2d381e2e96001ede513dce971c2104ba399750a5a1cc3ec229da0f5964.png",
+      "bytes": 6559268,
+      "sha256": "8e606b2d381e2e96001ede513dce971c2104ba399750a5a1cc3ec229da0f5964",
+      "content_type": "image/png",
+      "archival_status": "live",
+      "archive_source_url": "",
       "number": 1,
-      "source_url": "https://nng-phinf.pstatic.net/MjAyMzA2MjhfMjQ3/MDAxNjg3OTIwNDE0MjM3.hnivuqJlYWu6B6vSR49qPCIj0Z2IoQUG6NCDb--7iKIg.8kYTdQ2KXv0LM0juKeNIngbIorkKVOg0W2jZqoMEO4gg.PNG/24%ED%99%94.png?type=w1678",
-      "asset_path": "KOR/공식 웹툰/[웹툰] windy - 블루 블러드/1.png",
-      "asset_url": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EB%B8%94%EB%A3%A8%20%EB%B8%94%EB%9F%AC%EB%93%9C/1.png",
-      "local_path": "https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/%EA%B3%B5%EC%8B%9D%20%EC%9B%B9%ED%88%B0/%5B%EC%9B%B9%ED%88%B0%5D%20windy%20-%20%EB%B8%94%EB%A3%A8%20%EB%B8%94%EB%9F%AC%EB%93%9C/1.png",
-      "bytes": 6559268
+      "asset_storage": "post-copy"
     }
   ],
   "image_count": 1,
-  "localized_body_sha256": "d931e8652559e76b2474e5996debc5039e38abad42a13aba4c337474da9e7702"
+  "external_embed_count": 0,
+  "link_card_count": 0,
+  "source_body_sha256": "f53726007c0e0abe62da8085a5a9e117f8f71339f92400014c03f60c9e63beda",
+  "localized_body_sha256": "b5297fde79504e37aa3c1d695ae6a8f3123a2f6b27b062facc130b188481e92a"
 }
