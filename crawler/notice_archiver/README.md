@@ -1,39 +1,58 @@
-# 네이버 라운지 공식 게시판 HTML 아카이버
+# 네이버 라운지 공식 게시판 아카이버
 
-카운터사이드 네이버 게임 라운지의 공지·이벤트 게시판과 기존 웹툰 백업을 정적 HTML 아카이브로 구성하는 Python 도구입니다.
+카운터사이드 네이버 게임 라운지의 공개 공식 게시글을 수집해 원문, 메타데이터, 본문 이미지와 검증 정보를 보존하는 Python 도구 모음입니다.
 
-로그인 없이 공개된 게시글만 읽으며 Python 표준 라이브러리만 사용합니다.
+공지·이벤트 게시판과 공식 미디어 게시판은 저장 목적과 이미지 관리 방식이 달라 별도의 수집기로 처리합니다. 로그인 우회 기능은 없으며 Python 표준 라이브러리만 사용합니다.
+
+## 도구 구성
+
+| 파일 | 역할 |
+| --- | --- |
+| `naver_notice_archiver.py` | 공지·이벤트 7개 게시판의 목록, 상세 응답, 원문 HTML과 이미지를 로컬 아카이브로 수집 |
+| `crawl_media_assets.py` | 공식 미디어 4개 게시판의 메타데이터와 이미지를 에셋 저장소 형식으로 수집 |
+| `common_banners.json` | 게시판별 공용 배너를 `게시판 ID + SHA-256`으로 명시 |
+| `common_banner_config.py` | 공용 배너 설정을 읽고 스키마, 게시판 ID와 SHA-256 형식을 검증 |
+| `restore_missing_images.py` | 이전 검증본이 있을 때 자리표시자 이미지를 대조·복구 |
 
 ## 수집 대상
 
-크롤러에는 카운터사이드 공식 라운지의 게시판 ID와 분류가 명시되어 있습니다. 자유 게시판이나 이용자 게시판은 수집하지 않습니다.
+### 공지·이벤트
 
-```text
-공지사항
-├─ 공지사항       ID 11
-├─ 업데이트&점검  ID 12
-├─ GM노트         ID 13
-├─ 사내 정책      ID 14
-└─ 고객센터       ID 15
+`naver_notice_archiver.py`가 다음 게시판을 수집합니다.
 
-이벤트
-├─ 이벤트 안내    ID 16
-└─ 이벤트 결과    ID 17
+| 구분 | 게시판 | ID |
+| --- | --- | ---: |
+| 공지사항 | 공지사항 | 11 |
+| 공지사항 | 업데이트&점검 | 12 |
+| 공지사항 | GM노트 | 13 |
+| 공지사항 | 사내 정책 | 14 |
+| 공지사항 | 고객센터 | 15 |
+| 이벤트 | 이벤트 안내 | 16 |
+| 이벤트 | 이벤트 결과 | 17 |
 
-공식 미디어
-├─ 가이드 웹툰    ID 23
-└─ 공식 웹툰      ID 24
-```
+### 공식 미디어
 
-공지·이벤트 게시판은 모든 목록 페이지를 순회하고 게시글 상세 응답과 본문 이미지를 저장합니다. 웹툰 게시판은 인접한 `CounterSide_Comics` 저장소의 메타데이터와 기존 이미지를 사용하므로 다시 추출하거나 변환하지 않습니다.
+`crawl_media_assets.py`가 다음 게시판을 수집합니다.
+
+| 게시판 | ID | 저장 폴더 |
+| --- | ---: | --- |
+| 가이드 웹툰 | 23 | `23-guide-webtoon` |
+| 공식 웹툰 | 24 | `24-official-webtoon` |
+| 공식 미디어 믹스 | 26 | `26-official-media-mix` |
+| 일러스트/프로필 | 30 | `30-illustration-profile` |
+
+두 수집기 모두 게시판 목록 API를 끝까지 순회한 뒤 각 글의 상세 정보와 본문 이미지 순서를 수집합니다.
 
 ## 실행 환경
 
 - Python 3.10 이상
-- 네이버 게임 라운지와 이미지 서버에 접속할 수 있는 인터넷 연결
+- 네이버 게임 라운지, 이미지 서버와 Internet Archive에 접속할 수 있는 인터넷 연결
+- 수집할 이미지 전체를 저장할 수 있는 디스크 공간
 - 별도 Python 패키지는 필요하지 않음
 
-## 실행 방법
+모든 JSON과 텍스트 파일은 UTF-8로 저장합니다.
+
+## 공지·이벤트 수집
 
 `naver_notice_archiver.py`가 있는 폴더에서 실행합니다.
 
@@ -41,255 +60,283 @@
 python .\naver_notice_archiver.py
 ```
 
-기본 저장 위치는 `CounterSide_Notice/Notice`입니다. 실행 위치와 관계없이 크롤러가 속한 프로젝트 루트를 기준으로 합니다. 다른 위치를 사용하려면 다음처럼 지정합니다.
+기본 저장 위치는 프로젝트 루트의 `Notice`입니다. 다른 위치에 저장하려면 `--output-dir`을 지정합니다.
 
 ```powershell
-python .\naver_notice_archiver.py --output-dir "D:\Archive\COUNTERSIDE_공지_전체"
+python .\naver_notice_archiver.py --output-dir "D:\Archive\CounterSide_Notice"
 ```
 
-구조를 빠르게 확인하려면 각 게시판에서 최신 글 1개씩만 저장할 수 있습니다.
-
-```powershell
-python .\naver_notice_archiver.py `
-  --max-posts-per-board 1 `
-  --output-dir ".\output\게시판_표본"
-```
-
-이미 저장된 이미지가 있어도 다시 받으려면 `--overwrite`를 사용합니다.
-
-```powershell
-python .\naver_notice_archiver.py --overwrite
-```
-
-중간에 실행이 종료된 경우 `--resume`을 사용하면 `metadata.json`과 필수 파일이 모두 있는 글은 다시 요청하지 않습니다. 작업 중이던 불완전한 글만 이어서 처리합니다.
+중단된 수집을 이어서 실행할 수 있습니다.
 
 ```powershell
 python .\naver_notice_archiver.py --resume
 ```
 
-이미지가 많은 게시글은 이미지 다운로드를 소수의 병렬 작업으로 처리할 수 있습니다. 번호와 본문 순서는 바뀌지 않으며 서버 부담을 고려해 `1~4` 정도를 권장합니다.
+`--resume`은 게시판 목록을 다시 확인하고, 필수 파일과 메타데이터 및 이미지가 온전한 기존 글만 재사용합니다. 불완전한 글은 상세 정보와 이미지를 다시 처리합니다. 에셋을 다른 위치로 분리하기 전의 로컬 수집 결과에 사용해야 합니다.
+
+각 게시판의 일부 글만 시험 수집할 수도 있습니다.
+
+```powershell
+python .\naver_notice_archiver.py `
+  --max-posts-per-board 1 `
+  --output-dir ".\output\notice-sample"
+```
+
+한 게시글 안의 이미지는 최대 8개 작업으로 병렬 다운로드할 수 있습니다.
 
 ```powershell
 python .\naver_notice_archiver.py --resume --workers 4
 ```
 
-기존 아카이브만 다시 검사할 수도 있습니다. 검사 결과는 화면에 표시되고 해당 폴더의 `validation.json`도 갱신됩니다.
+기존 이미지를 재사용하지 않고 다시 받으려면 `--overwrite`를 사용합니다. `--resume`과 함께 지정하면 `--overwrite`가 우선합니다.
 
 ```powershell
-python .\naver_notice_archiver.py `
-  --validate-only "..\..\Notice"
+python .\naver_notice_archiver.py --overwrite
 ```
 
-기존 아카이브의 게시글별 이미지를 SHA-256 기반 공용 폴더로 통합할 수 있습니다. 새로 크롤링할 때는 이 작업이 자동으로 실행됩니다.
+### 공지·이벤트 옵션
 
-```powershell
-python .\naver_notice_archiver.py `
-  --deduplicate-images "..\..\Notice"
-```
+| 옵션 | 기본값 | 설명 |
+| --- | --- | --- |
+| `--output-dir PATH` | 프로젝트 루트의 `Notice` | 저장 위치 |
+| `--max-posts-per-board N` | 제한 없음 | 각 게시판에서 앞부터 N개만 수집 |
+| `--max-posts N` | 제한 없음 | `--max-posts-per-board`의 별칭 |
+| `--delay SECONDS` | `0.25` | 요청 사이의 대기 시간 |
+| `--timeout SECONDS` | `30` | 요청 제한 시간 |
+| `--retries N` | `3` | 요청별 최대 시도 횟수 |
+| `--workers N` | `1` | 한 글에서 동시에 받을 이미지 수, 범위 `1~8` |
+| `--resume` | 사용 안 함 | 검증을 통과한 기존 글 재사용 |
+| `--overwrite` | 사용 안 함 | 기존 이미지도 다시 저장 |
+| `--validate-only ARCHIVE_DIR` | 사용 안 함 | 네트워크 수집 없이 로컬 아카이브 검증 |
+| `--deduplicate-images ARCHIVE_DIR` | 사용 안 함 | 기존 글 이미지를 SHA-256 공용 저장소로 통합하고 검증 |
 
-GitHub Pages용 HTML과 이미지 Git 저장소를 분리하려면 크롤링과 오프라인 검증을 끝낸 뒤 다음 명령을 실행합니다.
-
-```powershell
-python .\prepare_github_pages.py
-```
-
-기본값은 `CounterSide_Notice/Notice`를 페이지 아카이브로, 인접한 `CounterSide_Notice_Assets`를 에셋 저장소로 사용합니다. 다른 저장소를 사용하려면 경로와 Raw 기본 URL을 같이 지정합니다.
-
-```powershell
-python .\prepare_github_pages.py `
-  --archive-dir "..\..\Notice" `
-  --assets-dir "..\..\..\CounterSide_Notice_Assets" `
-  --assets-base-url "https://raw.githubusercontent.com/USER/REPOSITORY/main"
-```
-
-분리 도구는 에셋 복사와 SHA-256 검증을 먼저 완료한 뒤 페이지 아카이브의 로컬 이미지를 제거합니다. `source_body.html`과 `source.json`은 변경하지 않고, 열람용 `index.html`과 `content.html`만 Raw URL을 사용하도록 재생성합니다. 분리된 구조는 다음 명령으로 네트워크 요청 없이 다시 검증할 수 있습니다.
-
-```powershell
-python .\prepare_github_pages.py --validate-only
-```
-
-### 공식 미디어 웹툰 게시판 생성
-
-먼저 `CounterSide_Comics`에서 게시판 ID `23`, `24`의 메타데이터를 `--metadata-only`로 저장한 다음 페이지 저장소에서 다음 명령을 실행합니다.
-
-```powershell
-python .\build_comics_pages.py
-```
-
-이 명령은 메인 페이지에 `공식 미디어` 그룹을 추가하고 `가이드 웹툰`, `공식 웹툰` 게시판 및 게시글 HTML을 생성합니다. 웹툰 이미지는 복사하지 않고 다음 GitHub Raw 주소를 직접 사용합니다.
-
-```text
-https://raw.githubusercontent.com/terabraincs/CounterSide_Comics/main/KOR/...
-```
-
-페이지와 기존 에셋의 연결만 다시 검사할 수도 있습니다.
-
-```powershell
-python .\build_comics_pages.py --validate-only
-```
-
-### 공식 미디어 에셋만 수집
-
-`공식 미디어 믹스`(ID `26`)와 `일러스트/프로필`(ID `30`)의 메타데이터와 본문 이미지를 먼저 에셋 저장소에 수집합니다.
-
-```powershell
-python .\crawl_media_assets.py
-```
-
-이미지는 인접한 `CounterSide_Notice_Assets/assets`에 게시판별로 저장하며 SHA-256이 같은 기존 파일은 다시 저장하지 않습니다. 메타데이터는 `CounterSide_Notice_Assets/metadata`에, 페이지 연결 전 전용 메니페스트는 `CounterSide_Notice_Assets/media-manifest.json`에 기록합니다. 중단된 수집은 다음 명령으로 이어갈 수 있습니다.
-
-```powershell
-python .\crawl_media_assets.py --resume
-```
-
-수집 파일만 다시 검사하려면 다음 명령을 사용합니다.
-
-```powershell
-python .\crawl_media_assets.py --validate-only
-```
-
-에셋을 GitHub에 올린 뒤 다음 명령으로 두 게시판과 게시글 페이지를 생성합니다. 본문 이미지는 페이지 저장소에 복사하지 않고 `CounterSide_Notice_Assets`의 GitHub Raw 주소를 사용합니다. 공식 미디어 믹스의 YouTube 항목은 저장된 SmartEditor 메타데이터에서 동영상 ID만 복원해 개인정보 강화 주소로 표시합니다.
-
-```powershell
-python .\build_media_pages.py
-python .\build_media_pages.py --validate-only
-```
-
-모든 실행 옵션은 다음 명령으로 확인합니다.
+`--validate-only`와 `--deduplicate-images`는 동시에 사용할 수 없습니다. 전체 옵션은 다음 명령으로 확인합니다.
 
 ```powershell
 python .\naver_notice_archiver.py --help
 ```
 
-## 페이지 구조
+## 공식 미디어 수집
 
-아카이브는 다음 3단계로 열립니다.
-
-```text
-전체 게시판 페이지
-└─ 각 게시판 페이지
-   └─ 게시글 페이지
+```powershell
+python .\crawl_media_assets.py
 ```
 
-전체 게시판 페이지에는 `공지사항`, `이벤트`, `공식 미디어` 그룹이 표시됩니다. 각 게시판 페이지에는 그 게시판에 속한 글만 나오며 제목·작성자·글 번호 검색을 사용할 수 있습니다. 공지·이벤트·공식 미디어 본문 이미지는 별도 공지 에셋 저장소를 사용하고 웹툰 이미지는 `CounterSide_Comics` 저장소를 사용합니다.
+기본 저장 위치는 `CounterSide_Notice`와 같은 상위 폴더에 있는 `CounterSide_Notice_Assets`입니다. 게시글 하나를 처리할 때마다 게시판별 `posts.json` 체크포인트를 갱신하므로 중단된 작업을 이어갈 수 있습니다.
+
+```powershell
+python .\crawl_media_assets.py --resume
+```
+
+`--resume`은 기존 글의 게시판 ID, 실패 상태, 이미지 번호, 저장 경로, 파일 크기와 SHA-256을 검사한 뒤 온전한 글만 재사용합니다.
+
+일부 글만 시험 수집하려면 다음처럼 실행합니다.
+
+```powershell
+python .\crawl_media_assets.py --max-posts-per-board 1
+```
+
+저장소 경로, 메타데이터에 기록할 에셋 기본 URL과 공용 배너 설정 파일을 직접 지정할 수도 있습니다.
+
+```powershell
+python .\crawl_media_assets.py `
+  --assets-dir "D:\Archive\CounterSide_Notice_Assets" `
+  --assets-base-url "https://example.com/CounterSide_Notice_Assets/main" `
+  --common-banners ".\common_banners.json"
+```
+
+`--assets-base-url`은 이미지 레코드에 저장할 URL 접두사이며 파일 업로드를 수행하지 않습니다.
+
+### 공식 미디어 옵션
+
+| 옵션 | 기본값 | 설명 |
+| --- | --- | --- |
+| `--assets-dir PATH` | 인접한 `CounterSide_Notice_Assets` | 메타데이터와 이미지 저장 위치 |
+| `--assets-base-url URL` | 설정된 GitHub Raw 기본 URL | 이미지 레코드에 기록할 기본 URL |
+| `--common-banners PATH` | `common_banners.json` | 공용 배너 설정 파일 |
+| `--delay SECONDS` | `0.25` | 요청 사이의 대기 시간 |
+| `--timeout SECONDS` | `30` | 요청 제한 시간 |
+| `--retries N` | `3` | 요청별 최대 시도 횟수 |
+| `--workers N` | `4` | 한 글에서 동시에 받을 이미지 수, 범위 `1~8` |
+| `--resume` | 사용 안 함 | 검증을 통과한 기존 글 재사용 |
+| `--max-posts-per-board N` | 제한 없음 | 각 게시판에서 앞부터 N개만 수집 |
+| `--validate-only` | 사용 안 함 | 네트워크 없이 미디어 메타데이터와 에셋 검증 |
+
+```powershell
+python .\crawl_media_assets.py --help
+python .\crawl_media_assets.py --validate-only
+```
+
+`--max-posts-per-board`를 사용한 부분 수집이나 실패가 있는 실행에서는 기존 미디어 파일을 정리하지 않습니다. 제한 없는 전체 수집이 성공한 경우에만 더 이상 참조되지 않는 미디어 파일을 제거합니다.
 
 ## 저장 구조
 
+### 공지·이벤트 로컬 아카이브
+
 ```text
 Notice/
-├─ index.html                     전체 게시판 페이지
-├─ manifest.json                 실행 결과와 실패 항목
-├─ validation.json               오프라인 재구현 검증 결과
+├─ manifest.json
+├─ validation.json
 ├─ assets/
-│  ├─ archive.css                전체 페이지의 공통 스타일
-│  ├─ archive.js                 게시판 글 검색 기능
 │  └─ images/
-│     └─ <SHA-256>.png           해시별 공용 이미지
+│     └─ <SHA-256>.<확장자>
 ├─ data/
-│  ├─ boards.json                그룹과 게시판 정보
-│  ├─ posts.json                 모든 게시글 메타데이터
-│  ├─ comics.json                외부 웹툰 게시판 메타데이터
-│  ├─ media.json                 외부 공식 미디어 게시판 메타데이터
-│  └─ images.json                공용 이미지 해시·참조 메니페스트
+│  ├─ boards.json
+│  ├─ posts.json
+│  └─ images.json
 └─ boards/
-   ├─ 공지사항/
-   │  ├─ index.html              공지사항 게시판 페이지
-   │  ├─ posts.json              공지사항 게시글 메타데이터
-   │  └─ posts/
-   │     └─ 게시글 제목/
-   │        ├─ index.html        완성형 게시글 페이지
-   │        ├─ content.html      로컬 이미지용 본문 HTML
-   │        ├─ source_body.html  API 원본 본문 HTML
-│        ├─ metadata.json     게시글 정보와 파일 해시
-│        └─ source.json       목록·상세 API 원본 응답
-   ├─ 업데이트&점검/
-   ├─ GM노트/
-   ├─ 사내 정책/
-   ├─ 고객센터/
-   ├─ 이벤트 안내/
-   └─ 이벤트 결과/
+   └─ <게시판 이름>/
+      ├─ posts.json
+      └─ posts/
+         └─ <게시글 제목>/
+            ├─ metadata.json
+            ├─ source.json
+            ├─ source_body.html
+            ├─ content.html
+            └─ index.html
 ```
 
-글 폴더명은 게시글 제목을 사용합니다. Windows에서 사용할 수 없는 문자는 `_`로 바뀌며 같은 제목이 중복될 때만 글 번호가 붙습니다. 이미지 순서는 한 장뿐이어도 `metadata.json`에서 항상 `1`부터 기록하고 여러 장이면 `2`, `3` 순서로 번호를 붙입니다. 실제 파일은 `assets/images/<SHA-256>.확장자`에 한 번만 저장하며 같은 이미지를 쓰는 모든 글이 공용 파일을 참조합니다.
+- `manifest.json`: 공지·이벤트 수집 실행의 수량, 실패와 이미지 경고 요약
+- `validation.json`: 로컬 파일 구조, 해시, 이미지 참조와 본문 변환 검증 결과
+- `data/boards.json`: 수집한 게시판 분류와 게시판별 요약
+- `data/posts.json`: 공지·이벤트 게시글의 통합 메타데이터
+- `data/images.json`: SHA-256 공용 이미지 파일과 게시글별 참조 정보
+- `boards/<게시판>/posts.json`: 해당 게시판의 게시글 메타데이터
+- `metadata.json`: 정규화한 글 정보, 이미지 번호·원본 URL·SHA-256·크기·보존 상태와 본문 해시
+- `source.json`: 목록 항목과 상세 API 원본 응답
+- `source_body.html`: 상세 API가 반환한 SmartEditor 본문 원문
+- `content.html`: 원문에서 이미지와 내부 글 링크를 저장 위치로 바꾸고 실행 요소를 정리한 파생 본문
+- `index.html`: 게시글 정보와 파생 본문을 포함한 단일 HTML 문서
 
-## GitHub Pages 에셋 분리 구조
+게시글 폴더명은 제목을 기준으로 만들며 Windows에서 사용할 수 없는 문자는 `_`로 바꿉니다. 제목은 최대 100자로 제한하며 대소문자를 무시한 중복이 있으면 글 번호를 붙여 구분합니다.
 
-`prepare_github_pages.py`를 실행하면 이미지 저장소는 다음처럼 정리됩니다.
+이미지는 글 안의 출현 순서대로 `metadata.json`에서 항상 `1`부터 번호를 기록합니다. 한 장인 경우에도 번호는 `1`입니다. 실제 파일은 SHA-256을 이름으로 사용해 `assets/images`에 한 번만 저장하고 여러 글의 메타데이터가 같은 파일을 참조할 수 있습니다. 이 통합은 정상적인 수집이 끝날 때 자동으로 실행됩니다.
+
+### 공식 미디어 에셋
 
 ```text
 CounterSide_Notice_Assets/
-├─ manifest.json
+├─ media-manifest.json
+├─ metadata/
+│  ├─ 23-guide-webtoon/
+│  │  └─ posts.json
+│  ├─ 24-official-webtoon/
+│  │  └─ posts.json
+│  ├─ 26-official-media-mix/
+│  │  └─ posts.json
+│  └─ 30-illustration-profile/
+│     └─ posts.json
 └─ assets/
-   ├─ 00-shared/               여러 게시판에서 공용하는 이미지
-   ├─ 11-notice/
-   ├─ 12-update-maintenance/
-   ├─ 13-gm-note/
-   ├─ 14-company-policy/
-   ├─ 15-customer-center/
-   ├─ 16-event-guide/
-   └─ 17-event-result/
-      └─ <SHA-256 앞 2자리>/
-         └─ <SHA-256>.확장자
+   ├─ 00-shared/
+   │  └─ <SHA 앞 2자리>/
+   │     └─ <SHA-256>.<확장자>
+   └─ <게시판 저장 폴더>/
+      └─ <글 번호>-<이미지 번호>/
+         └─ <SHA-256>.<확장자>
 ```
 
-여러 게시판이 같은 이미지를 쓰면 `00-shared`에 한 번만 저장합니다. 각 게시판 폴더는 해시 앞 두 자리로 다시 나누어 한 디렉터리의 파일 수가 커지지 않게 합니다. `manifest.json`은 각 파일의 게시판, 크기, 해시, 참조 횟수와 Raw URL을 기록합니다.
+- 게시판별 `posts.json`: API 수량, 완료 여부, 실패 목록과 각 글의 추출 메타데이터, `source_body`, 이미지 레코드
+- `media-manifest.json`: 네 게시판의 완료 상태, 참조 수, 고유 파일 수, 용량, 저장 분류, 정리 여부와 실패 목록
 
-## 저장하는 정보
+공식 미디어 메타데이터는 수집과 재구성에 필요한 필드를 정규화해 저장합니다. 공지·이벤트 아카이브의 `source.json`과 달리 목록·상세 API 응답 전체를 별도 파일로 보존하는 구조는 아닙니다.
 
-- 게시판 그룹, 게시판 ID와 게시판 이름
-- 게시글 제목, 작성자, 작성일, 수정일, 조회수, 댓글 수와 반응 수
-- 네이버 API가 반환한 원본 SmartEditor HTML
-- 목록·상세 API 원본 JSON 응답
-- 로컬 이미지 경로로 변환한 열람용 HTML
-- 본문 이미지 원본과 SHA-256 해시
-- API 전체 글 수와 실제 저장 글 수
+## 공용 배너 규칙
 
-## 원본 구조 보존 방식
+`common_banners.json`은 다음 조건을 모두 만족하는 이미지만 공용 배너로 분류합니다.
 
-`source_body.html`은 네이버 상세 API가 반환한 SmartEditor HTML을 수정하지 않고 저장합니다. `source.json`에는 목록과 상세 API 응답이 들어 있으므로 나중에 다른 뷰어를 만들 때도 원본 데이터를 다시 사용할 수 있습니다.
+1. 설정에 정확한 `board_id`와 소문자 SHA-256 조합이 등록되어 있어야 합니다.
+2. 등록된 게시판의 게시글이어야 합니다.
+3. 해당 이미지가 게시글의 첫 번째 이미지여야 합니다.
 
-열람용 `index.html`과 `content.html`은 SmartEditor의 요소 순서, 클래스, 표, 링크와 인라인 서식을 유지하면서 다음 항목만 바꿉니다.
+조건을 만족하면 이미지를 `assets/00-shared/<SHA 앞 2자리>/<SHA-256>.<확장자>`에 한 번 저장하고 저장 분류를 `common-board-header`로 기록합니다.
 
-- 원격 본문 이미지 주소를 `assets/images/<SHA-256>.확장자` 공용 파일의 상대 경로로 변경
-- 아카이브에 함께 저장된 다른 게시글 링크를 로컬 글 링크로 변경
-- 로컬 파일에서 실행할 필요가 없는 `script` 태그와 이벤트 속성 제거
+설정에 없는 이미지는 같은 파일이 여러 글에서 반복되더라도 `assets/<게시판>/<글 번호>-<이미지 번호>/`에 각각 저장하고 `post-copy`로 기록합니다. 반복 횟수나 이미지의 시각적 유사성은 공용 배너 판정에 사용하지 않습니다.
 
-외부 이미지 원본이 삭제된 경우에는 Internet Archive에서 같은 URL의 보관본을 찾아 복구합니다. 원본 서버와 보관소에 모두 파일이 없으면 이미지 번호를 비워 두지 않고 다음 정보가 표시된 로컬 SVG 자리표시자를 저장합니다.
+설정 파일은 스키마 버전, 알려진 게시판 ID, 중복 항목과 64자리 소문자 SHA-256 형식을 검사하며 잘못된 항목이 있으면 수집을 시작하지 않습니다.
 
-- 복구할 수 없다는 안내
-- 삭제된 원본 이미지 주소
-- 원본 및 보관본 요청 오류
+## 원본과 메타데이터
 
-이 경우에도 `source_body.html`에는 원래 HTML과 이미지 주소가 수정 없이 남습니다. `manifest.json`의 `complete`는 게시글과 파일 구조의 완성 여부, `media_complete`는 모든 원본 이미지를 실제 이미지로 확보했는지를 나타냅니다.
+공지·이벤트 글에는 다음 정보를 함께 보존합니다.
 
-네이버 전체 서비스 화면과 배포 CSS를 그대로 복사하지는 않습니다. 배포 파일이 변경돼도 열 수 있도록 SmartEditor 클래스에 맞춘 독립적인 로컬 스타일을 제공합니다. 텍스트, 이미지, 표와 일반 링크는 오프라인에서 재구현되며 외부 동영상·오디오가 있으면 검증 결과에 인터넷 연결이 필요하다는 경고가 기록됩니다.
+- 게시판 ID와 이름, 글 번호, 제목과 폴더명
+- 작성자, 작성일과 수정일
+- 조회수, 댓글 수와 반응 수
+- 고정 글 여부와 원문 주소
+- 본문 이미지의 순서, 원본 URL, 로컬 경로, 확장자, 크기, SHA-256과 보존 상태
+- 원본 SmartEditor HTML 및 목록·상세 API 원본 응답
+- 원문 본문과 변환 본문의 SHA-256
 
-## 자동 검증
+공식 미디어 글에는 게시판과 글 정보, 원문 본문, 이미지 순서와 저장 위치, SHA-256, 크기, 저장 분류와 기본 URL을 게시판별 체크포인트에 기록합니다.
 
-크롤링이 끝나면 다음 항목을 자동으로 검사해 `validation.json`에 저장합니다.
+## 이미지 실패 처리
 
-- 전체 페이지에서 모든 게시판 페이지로 연결되는지
-- 각 게시판 페이지에서 해당 게시글로 연결되는지
-- 게시판별 API 전체 글 수와 저장 글 수가 같은지
-- 각 글의 HTML, 원본 HTML, JSON과 메타데이터가 모두 있는지
-- 모든 본문 이미지가 실제 로컬 파일을 가리키는지
-- 모든 화면용 이미지가 `assets/images`의 공용 파일을 사용하는지
-- 공용 폴더에 같은 해시의 파일이 여러 개이거나 참조되지 않는 파일이 있는지
-- 게시글 폴더에 기존 번호형 이미지 파일이 남아 있는지
-- 이미지 파일명이 `1`부터 연속적인지
-- 이미지 SHA-256 해시가 메타데이터와 같은지
-- 원문과 로컬 본문의 태그·SmartEditor CSS 클래스 순서가 같은지
-- 완성형 게시글 페이지에 변환된 본문이 포함됐는지
-- 열람용 본문에 실행 가능한 `script` 태그가 남지 않았는지
+실시간 이미지 다운로드가 실패하면 같은 원본 URL의 Internet Archive 보관본을 확인합니다. 보관본을 확보하면 원래 번호를 유지하고 `wayback` 상태로 기록합니다.
 
-보관본으로 복구한 이미지 수와 자리표시자 이미지 수는 `validation.json`의 `wayback_images`, `placeholder_images`에 각각 기록됩니다. 자리표시자가 하나라도 남아 있으면 배포 검증은 실패합니다. 또한 원문 `v2_oembed` 수와 안전하게 복원한 YouTube iframe 수, 빈 임베드 영역이 남았는지도 함께 검사합니다.
+원본과 보관본을 모두 확보하지 못하면 이미지 번호와 원본 URL을 보존하는 로컬 SVG 자리표시자를 만듭니다. 자리표시자가 하나라도 남아 있으면 로컬 검증의 `ok`는 `false`입니다. 외부 동영상이나 오디오는 파일 누락이 아니라 인터넷 연결이 필요한 항목으로 경고에 기록합니다.
 
-`"ok": true`이면 저장된 파일만으로 전체 게시판, 게시판별 목록과 일반 게시글 본문을 다시 열 수 있는 상태입니다.
+## 이전 검증본에서 이미지 복구
+
+`restore_missing_images.py`는 이전에 검증한 별도 보존본이 있을 때만 사용하는 복구 도구입니다. 현재 아카이브의 자리표시자와 이전 파일을 글 번호, 이미지 번호, 원본 URL과 SHA-256으로 대조한 뒤 일치하는 파일만 복사합니다.
+
+```powershell
+python .\restore_missing_images.py `
+  --archive-dir "D:\Archive\CounterSide_Notice\Notice" `
+  --fallback-archive-dir "D:\Archive\old\CounterSide_Notice\Notice" `
+  --fallback-assets-dir "D:\Archive\old\CounterSide_Notice_Assets"
+```
+
+복구 후에는 공지·이벤트 이미지를 다시 SHA-256 공용 저장소로 통합하고, 사용하지 않는 자리표시자를 제거한 뒤 `validation.json`을 갱신합니다. 이전 검증본이 없거나 대조 조건이 맞지 않으면 복구할 수 없습니다.
+
+전체 옵션은 다음 명령으로 확인합니다.
+
+```powershell
+python .\restore_missing_images.py --help
+```
+
+## 검증과 완료 상태
+
+### 공지·이벤트
+
+```powershell
+python .\naver_notice_archiver.py --validate-only "..\..\Notice"
+```
+
+검증기는 다음 항목을 확인하고 `validation.json`을 갱신합니다.
+
+- API 수량과 저장 수량
+- 필수 JSON·HTML 파일과 JSON 파싱 가능 여부
+- 게시글과 게시판의 연결 정보
+- 이미지 번호의 `1`부터 시작하는 연속성
+- 이미지 파일의 존재 여부, 크기와 SHA-256
+- 공용 이미지 참조와 미참조 파일
+- 원문 및 변환 본문의 해시와 구조
+- 실행 가능한 스크립트·이벤트 속성과 안전하게 복원한 YouTube 항목
+- Wayback 복구 파일과 자리표시자 수
+
+`manifest.json.complete`는 요청한 공지·이벤트 게시글 처리가 끝났는지를 나타냅니다. `manifest.json.media_complete`는 공식 미디어 게시판 상태가 아니라 이 수집에서 이미지 경고가 없었는지를 나타냅니다. 로컬 아카이브의 최종 판정은 `validation.json.ok`를 확인합니다.
+
+### 공식 미디어
+
+```powershell
+python .\crawl_media_assets.py --validate-only
+```
+
+검증기는 게시판별 체크포인트와 `media-manifest.json`을 비교하고 다음 항목을 확인합니다.
+
+- 네 게시판의 API 수량, 저장 수량, 완료 상태와 실패 목록
+- 이미지 번호의 연속성과 저장 분류
+- 공용 배너 설정과 실제 첫 이미지의 일치 여부
+- 이미지 경로, 파일 존재 여부, 크기와 SHA-256
+- 참조 수, 고유 파일 수, 총용량과 미참조 파일
+- 완료되지 않은 `.part` 임시 파일
+
+공식 미디어 수집의 완료 여부는 `media-manifest.json.complete`와 검증 결과의 `ok`로 판단합니다. `--validate-only`는 네트워크 요청 없이 현재 로컬 파일만 검사합니다.
 
 ## 이용 시 주의사항
 
-- 공개 콘텐츠만 수집하며 로그인 우회 기능은 없습니다.
-- 삭제되었거나 비공개로 바뀐 글은 저장할 수 없습니다.
-- 전체 수집은 요청 수가 많으므로 기본적으로 각 요청 사이에 짧게 대기합니다.
-- 사이트의 API 또는 SmartEditor 구조가 바뀌면 크롤러 수정이 필요할 수 있습니다.
-- 콘텐츠의 저작권과 이용 조건은 원저작자 및 서비스 제공자의 정책을 따릅니다.
+- 공개 콘텐츠만 수집하며 삭제되었거나 비공개인 글은 새로 확보할 수 없습니다.
+- 전체 수집은 요청 수와 데이터 용량이 크므로 충분한 시간과 공간을 확보해야 합니다.
+- 부분 수집 결과는 전체 보존본의 완성 여부를 판단하는 용도로 사용할 수 없습니다.
+- 수집 중인 폴더를 다른 도구로 이동하거나 이미지 파일을 제거하면 `--resume` 검증이 실패할 수 있습니다.
+- 네이버 API나 SmartEditor 구조가 바뀌면 수집기와 검증 규칙을 함께 갱신해야 합니다.
+- 원본 콘텐츠의 저작권과 이용 조건은 원저작자와 서비스 제공자의 정책을 따릅니다.
