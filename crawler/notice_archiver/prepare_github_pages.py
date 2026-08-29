@@ -15,6 +15,7 @@ from typing import Any
 from urllib.parse import urlparse
 
 from naver_notice_archiver import (
+    ARCHIVE_CSS,
     BOARD_GROUPS,
     ResourceParser,
     StructureParser,
@@ -543,6 +544,7 @@ def _rewrite_archive(
                     f"{key[0]}: 이미지 번호가 중복되었습니다: {key[1]}"
                 )
             occurrence_records[key] = record
+    payload_collected_at = str(payload.get("collected_at") or "")
     rewritten_posts: list[dict[str, Any]] = []
     for post in posts:
         feed_id = int(post["feed_id"])
@@ -580,7 +582,10 @@ def _rewrite_archive(
         metadata["localized_body_sha256"] = sha256_bytes(localized_body.encode("utf-8"))
         text_write(post_dir / "content.html", localized_body)
         renderer = render_grouped_post_page if metadata.get("group_name") else render_post_page
-        text_write(post_dir / "index.html", renderer(metadata, localized_body))
+        text_write(
+            post_dir / "index.html",
+            renderer(metadata, localized_body, payload_collected_at),
+        )
         json_dump(metadata_path, metadata)
         rewritten_posts.append(metadata)
 
@@ -900,6 +905,7 @@ def externalize_archive_images(
     base_url = base_url.rstrip("/")
     if not base_url.startswith("https://"):
         raise ValueError("에셋 기본 URL은 https://로 시작해야 합니다.")
+    text_write(archive_dir / "assets" / "archive.css", ARCHIVE_CSS)
     common_banner_pairs = _load_common_banner_pairs(common_banners_path.resolve())
     assets_dir.mkdir(parents=True, exist_ok=True)
     payload, posts = _load_posts(archive_dir)

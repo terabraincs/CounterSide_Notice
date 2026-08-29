@@ -15,6 +15,7 @@ from typing import Any
 from urllib.parse import parse_qs, quote, urlparse
 
 from naver_notice_archiver import (
+    ARCHIVE_CSS,
     MEDIA_BOARD_GROUPS,
     ResourceParser,
     configure_console,
@@ -27,6 +28,7 @@ from naver_notice_archiver import (
     sanitize_folder_name,
     sha256_bytes,
     sha256_file,
+    source_image_url,
     text_write,
 )
 
@@ -225,6 +227,117 @@ def parse_link_cards(fragment: str) -> list[dict[str, Any]]:
     return parser.cards
 
 
+def _canonical_image_source(value: Any) -> str:
+    return source_image_url(html.unescape(str(value or "")))
+
+
+def _link_thumbnail_is_live(image: dict[str, Any]) -> bool:
+    """공식 라운지에서 원본 주소로 표시할 수 있는 링크 썸네일인지 판정한다."""
+
+    if str(image.get("archival_status") or "live").lower() != "live":
+        return False
+    source = _canonical_image_source(image.get("source_url"))
+    resolved_value = image.get("resolved_source_url")
+    resolved = _canonical_image_source(resolved_value) if resolved_value else source
+    return bool(source) and resolved == source
+
+
+class _UnavailableLinkThumbnailFilter(HTMLParser):
+    """원본을 표시할 수 없는 SmartEditor 링크 썸네일 앵커만 제거한다."""
+
+    def __init__(self, hidden_sources: set[str]) -> None:
+        super().__init__(convert_charrefs=False)
+        self.hidden_sources = {_canonical_image_source(value) for value in hidden_sources}
+        self.parts: list[str] = []
+        self._buffer: list[str] | None = None
+        self._anchor_depth = 0
+        self._drop_buffer = False
+        self.removed_count = 0
+
+    def _append(self, value: str) -> None:
+        if self._buffer is not None:
+            self._buffer.append(value)
+        else:
+            self.parts.append(value)
+
+    def _inspect_image(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if self._buffer is None or tag.lower() != "img":
+            return
+        values = {name.lower(): value for name, value in attrs if value}
+        classes = set(str(values.get("class") or "").split())
+        source = _canonical_image_source(values.get("src"))
+        if "se-oglink-thumbnail-resource" in classes and source in self.hidden_sources:
+            self._drop_buffer = True
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        raw = self.get_starttag_text() or f"<{tag}>"
+        values = {name.lower(): value for name, value in attrs if value is not None}
+        classes = set(str(values.get("class") or "").split())
+        if self._buffer is None and tag.lower() == "a" and "se-oglink-thumbnail" in classes:
+            self._buffer = [raw]
+            self._anchor_depth = 1
+            self._drop_buffer = False
+            return
+        self._append(raw)
+        if self._buffer is not None and tag.lower() == "a":
+            self._anchor_depth += 1
+        self._inspect_image(tag, attrs)
+
+    def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self._append(self.get_starttag_text() or f"<{tag} />")
+        self._inspect_image(tag, attrs)
+
+    def handle_endtag(self, tag: str) -> None:
+        self._append(f"</{tag}>")
+        if self._buffer is None or tag.lower() != "a":
+            return
+        self._anchor_depth -= 1
+        if self._anchor_depth:
+            return
+        if self._drop_buffer:
+            self.removed_count += 1
+        else:
+            self.parts.extend(self._buffer)
+        self._buffer = None
+        self._drop_buffer = False
+
+    def handle_data(self, data: str) -> None:
+        self._append(data)
+
+    def handle_entityref(self, name: str) -> None:
+        self._append(f"&{name};")
+
+    def handle_charref(self, name: str) -> None:
+        self._append(f"&#{name};")
+
+    def handle_comment(self, data: str) -> None:
+        self._append(f"<!--{data}-->")
+
+    def handle_decl(self, decl: str) -> None:
+        self._append(f"<!{decl}>")
+
+    def handle_pi(self, data: str) -> None:
+        self._append(f"<?{data}>")
+
+    def result(self) -> str:
+        if self._buffer is not None:
+            self.parts.extend(self._buffer)
+            self._buffer = None
+        return "".join(self.parts)
+
+
+def _remove_unavailable_link_thumbnails(
+    fragment: str,
+    hidden_sources: set[str],
+) -> tuple[str, int]:
+    if not hidden_sources:
+        return fragment, 0
+    parser = _UnavailableLinkThumbnailFilter(hidden_sources)
+    parser.feed(fragment or "")
+    parser.close()
+    return parser.result(), parser.removed_count
+
+
 def restore_safe_youtube_embeds(fragment: str) -> tuple[str, int]:
     """SmartEditor 데이터에서 YouTube ID만 읽어 안전한 iframe으로 복원한다."""
     parser = _OembedDataParser()
@@ -267,21 +380,39 @@ def _build_post(
     )
     board_name = str(board["board_name"])
     board_folder = sanitize_folder_name(board_name, str(board["board_id"]))
+    source_body = str(source.get("source_body") or "")
+    source_cards = parse_link_cards(source_body)
+    link_thumbnail_sources = {
+        _canonical_image_source(url)
+        for card in source_cards
+        for url in card["thumbnail_sources"]
+    }
+    hidden_link_thumbnail_sources: set[str] = set()
     images: list[dict[str, Any]] = []
     replacements: dict[str, str] = {}
     for number, source_image in enumerate(source.get("images") or [], start=1):
         image = dict(source_image)
         relative = str(image.get("asset_path") or "")
         asset_url = _asset_url(base_url, relative)
+        canonical_source = _canonical_image_source(source_image.get("source_url"))
+        is_link_thumbnail = canonical_source in link_thumbnail_sources
+        link_thumbnail_visible = not is_link_thumbnail or _link_thumbnail_is_live(source_image)
+        if is_link_thumbnail and not link_thumbnail_visible:
+            hidden_link_thumbnail_sources.add(canonical_source)
         image.update({"number": number, "asset_url": asset_url, "local_path": asset_url})
         images.append(image)
         for key in ("source_url", "resolved_source_url", "archive_source_url"):
             value = str(source_image.get(key) or "")
             if value:
                 replacements[value] = asset_url
-    source_body = str(source.get("source_body") or "")
     body_with_embeds, embed_count = restore_safe_youtube_embeds(source_body)
-    body = localize_html(body_with_embeds, replacements, {})
+    body_without_unavailable_thumbnails, hidden_link_thumbnail_count = (
+        _remove_unavailable_link_thumbnails(
+            body_with_embeds,
+            hidden_link_thumbnail_sources,
+        )
+    )
+    body = localize_html(body_without_unavailable_thumbnails, replacements, {})
     body = re.sub(r"[ \t]+(?=\r?$)", "", body, flags=re.MULTILINE)
     link_card_count = len(parse_link_cards(body))
     local_url = f"boards/{board_folder}/posts/{folder}/index.html"
@@ -308,10 +439,17 @@ def _build_post(
         "source_body_sha256": str(source.get("source_body_sha256") or ""),
         "localized_body_sha256": sha256_bytes(body.encode("utf-8")),
     }
+    if hidden_link_thumbnail_count:
+        metadata["hidden_link_thumbnail_count"] = hidden_link_thumbnail_count
     return metadata, source_body, body
 
 
 def _refresh_payload_pages(archive_dir: Path, payload: dict[str, Any]) -> None:
+    payload_collected_at = str(
+        payload.get("collected_at")
+        or payload.get("generated_at")
+        or datetime.now().astimezone().isoformat(timespec="seconds")
+    )
     for post in payload.get("posts") or []:
         post_dir = archive_dir / Path(str(post["local_url"])).parent
         metadata_path = post_dir / "metadata.json"
@@ -319,7 +457,10 @@ def _refresh_payload_pages(archive_dir: Path, payload: dict[str, Any]) -> None:
         if metadata_path.is_file() and content_path.is_file():
             metadata = _load_json(metadata_path)
             body = content_path.read_text(encoding="utf-8")
-            text_write(post_dir / "index.html", render_grouped_post_page(metadata, body))
+            text_write(
+                post_dir / "index.html",
+                render_grouped_post_page(metadata, body, payload_collected_at),
+            )
     for group in payload.get("groups") or []:
         for board in group.get("boards") or []:
             board_dir = archive_dir / "boards" / str(board["folder"])
@@ -327,18 +468,16 @@ def _refresh_payload_pages(archive_dir: Path, payload: dict[str, Any]) -> None:
             if not posts_path.is_file():
                 continue
             board_payload = _load_json(posts_path)
-            collected_at = str(
+            board_collected_at = str(
                 board_payload.get("collected_at")
-                or payload.get("collected_at")
-                or payload.get("generated_at")
-                or datetime.now().astimezone().isoformat(timespec="seconds")
+                or payload_collected_at
             )
             text_write(
                 board_dir / "index.html",
                 render_board_page(
                     board,
                     list(board_payload.get("posts") or []),
-                    collected_at,
+                    board_collected_at,
                     int(board.get("api_total_count") or board.get("archived_count") or 0),
                 ),
             )
@@ -384,6 +523,7 @@ def build_media_pages(
     assets_dir = assets_dir.resolve()
     if not base_url.startswith("https://"):
         raise ValueError("미디어 에셋 기본 URL은 https://로 시작해야 합니다.")
+    text_write(archive_dir / "assets" / "archive.css", ARCHIVE_CSS)
     notice_payload = _load_json(archive_dir / "data" / "posts.json")
     _refresh_payload_pages(archive_dir, notice_payload)
     generated_at = datetime.now().astimezone().isoformat(timespec="seconds")
@@ -395,6 +535,7 @@ def build_media_pages(
         if int(source_payload.get("board_id") or 0) != int(board["board_id"]):
             raise ValueError(f"게시판 ID가 다릅니다: {source_path}")
         source_posts = list(source_payload.get("posts") or [])
+        collected_at = str(source_payload.get("updated_at") or generated_at)
         board_name = str(board["board_name"])
         board_folder = sanitize_folder_name(board_name, str(board["board_id"]))
         board_dir = archive_dir / "boards" / board_folder
@@ -405,7 +546,10 @@ def build_media_pages(
             post_dir = archive_dir / Path(metadata["local_url"]).parent
             text_write(post_dir / "source_body.html", source_body)
             text_write(post_dir / "content.html", body)
-            text_write(post_dir / "index.html", render_grouped_post_page(metadata, body))
+            text_write(
+                post_dir / "index.html",
+                render_grouped_post_page(metadata, body, collected_at),
+            )
             json_dump(post_dir / "metadata.json", metadata)
             json_dump(post_dir / "source.json", {"metadata_post": source})
             old_folder = str(source.get("folder") or source.get("feed_id"))
@@ -418,7 +562,6 @@ def build_media_pages(
                 )
             board_posts.append(metadata)
             all_posts.append(metadata)
-        collected_at = str(source_payload.get("updated_at") or generated_at)
         board_summary = {
             "group_name": str(MEDIA_BOARD_GROUPS[0]["name"]),
             "board_id": int(board["board_id"]),
@@ -531,12 +674,38 @@ def validate_media_pages(
         numbers = [int(image.get("number") or 0) for image in images]
         if numbers != list(range(1, len(images) + 1)):
             errors.append(f"{feed_id}: 이미지 번호가 연속적이지 않습니다.")
+        source_body_path = post_dir / "source_body.html"
+        source_content = (
+            source_body_path.read_text(encoding="utf-8")
+            if source_body_path.is_file()
+            else ""
+        )
+        source_link_cards = parse_link_cards(source_content)
+        source_thumbnail_sources = {
+            _canonical_image_source(url)
+            for card in source_link_cards
+            for url in card["thumbnail_sources"]
+        }
         expected_urls: list[str] = []
+        expected_thumbnails: dict[str, tuple[str, bool]] = {}
+        hidden_thumbnail_urls: set[str] = set()
+        validation_replacements: dict[str, str] = {}
         for image in images:
             checked_images += 1
             relative = str(image.get("asset_path") or "")
             expected_url = _asset_url(base_url, relative)
             expected_urls.append(expected_url)
+            canonical_source = _canonical_image_source(image.get("source_url"))
+            is_link_thumbnail = canonical_source in source_thumbnail_sources
+            link_thumbnail_visible = not is_link_thumbnail or _link_thumbnail_is_live(image)
+            if is_link_thumbnail:
+                expected_thumbnails[canonical_source] = (expected_url, link_thumbnail_visible)
+                if not link_thumbnail_visible:
+                    hidden_thumbnail_urls.add(expected_url)
+            for key in ("source_url", "resolved_source_url", "archive_source_url"):
+                value = str(image.get(key) or "")
+                if value:
+                    validation_replacements[value] = expected_url
             if image.get("asset_url") != expected_url or image.get("local_path") != expected_url:
                 errors.append(f"{feed_id}: 에셋 URL이 다릅니다: {relative}")
             target = (assets_dir / Path(relative)).resolve()
@@ -562,26 +731,39 @@ def validate_media_pages(
         parser.close()
         if parser.scripts:
             errors.append(f"{feed_id}: 배포 본문에 script 태그가 남아 있습니다.")
-        if set(parser.images) != set(expected_urls):
+        expected_source_content, _ = _remove_unavailable_link_thumbnails(
+            source_content,
+            {
+                source
+                for source, (_expected_url, visible) in expected_thumbnails.items()
+                if not visible
+            },
+        )
+        expected_content = localize_html(expected_source_content, validation_replacements, {})
+        expected_parser = ResourceParser()
+        expected_parser.feed(expected_content)
+        expected_parser.close()
+        if parser.images != expected_parser.images:
+            errors.append(f"{feed_id}: 본문 이미지의 위치 또는 순서가 원문과 다릅니다.")
+        actual_image_urls = set(parser.images)
+        allowed_image_urls = set(expected_urls)
+        required_image_urls = allowed_image_urls - hidden_thumbnail_urls
+        if not required_image_urls.issubset(actual_image_urls) or not actual_image_urls.issubset(
+            allowed_image_urls
+        ):
             errors.append(f"{feed_id}: 본문 이미지 URL과 메타데이터가 다릅니다.")
         checked_embeds += len(parser.external_embeds)
         if len(parser.external_embeds) != int(metadata.get("external_embed_count") or 0):
             errors.append(f"{feed_id}: 외부 동영상 개수가 다릅니다.")
         if any(not url.startswith("https://www.youtube-nocookie.com/embed/") for url in parser.external_embeds):
             errors.append(f"{feed_id}: 허용되지 않은 외부 임베드가 있습니다.")
-        source_body_path = post_dir / "source_body.html"
-        source_content = (
-            source_body_path.read_text(encoding="utf-8")
-            if source_body_path.is_file()
-            else ""
-        )
-        source_link_cards = parse_link_cards(source_content)
         output_link_cards = parse_link_cards(content)
         checked_link_cards += len(output_link_cards)
         if len(output_link_cards) != len(source_link_cards):
             errors.append(f"{feed_id}: 원문과 배포 본문의 링크 카드 개수가 다릅니다.")
         if len(output_link_cards) != int(metadata.get("link_card_count") or 0):
             errors.append(f"{feed_id}: 링크 카드 메타데이터 개수가 다릅니다.")
+        hidden_link_thumbnail_count = 0
         for card_number, (source_card, output_card) in enumerate(
             zip(source_link_cards, output_link_cards),
             start=1,
@@ -591,8 +773,21 @@ def validate_media_pages(
                 errors.append(f"{feed_id}: 링크 카드 {card_number}의 링크가 올바르지 않습니다.")
             if set(hrefs) != set(source_card["hrefs"]):
                 errors.append(f"{feed_id}: 링크 카드 {card_number}의 원문 링크가 보존되지 않았습니다.")
-            if len(output_card["thumbnail_sources"]) != len(source_card["thumbnail_sources"]):
-                errors.append(f"{feed_id}: 링크 카드 {card_number}의 썸네일이 보존되지 않았습니다.")
+            expected_card_thumbnails: list[str] = []
+            for source_thumbnail in source_card["thumbnail_sources"]:
+                thumbnail = expected_thumbnails.get(_canonical_image_source(source_thumbnail))
+                if thumbnail is None:
+                    errors.append(
+                        f"{feed_id}: 링크 카드 {card_number}의 썸네일 메타데이터가 없습니다."
+                    )
+                    continue
+                expected_url, visible = thumbnail
+                if visible:
+                    expected_card_thumbnails.append(expected_url)
+                else:
+                    hidden_link_thumbnail_count += 1
+            if output_card["thumbnail_sources"] != expected_card_thumbnails:
+                errors.append(f"{feed_id}: 링크 카드 {card_number}의 썸네일 표시가 다릅니다.")
             for field in ("title", "summary", "url"):
                 if output_card[field] != source_card[field]:
                     errors.append(
@@ -600,6 +795,8 @@ def validate_media_pages(
                     )
             if not output_card["title"] or not output_card["url"]:
                 errors.append(f"{feed_id}: 링크 카드 {card_number}의 제목 또는 주소가 비어 있습니다.")
+        if hidden_link_thumbnail_count != int(metadata.get("hidden_link_thumbnail_count") or 0):
+            errors.append(f"{feed_id}: 숨긴 링크 썸네일 개수가 다릅니다.")
         if sha256_bytes(content.encode("utf-8")) != metadata.get("localized_body_sha256"):
             errors.append(f"{feed_id}: 배포 본문 해시가 다릅니다.")
         if (post_dir / "index.html").is_file() and content not in (post_dir / "index.html").read_text(encoding="utf-8"):

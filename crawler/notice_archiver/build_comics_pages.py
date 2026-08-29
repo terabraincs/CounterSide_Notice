@@ -13,6 +13,7 @@ from typing import Any
 from urllib.parse import quote
 
 from naver_notice_archiver import (
+    ARCHIVE_CSS,
     MEDIA_BOARD_GROUPS,
     ResourceParser,
     build_folder_names,
@@ -284,19 +285,25 @@ def _build_post(
 
 
 def _refresh_notice_navigation(archive_dir: Path, payload: dict[str, Any]) -> None:
+    payload_collected_at = str(
+        payload.get("collected_at")
+        or datetime.now().astimezone().isoformat(timespec="seconds")
+    )
     for post in payload.get("posts") or []:
         post_dir = archive_dir / Path(str(post["local_url"])).parent
         metadata = _load_json(post_dir / "metadata.json")
         body = (post_dir / "content.html").read_text(encoding="utf-8")
-        text_write(post_dir / "index.html", render_grouped_post_page(metadata, body))
+        text_write(
+            post_dir / "index.html",
+            render_grouped_post_page(metadata, body, payload_collected_at),
+        )
     for group in payload.get("groups") or []:
         for board in group.get("boards") or []:
             board_dir = archive_dir / "boards" / str(board["folder"])
             board_payload = _load_json(board_dir / "posts.json")
             collected_at = str(
                 board_payload.get("collected_at")
-                or payload.get("collected_at")
-                or datetime.now().astimezone().isoformat(timespec="seconds")
+                or payload_collected_at
             )
             text_write(
                 board_dir / "index.html",
@@ -318,6 +325,7 @@ def build_comics_pages(
     comics_dir = comics_dir.resolve()
     if not base_url.startswith("https://"):
         raise ValueError("웹툰 에셋 기본 URL은 https://로 시작해야 합니다.")
+    text_write(archive_dir / "assets" / "archive.css", ARCHIVE_CSS)
     notice_payload = _load_json(archive_dir / "data" / "posts.json")
     _refresh_notice_navigation(archive_dir, notice_payload)
 
@@ -327,6 +335,9 @@ def build_comics_pages(
     for board in COMIC_BOARDS:
         source_payload = _load_json(comics_dir / Path(board["metadata_path"]))
         source_posts = list(source_payload.get("posts") or [])
+        collected_at = str(
+            source_payload.get("metadata", {}).get("collected_at") or generated_at
+        )
         source_board_id = source_payload.get("metadata", {}).get("board_id")
         if int(source_board_id or 0) != int(board["board_id"]):
             raise ValueError(f"웹툰 메타데이터 게시판 ID가 다릅니다: {board['metadata_path']}")
@@ -349,7 +360,10 @@ def build_comics_pages(
             post_dir = archive_dir / Path(metadata["local_url"]).parent
             text_write(post_dir / "source_body.html", body)
             text_write(post_dir / "content.html", body)
-            text_write(post_dir / "index.html", render_grouped_post_page(metadata, body))
+            text_write(
+                post_dir / "index.html",
+                render_grouped_post_page(metadata, body, collected_at),
+            )
             json_dump(post_dir / "metadata.json", metadata)
             json_dump(post_dir / "source.json", {"metadata_post": source})
             board_posts.append(metadata)
@@ -367,7 +381,6 @@ def build_comics_pages(
             "archived_count": len(board_posts),
             "source_type": "external-comics-repository",
         }
-        collected_at = str(source_payload.get("metadata", {}).get("collected_at") or generated_at)
         board_dir = archive_dir / "boards" / board_name
         text_write(
             board_dir / "index.html",

@@ -29,6 +29,8 @@ WEB_BASE = "https://game.naver.com"
 LOUNGE_ID = "COUNTERSIDE"
 NOTICE_BOARD_ID = 11
 CRAWLER_VERSION = "2.2.0"
+ARCHIVE_DISPLAY_TITLE = "카운터사이드 라운지 아카이브"
+ARCHIVE_REPOSITORY_URL = "https://github.com/terabraincs/CounterSide_Notice"
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent.parent
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "Notice"
@@ -244,6 +246,22 @@ def format_display_datetime(value: Any) -> str:
     if parsed.tzinfo is not None:
         parsed = parsed.astimezone(timezone(timedelta(hours=9), name="KST"))
     return parsed.strftime("%Y.%m.%d %H:%M:%S KST")
+
+
+def render_archive_footer(collected_at: Any) -> str:
+    """수집 시각, 저장소 링크, 제작·권리 고지를 공통 푸터로 만든다."""
+    timestamp = html.escape(format_display_datetime(collected_at) or "알 수 없음")
+    repository_url = html.escape(ARCHIVE_REPOSITORY_URL, quote=True)
+    return f"""<footer class="archive-footer">
+    <div class="archive-footer__inner">
+      <div class="archive-footer__meta">
+        <span>수집 시각: {timestamp}</span>
+        <a class="archive-footer__repo" href="{repository_url}" target="_blank" rel="noopener noreferrer">GitHub 리포지토리</a>
+      </div>
+      <p class="archive-footer__notice">게시글 크롤링 및 웹페이지 제작에는 ChatGPT가 사용되었습니다.</p>
+      <p class="archive-footer__notice">해당 웹페이지, 리포지토리는 자료를 소유, 권리를 주장하지 않습니다. 모든 권리는 Studiobside Co., Ltd에게 있습니다.</p>
+    </div>
+  </footer>"""
 
 
 def feed_id_from_url(value: str) -> int | None:
@@ -805,18 +823,20 @@ def download_post_images(
     return records, replacements, failures
 
 
-def render_post_page(metadata: dict[str, Any], body: str) -> str:
+def render_post_page(metadata: dict[str, Any], body: str, collected_at: Any = "") -> str:
     title = html.escape(metadata["title"])
     author = html.escape(metadata["author"] or "공식 라운지")
     date = html.escape(format_display_date(metadata["created_at"]))
     board = html.escape(metadata["board_name"])
     original = html.escape(metadata["source_url"], quote=True)
+    archive_footer = render_archive_footer(collected_at)
     return f"""<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} - 카운터사이드 공지사항</title>
+  <link rel="icon" type="image/png" href="../../assets/lounge-icon.png">
   <link rel="stylesheet" href="../../assets/archive.css">
 </head>
 <body>
@@ -833,12 +853,17 @@ def render_post_page(metadata: dict[str, Any], body: str) -> str:
       <footer class="post-footer"><a href="{original}" target="_blank" rel="noopener noreferrer">네이버 라운지 원문 열기</a></footer>
     </article>
   </main>
+  {archive_footer}
 </body>
 </html>
 """
 
 
-def render_grouped_post_page(metadata: dict[str, Any], body: str) -> str:
+def render_grouped_post_page(
+    metadata: dict[str, Any],
+    body: str,
+    collected_at: Any = "",
+) -> str:
     title = html.escape(metadata["title"])
     author = html.escape(metadata["author"] or "공식 라운지")
     date = html.escape(format_display_date(metadata["created_at"]))
@@ -846,12 +871,14 @@ def render_grouped_post_page(metadata: dict[str, Any], body: str) -> str:
     original = html.escape(metadata["source_url"], quote=True)
     shortcut_links = render_board_shortcut_links("../../../", str(metadata["board_name"]))
     lounge_header = render_lounge_header(shortcut_links, "../../../../")
+    archive_footer = render_archive_footer(collected_at)
     return f"""<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} - {board}</title>
+  <link rel="icon" type="image/png" href="../../../../assets/lounge-icon.png">
   <link rel="stylesheet" href="../../../../assets/archive.css">
 </head>
 <body>
@@ -867,6 +894,7 @@ def render_grouped_post_page(metadata: dict[str, Any], body: str) -> str:
       <footer class="post-footer"><a href="{original}" target="_blank" rel="noopener noreferrer">네이버 라운지 원문 열기</a></footer>
     </article>
   </main>
+  {archive_footer}
 </body>
 </html>
 """
@@ -915,13 +943,14 @@ def render_index(posts: list[dict[str, Any]], collected_at: str, expected_count:
         )
     rows_html = "\n        ".join(rows)
     controls = render_board_controls("공지 검색")
-    timestamp = html.escape(format_display_datetime(collected_at))
+    archive_footer = render_archive_footer(collected_at)
     return f"""<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>카운터사이드 공지사항 아카이브</title>
+  <link rel="icon" type="image/png" href="assets/lounge-icon.png">
   <link rel="stylesheet" href="assets/archive.css">
   <script src="assets/archive.js" defer></script>
 </head>
@@ -933,9 +962,9 @@ def render_index(posts: list[dict[str, Any]], collected_at: str, expected_count:
       <div class="notice-head"><span>제목</span><span>작성자</span><span>작성일</span></div>
       <ul id="notice-list" class="notice-list">{rows_html}</ul>
       <p id="empty-message" class="empty-message" hidden>검색 결과가 없습니다.</p>
-      <div class="archive-meta">수집 시각: {timestamp}</div>
     </section>
   </main>
+  {archive_footer}
 </body>
 </html>
 """
@@ -973,10 +1002,10 @@ def render_lounge_header(shortcut_links: str, asset_prefix: str = "") -> str:
     return f"""<header id="lnb" class="lounge-lnb">
     <div class="lounge-lnb__cover">
       <div class="lounge-lnb__inner">
-        <a class="lounge-identity" href="{home_href}" aria-label="카운터사이드 공지 백업 페이지 메인">
+        <a class="lounge-identity" href="{home_href}" aria-label="{ARCHIVE_DISPLAY_TITLE} 메인">
           <img class="lounge-identity__icon" src="{icon_src}" alt="">
           <div class="lounge-identity__data">
-            <h1>카운터사이드 공지 백업 페이지</h1>
+            <h1>{ARCHIVE_DISPLAY_TITLE}</h1>
           </div>
         </a>
         <a class="lounge-supporter-card" href="https://game.naver.com/lounge/COUNTERSIDE/board" target="_blank" rel="noopener noreferrer" aria-label="카운터사이드 공식 라운지 바로가기">
@@ -1020,7 +1049,7 @@ def render_board_page(
     rows_html = "\n        ".join(rows)
     board_name = html.escape(board["board_name"])
     controls = render_board_controls("게시글 검색")
-    timestamp = html.escape(format_display_datetime(collected_at))
+    archive_footer = render_archive_footer(collected_at)
     shortcut_links = render_board_shortcut_links("../", str(board["board_name"]))
     lounge_header = render_lounge_header(shortcut_links, "../../")
     return f"""<!doctype html>
@@ -1028,7 +1057,8 @@ def render_board_page(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{board_name} - 카운터사이드 공식 라운지 아카이브</title>
+  <title>{board_name} - {ARCHIVE_DISPLAY_TITLE}</title>
+  <link rel="icon" type="image/png" href="../../assets/lounge-icon.png">
   <link rel="stylesheet" href="../../assets/archive.css">
   <script src="../../assets/archive.js" defer></script>
 </head>
@@ -1040,9 +1070,9 @@ def render_board_page(
       <div class="notice-head"><span>제목</span><span>작성자</span><span>작성일</span></div>
       <ul id="notice-list" class="notice-list">{rows_html}</ul>
       <p id="empty-message" class="empty-message" hidden>검색 결과가 없습니다.</p>
-      <div class="archive-meta">수집 시각: {timestamp}</div>
     </section>
   </main>
+  {archive_footer}
 </body>
 </html>
 """
@@ -1080,21 +1110,22 @@ def render_archive_home(
             )
     shortcut_links = "".join(shortcut_items)
     lounge_header = render_lounge_header(shortcut_links)
-    timestamp = html.escape(format_display_datetime(collected_at))
+    archive_footer = render_archive_footer(collected_at)
     return f"""<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>카운터사이드 공식 라운지 게시판 아카이브</title>
+  <title>{ARCHIVE_DISPLAY_TITLE}</title>
+  <link rel="icon" type="image/png" href="assets/lounge-icon.png">
   <link rel="stylesheet" href="assets/archive.css">
 </head>
 <body>
   {lounge_header}
   <main class="archive-home">
     {''.join(sections)}
-    <div class="archive-meta">수집 시각: {timestamp}</div>
   </main>
+  {archive_footer}
 </body>
 </html>
 """
@@ -1112,7 +1143,8 @@ ARCHIVE_CSS = r""":root {
 }
 * { box-sizing: border-box; }
 html { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", Arial, sans-serif; color: var(--ink); background: var(--canvas); }
-body { margin: 0; }
+body { display: flex; min-height: 100vh; margin: 0; flex-direction: column; }
+body > main { flex: 1 0 auto; }
 a { color: inherit; text-decoration: none; }
 .site-header { height: 64px; color: white; background: #171a24; }
 .site-header__inner { width: min(1100px, calc(100% - 32px)); height: 100%; margin: auto; display: flex; align-items: center; gap: 20px; }
@@ -1175,7 +1207,7 @@ a { color: inherit; text-decoration: none; }
 .notice-row__title { min-width: 0; display: flex; align-items: center; gap: 10px; color: var(--ink); text-align: left; }
 .notice-row__title span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .notice-row__title:hover { color: var(--brand); }
-.archive-meta, .empty-message { padding: 18px 24px; color: var(--muted); font-size: 13px; text-align: center; }
+.empty-message { padding: 18px 24px; color: var(--muted); font-size: 13px; text-align: center; }
 .breadcrumb { display: flex; gap: 8px; margin: 0 2px 14px; color: var(--muted); font-size: 14px; }
 .breadcrumb a:hover { color: var(--brand); }
 .post-header { padding: 34px 40px 28px; border-bottom: 1px solid var(--line); }
@@ -1211,6 +1243,12 @@ a { color: inherit; text-decoration: none; }
 .notice-content .media-embed iframe { width: 100%; height: 100%; border: 0; }
 .post-footer { padding: 20px 40px; border-top: 1px solid var(--line); text-align: right; }
 .post-footer a { color: var(--brand); font-weight: 700; }
+.archive-footer { flex: 0 0 auto; border-top: 1px solid var(--line); color: var(--muted); background: var(--surface); font-size: 13px; line-height: 1.7; }
+.archive-footer__inner { width: min(1100px, calc(100% - 32px)); margin: auto; padding: 24px 0 30px; }
+.archive-footer__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 0 0 12px; }
+.archive-footer__repo { color: var(--lounge-red); font-weight: 700; }
+.archive-footer__repo:hover { text-decoration: underline; text-underline-offset: 3px; }
+.archive-footer__notice { margin: 2px 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 [hidden] { display: none !important; }
 @media (max-width: 720px) {
@@ -1225,6 +1263,7 @@ a { color: inherit; text-decoration: none; }
   .post-header { padding: 26px 22px 22px; }
   .notice-content { padding: 30px 18px 48px; }
   .post-footer { padding: 18px 22px; }
+  .archive-footer__inner { padding: 20px 0 24px; }
 }
 @media (max-width: 900px) {
   .lounge-identity { right: 18px; }
@@ -1382,9 +1421,17 @@ def _ensure_shared_image(source: Path, shared_dir: Path, digest: str) -> Path:
     return target
 
 
-def deduplicate_archive_images(output_dir: Path) -> dict[str, Any]:
+def deduplicate_archive_images(
+    output_dir: Path,
+    collected_at: Any = "",
+) -> dict[str, Any]:
     """게시글별 이미지를 assets/images의 SHA-256 공용 파일로 통합한다."""
     output_dir = output_dir.resolve()
+    if not collected_at:
+        posts_payload_path = output_dir / "data" / "posts.json"
+        if posts_payload_path.is_file():
+            posts_payload = json.loads(posts_payload_path.read_text(encoding="utf-8"))
+            collected_at = posts_payload.get("collected_at") or ""
     posts_path = output_dir / "data" / "posts.json"
     if not posts_path.is_file():
         raise FileNotFoundError(f"data/posts.json이 없습니다: {output_dir}")
@@ -1458,7 +1505,10 @@ def deduplicate_archive_images(output_dir: Path) -> dict[str, Any]:
         localized_body = item["localized_body"]
         text_write(post_dir / "content.html", localized_body)
         renderer = render_grouped_post_page if metadata.get("group_name") else render_post_page
-        text_write(post_dir / "index.html", renderer(metadata, localized_body))
+        text_write(
+            post_dir / "index.html",
+            renderer(metadata, localized_body, collected_at),
+        )
         json_dump(post_dir / "metadata.json", metadata)
         post.clear()
         post.update(metadata)

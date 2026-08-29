@@ -6,6 +6,7 @@ from pathlib import Path
 
 from naver_notice_archiver import (
     ARCHIVE_CSS,
+    ARCHIVE_REPOSITORY_URL,
     BOARD_GROUPS,
     HttpResult,
     NoticeArchiver,
@@ -22,6 +23,7 @@ from naver_notice_archiver import (
     localize_html,
     normalize_display_text,
     render_board_shortcut_links,
+    render_archive_footer,
     source_image_url,
     validate_archive,
 )
@@ -53,6 +55,22 @@ from crawl_media_assets import (
 
 
 class HelperTests(unittest.TestCase):
+    def test_archive_footer_contains_collection_time_repository_and_notices(self) -> None:
+        footer = render_archive_footer("2026-08-26T21:58:48+09:00")
+        self.assertIn('class="archive-footer"', footer)
+        self.assertIn("수집 시각: 2026.08.26 21:58:48 KST", footer)
+        self.assertIn(f'href="{ARCHIVE_REPOSITORY_URL}"', footer)
+        self.assertIn('target="_blank" rel="noopener noreferrer"', footer)
+        self.assertIn(
+            "게시글 크롤링 및 웹페이지 제작에는 ChatGPT가 사용되었습니다.",
+            footer,
+        )
+        self.assertIn(
+            "해당 웹페이지, 리포지토리는 자료를 소유, 권리를 주장하지 않습니다. "
+            "모든 권리는 Studiobside Co., Ltd에게 있습니다.",
+            footer,
+        )
+
     def test_all_four_official_webtoon_banner_variants_are_selected(self) -> None:
         pairs = _load_common_banner_pairs(DEFAULT_COMMON_BANNERS_PATH)
         expected = {
@@ -199,6 +217,8 @@ class HelperTests(unittest.TestCase):
                 "images": [
                     {
                         "source_url": source_url,
+                        "resolved_source_url": source_url,
+                        "archival_status": "live",
                         "asset_path": "assets/26-official-media-mix/aa/card.jpg",
                     }
                 ],
@@ -217,7 +237,64 @@ class HelperTests(unittest.TestCase):
             cards[0]["thumbnail_sources"],
             ["https://raw.example/repository/main/assets/26-official-media-mix/aa/card.jpg"],
         )
+        self.assertNotIn("hidden_link_thumbnail_count", metadata)
         self.assertNotIn("<script", body)
+
+    def test_media_oglink_hides_wayback_thumbnail_but_preserves_card_and_asset(self) -> None:
+        source_url = "https://thumbnail.example/missing-card.jpg"
+        target_url = "https://example.com/download?id=456"
+        source_body = (
+            '<div class="se-module se-module-image">'
+            f'<img src="{source_url}" class="se-image-resource" alt=""></div>'
+            '<div class="se-component se-oglink se-l-large_image">'
+            '<div class="se-module se-module-oglink">'
+            f'<a href="{target_url}" class="se-oglink-thumbnail" target="_blank">'
+            f'<img src="{source_url}" class="se-oglink-thumbnail-resource" alt=""></a>'
+            f'<a href="{target_url}" class="se-oglink-info" target="_blank">'
+            '<div class="se-oglink-info-container">'
+            '<strong class="se-oglink-title">다운로드</strong>'
+            '<p class="se-oglink-summary">링크 카드 설명</p>'
+            '<p class="se-oglink-url">example.com</p>'
+            '</div></a></div></div>'
+        )
+        metadata, preserved_source, body = _build_media_post(
+            {
+                "feed_id": 1543780,
+                "folder": "링크 카드",
+                "title": "링크 카드",
+                "author": "GM",
+                "source_body": source_body,
+                "images": [
+                    {
+                        "source_url": source_url,
+                        "resolved_source_url": "https://origin.example/missing-card.jpg",
+                        "archival_status": "wayback",
+                        "asset_path": "assets/26-official-media-mix/aa/card.jpg",
+                    }
+                ],
+            },
+            board={"board_id": 26, "board_name": "공식 미디어 믹스"},
+            base_url="https://raw.example/repository/main",
+        )
+        cards = parse_link_cards(body)
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0]["hrefs"], [target_url])
+        self.assertEqual(cards[0]["thumbnail_sources"], [])
+        self.assertEqual(cards[0]["title"], "다운로드")
+        self.assertEqual(cards[0]["summary"], "링크 카드 설명")
+        self.assertEqual(cards[0]["url"], "example.com")
+        self.assertIn("se-oglink-thumbnail-resource", preserved_source)
+        self.assertNotIn("se-oglink-thumbnail-resource", body)
+        self.assertEqual(
+            body.count("https://raw.example/repository/main/assets/26-official-media-mix/aa/card.jpg"),
+            1,
+        )
+        self.assertEqual(metadata["image_count"], 1)
+        self.assertEqual(metadata["hidden_link_thumbnail_count"], 1)
+        self.assertEqual(
+            metadata["images"][0]["asset_url"],
+            "https://raw.example/repository/main/assets/26-official-media-mix/aa/card.jpg",
+        )
 
     def test_archive_css_styles_smarteditor_oglink_as_lounge_card(self) -> None:
         for selector in (
@@ -234,6 +311,7 @@ class HelperTests(unittest.TestCase):
         self.assertIn("aspect-ratio: 5 / 3", ARCHIVE_CSS)
         self.assertIn("background: #f5f6f9", ARCHIVE_CSS)
         self.assertIn(".se-oglink-thumbnail::after", ARCHIVE_CSS)
+        self.assertIn(".se-module-oglink > .se-oglink-info:first-child", ARCHIVE_CSS)
         self.assertIn("box-shadow: 0 1px 4px rgba(0, 0, 0, .12)", ARCHIVE_CSS)
         self.assertIn("text-overflow: ellipsis", ARCHIVE_CSS)
 
@@ -754,6 +832,16 @@ class ArchiveTests(unittest.TestCase):
                 archive_index,
                 r"수집 시각: \d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2} KST",
             )
+            post_html = (post_dir / "index.html").read_text(encoding="utf-8")
+            for page_html in (archive_index, post_html):
+                self.assertEqual(page_html.count('class="archive-footer"'), 1)
+                self.assertIn(ARCHIVE_REPOSITORY_URL, page_html)
+                self.assertNotIn("수집 시각: 알 수 없음", page_html)
+            self.assertNotIn('class="archive-meta"', archive_index)
+            self.assertRegex(
+                post_html,
+                r"수집 시각: \d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2} KST",
+            )
             self.assertEqual(metadata["images"][0]["number"], 1)
             validation = validate_archive(root)
             self.assertEqual(validation["checked_posts"], 1)
@@ -784,9 +872,14 @@ class ArchiveTests(unittest.TestCase):
             self.assertIn("이벤트", home)
             self.assertIn('id="lnb"', home)
             self.assertIn('src="assets/lounge-icon.png"', home)
-            self.assertIn("카운터사이드 공지 백업 페이지", home)
+            self.assertIn("<title>카운터사이드 라운지 아카이브</title>", home)
             self.assertIn(
-                '<a class="lounge-identity" href="index.html" aria-label="카운터사이드 공지 백업 페이지 메인">',
+                '<link rel="icon" type="image/png" href="assets/lounge-icon.png">',
+                home,
+            )
+            self.assertIn("<h1>카운터사이드 라운지 아카이브</h1>", home)
+            self.assertIn(
+                '<a class="lounge-identity" href="index.html" aria-label="카운터사이드 라운지 아카이브 메인">',
                 home,
             )
             self.assertNotIn("archive-summary", home)
@@ -852,6 +945,14 @@ class ArchiveTests(unittest.TestCase):
             self.assertTrue(board_index.is_file())
             self.assertTrue(post_index.is_file())
             board_html = board_index.read_text(encoding="utf-8")
+            self.assertIn(
+                "<title>업데이트&amp;점검 - 카운터사이드 라운지 아카이브</title>",
+                board_html,
+            )
+            self.assertIn(
+                '<link rel="icon" type="image/png" href="../../assets/lounge-icon.png">',
+                board_html,
+            )
             self.assertIn("posts/업데이트&amp;점검 테스트/index.html", board_html)
             self.assertIn('class="board-controls"', board_html)
             self.assertIn('role="tab" data-sort="oldest" aria-selected="false"', board_html)
@@ -863,9 +964,9 @@ class ArchiveTests(unittest.TestCase):
             self.assertIn('src="../../assets/lounge-icon.png"', board_html)
             self.assertIn('href="https://game.naver.com/lounge/COUNTERSIDE/board"', board_html)
             self.assertIn('src="../../assets/lounge-icon.png" alt="카운터사이드 공식 라운지"', board_html)
-            self.assertIn("카운터사이드 공지 백업 페이지", board_html)
+            self.assertIn("<h1>카운터사이드 라운지 아카이브</h1>", board_html)
             self.assertIn(
-                '<a class="lounge-identity" href="../../index.html" aria-label="카운터사이드 공지 백업 페이지 메인">',
+                '<a class="lounge-identity" href="../../index.html" aria-label="카운터사이드 라운지 아카이브 메인">',
                 board_html,
             )
             self.assertNotIn("/ API", board_html)
@@ -902,12 +1003,16 @@ class ArchiveTests(unittest.TestCase):
             self.assertIn("mode === 'oldest' ? 1 : -1", archive_js)
             self.assertIn("list.appendChild(row)", archive_js)
             post_html = post_index.read_text(encoding="utf-8")
+            self.assertIn(
+                '<link rel="icon" type="image/png" href="../../../../assets/lounge-icon.png">',
+                post_html,
+            )
             self.assertIn('id="lnb"', post_html)
             self.assertIn('src="../../../../assets/lounge-icon.png"', post_html)
             self.assertIn('href="https://game.naver.com/lounge/COUNTERSIDE/board"', post_html)
             self.assertIn('src="../../../../assets/lounge-icon.png" alt="카운터사이드 공식 라운지"', post_html)
             self.assertIn(
-                '<a class="lounge-identity" href="../../../../index.html" aria-label="카운터사이드 공지 백업 페이지 메인">',
+                '<a class="lounge-identity" href="../../../../index.html" aria-label="카운터사이드 라운지 아카이브 메인">',
                 post_html,
             )
             self.assertIn(
@@ -925,6 +1030,23 @@ class ArchiveTests(unittest.TestCase):
             )
             self.assertNotIn('class="breadcrumb"', post_html)
             self.assertNotIn('class="site-header"', post_html)
+            for page_html in (home, board_html, post_html):
+                self.assertEqual(page_html.count('class="archive-footer"'), 1)
+                self.assertIn(ARCHIVE_REPOSITORY_URL, page_html)
+                self.assertIn(
+                    "게시글 크롤링 및 웹페이지 제작에는 ChatGPT가 사용되었습니다.",
+                    page_html,
+                )
+                self.assertIn(
+                    "모든 권리는 Studiobside Co., Ltd에게 있습니다.",
+                    page_html,
+                )
+                self.assertNotIn("수집 시각: 알 수 없음", page_html)
+                self.assertNotIn('class="archive-meta"', page_html)
+                self.assertRegex(
+                    page_html,
+                    r"수집 시각: \d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2} KST",
+                )
 
             resume_client = MultiBoardFakeClient()
             resumed = OfficialBoardsArchiver(resume_client, root, resume=True, workers=3).run(
